@@ -1,6 +1,7 @@
 {
+  "MutagenObjectType": "GlobalFloat",
   "FormKey": "1F5BF0:BTInteriors_Project.esp",
-  "Malformed": [
-    "GLOB 031F5BF0 (BTInt_DRGN_Count) — glob-fnam-not-a-type-letter, repairable (drops 7 bytes): FNAM is 0x00; vanilla writes s, l, f or no FNAM"
-  ]
+  "VersionControl": 8411,
+  "EditorID": "BTInt_DRGN_Count",
+  "Data": 0.0
 }
