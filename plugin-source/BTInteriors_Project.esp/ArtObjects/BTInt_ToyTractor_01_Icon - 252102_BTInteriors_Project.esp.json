@@ -1,0 +1,15 @@
+{
+  "FormKey": "252102:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyTractor_01_Icon",
+  "ObjectBounds": {
+    "First": "-8, -6, 0",
+    "Second": "8, 6, 7"
+  },
+  "PreviewTransform": "252114:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTractor_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

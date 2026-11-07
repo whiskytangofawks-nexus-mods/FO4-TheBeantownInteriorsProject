@@ -1,0 +1,23 @@
+{
+  "FormKey": "5CEBEB:BTInteriors_Project.esp",
+  "VersionControl": 8483,
+  "EditorID": "BTInt_Toy_DLC04BottleAndCappyFingerDip",
+  "ObjectBounds": {
+    "First": "-16, -6, 0",
+    "Second": "23, 8, 47"
+  },
+  "PreviewTransform": "0B21ED:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bottle and Cappy Toy"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\CartoonCharacters\\BTInt_ToyBottleAndCappyFingerDip.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 20,
+  "Weight": 1.0
+}

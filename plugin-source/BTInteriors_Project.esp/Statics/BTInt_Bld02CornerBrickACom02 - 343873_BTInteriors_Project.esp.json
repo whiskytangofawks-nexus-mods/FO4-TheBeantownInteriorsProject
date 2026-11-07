@@ -1,0 +1,16 @@
+{
+  "FormKey": "343873:BTInteriors_Project.esp",
+  "VersionControl": 8437,
+  "EditorID": "BTInt_Bld02CornerBrickACom02",
+  "ObjectBounds": {
+    "First": "-250, -544, -240",
+    "Second": "194, 1, 566"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\SmallTown\\BLD_robboten\\BTInt_Bld02CornerBrickACom02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

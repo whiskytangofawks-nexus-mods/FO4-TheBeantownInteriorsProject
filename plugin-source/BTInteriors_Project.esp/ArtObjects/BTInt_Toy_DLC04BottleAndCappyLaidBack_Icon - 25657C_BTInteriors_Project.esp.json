@@ -1,0 +1,15 @@
+{
+  "FormKey": "25657C:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_Toy_DLC04BottleAndCappyLaidBack_Icon",
+  "ObjectBounds": {
+    "First": "-11, -13, 0",
+    "Second": "11, 14, 36"
+  },
+  "PreviewTransform": "25657B:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\CartoonCharacters\\BTInt_ToyBottleAndCappyLaidBack.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

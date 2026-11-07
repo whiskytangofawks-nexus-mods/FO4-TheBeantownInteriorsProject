@@ -1,0 +1,123 @@
+{
+  "FormKey": "03A26E:BTInteriors_Project.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9046,
+  "EditorID": "BTInt_Dead_Dog",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 4,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3083",
+  "Factions": [
+    {
+      "Faction": "0330BB:Fallout4.esm"
+    },
+    {
+      "Faction": "05DE41:Fallout4.esm"
+    },
+    {
+      "Faction": "106C31:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6B:Fallout4.esm",
+  "Voice": "19433E:Fallout4.esm",
+  "DefaultTemplate": "230793:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "230793:Fallout4.esm",
+    "StatsTemplate": "230793:Fallout4.esm",
+    "SpellListTemplate": "230793:Fallout4.esm",
+    "DefPackListTemplate": "230793:Fallout4.esm",
+    "AttackDataTemplate": "230793:Fallout4.esm"
+  },
+  "Race": "187AF9:Fallout4.esm",
+  "Skin": "0B2BF1:Fallout4.esm",
+  "CombatOverridePackageList": "0782A7:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 5.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Brave",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Seymour"
+  },
+  "CalculatedHealth": 60,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "141092:Fallout4.esm"
+  ],
+  "HairColor": "0A042D:Fallout4.esm",
+  "CombatStyle": "0FDD1A:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1A5CF0:Fallout4.esm",
+  "DefaultOutfit": "1ADB51:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

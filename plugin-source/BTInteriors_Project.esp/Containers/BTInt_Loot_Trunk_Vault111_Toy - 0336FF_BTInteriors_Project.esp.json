@@ -1,0 +1,33 @@
+{
+  "FormKey": "0336FF:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Loot_Trunk_Vault111_Toy",
+  "ObjectBounds": {
+    "First": "-45, -28, 0",
+    "Second": "45, 26, 54"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Chest"
+  },
+  "Model": {
+    "File": "SetDressing\\SteamerTrunk\\SteamerTrunkVault111.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "033700:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "085929:Fallout4.esm",
+  "CloseSound": "08592A:Fallout4.esm"
+}

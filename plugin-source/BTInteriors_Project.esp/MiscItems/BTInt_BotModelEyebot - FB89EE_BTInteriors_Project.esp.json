@@ -1,0 +1,19 @@
+{
+  "FormKey": "FB89EE:BTInteriors_Project.esp",
+  "VersionControl": 9036,
+  "EditorID": "BTInt_BotModelEyebot",
+  "ObjectBounds": {
+    "First": "-4, -5, 0",
+    "Second": "4, 4, 16"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ralphy Model"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelEyebot.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 100
+}

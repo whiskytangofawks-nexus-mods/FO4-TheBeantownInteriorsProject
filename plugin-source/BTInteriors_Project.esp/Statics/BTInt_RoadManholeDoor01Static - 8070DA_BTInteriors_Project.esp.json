@@ -1,0 +1,16 @@
+{
+  "FormKey": "8070DA:BTInteriors_Project.esp",
+  "VersionControl": 8513,
+  "EditorID": "BTInt_RoadManholeDoor01Static",
+  "ObjectBounds": {
+    "First": "-56, -55, -32",
+    "Second": "56, 55, 0"
+  },
+  "Model": {
+    "File": "SetDressing\\SidewalkClutter\\RoadManholeDoor01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

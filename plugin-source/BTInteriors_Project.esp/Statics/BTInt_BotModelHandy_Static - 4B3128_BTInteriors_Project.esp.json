@@ -1,0 +1,16 @@
+{
+  "FormKey": "4B3128:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_BotModelHandy_Static",
+  "ObjectBounds": {
+    "First": "-7, -4, 0",
+    "Second": "7, 9, 15"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelHandy.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

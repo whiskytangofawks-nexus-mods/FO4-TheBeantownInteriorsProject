@@ -1,0 +1,48 @@
+{
+  "FormKey": "00081B:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 131072,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaLampLight_03",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-25, -11, 0",
+    "Second": "11, 9, 81"
+  },
+  "PreviewTransform": "248D42:Fallout4.esm",
+  "Model": {
+    "File": "BTInteriorsMeshes\\SetDressing\\LightFixtures\\BTInt_Lamp03.nif",
+    "Data": "0x040000000A0000000000000004000000020000003D17D01564647300C6D74BEDE47BD67664647300C6D74BED641FB888646473000BD8000219CB6292646473000BD80002BD73BEEB646473000BD800028CB86876646473001043F0E79251BD96646473001043F0E7CE353C09646473001CDB88C5A39A6B0B646473000BD80002FA92039664647300C6D74BED4BCF35926267736DC23D6406C8B312E26267736DAA58E94E"
+  },
+  "Keywords": [
+    "03037E:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Quantum Lamp"
+  },
+  "Time": -1,
+  "Radius": 600,
+  "Color": "#00E4CBB6",
+  "Flags": [
+    "0x1",
+    "OffByDefault"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 7.2174,
+  "FlickerPeriod": 1.0,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.0,
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

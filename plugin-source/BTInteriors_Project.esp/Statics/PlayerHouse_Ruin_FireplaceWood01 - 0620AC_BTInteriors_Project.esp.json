@@ -1,0 +1,16 @@
+{
+  "FormKey": "0620AC:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "PlayerHouse_Ruin_FireplaceWood01",
+  "ObjectBounds": {
+    "First": "-40, -80, -1",
+    "Second": "4, 52, 41"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\PlayerHouse\\PlayerHouse_Fireplacewood.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

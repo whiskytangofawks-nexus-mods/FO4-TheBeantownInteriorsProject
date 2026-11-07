@@ -1,0 +1,94 @@
+{
+  "FormKey": "88C9D5:BTInteriors_Project.esp",
+  "VersionControl": 8520,
+  "EditorID": "BTInt_BatFloorTemp",
+  "ObjectBounds": {
+    "First": "-633, -126, -11",
+    "Second": "198, 887, 0"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0088C9D5.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "01A81F:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-185.77124, 632, 0.1000061",
+          "Scale": 1.0
+        },
+        {
+          "Position": "70.22876, 632, 0.1000061",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "0, 253.43994, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "0, 506.87988, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-253.44006, 760.3198, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-253.44006, 506.87988, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-506.88, 760.3198, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-506.88, 506.87988, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-506.88, 253.43994, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-253.44006, 253.43994, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-253.44006, 0, 0",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-357.92004, 20.68164, -0.099975586",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-401.45813, 105.104004, 0.1000061",
+          "Scale": 0.98999995
+        },
+        {
+          "Position": "-466.92786, 126.02222, -0.099975586",
+          "Scale": 0.98999995
+        }
+      ]
+    },
+    {
+      "Static": "117D36:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-310.88, 626.7986, -5.299988",
+          "Rotation": "-1.5707967, -3.2684966E-13, 3.1415918",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

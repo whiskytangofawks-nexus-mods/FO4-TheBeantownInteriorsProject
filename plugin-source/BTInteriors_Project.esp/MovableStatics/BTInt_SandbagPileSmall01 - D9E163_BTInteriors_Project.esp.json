@@ -1,0 +1,40 @@
+{
+  "FormKey": "D9E163:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 100663296,
+  "VersionControl": 8589,
+  "EditorID": "BTInt_SandbagPileSmall01",
+  "Fallout4MajorRecordFlags": [
+    "0x2000000",
+    "0x4000000"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -26, 0",
+    "Second": "19, 20, 27"
+  },
+  "Model": {
+    "File": "SetDressing\\SandbagWalls\\SmallSandbagPile01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 50,
+      "DESTCount": 1,
+      "Flags": [
+        "LargeActorDestroys"
+      ]
+    },
+    "Stages": [
+      {
+        "HealthPercent": 1
+      }
+    ]
+  },
+  "Keywords": [
+    "0329F0:Fallout4.esm"
+  ],
+  "OnLocalMap": true,
+  "MajorFlags": [
+    "Obstacle",
+    "NavMeshGenerationFilter"
+  ]
+}

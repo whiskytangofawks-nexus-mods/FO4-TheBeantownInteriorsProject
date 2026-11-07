@@ -1,0 +1,16 @@
+{
+  "FormKey": "94E1BC:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTint_NG_AdvertsPoster03",
+  "ObjectBounds": {
+    "First": "-30, 0, -47",
+    "Second": "30, 0, 47"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\Games\\BTInt_NukaGirl_Poster_03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

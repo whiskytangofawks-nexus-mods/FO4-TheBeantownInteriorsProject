@@ -1,0 +1,16 @@
+{
+  "FormKey": "58F36E:BTInteriors_Project.esp",
+  "VersionControl": 8592,
+  "EditorID": "BTInt_Deco_Yellow_O",
+  "ObjectBounds": {
+    "First": "-13, 0, -20",
+    "Second": "11, 0, 29"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Signage\\Letters\\Deco_Yellow\\BTInt_Deco_Yellow_O.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

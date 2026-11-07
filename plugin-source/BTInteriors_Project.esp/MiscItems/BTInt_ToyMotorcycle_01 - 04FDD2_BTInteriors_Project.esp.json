@@ -1,0 +1,23 @@
+{
+  "FormKey": "04FDD2:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyMotorcycle_01",
+  "ObjectBounds": {
+    "First": "-3, -9, 0",
+    "Second": "3, 9, 9"
+  },
+  "PreviewTransform": "04FDD3:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Motorcycle"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyMotorcycle_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 10,
+  "Weight": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "94E195:BTInteriors_Project.esp",
+  "VersionControl": 8532,
+  "EditorID": "BTInt_DinerEntranceSign02",
+  "ObjectBounds": {
+    "First": "169, -184, 170",
+    "Second": "223, 56, 232"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Diner\\BTInt_DinerEntranceSign01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

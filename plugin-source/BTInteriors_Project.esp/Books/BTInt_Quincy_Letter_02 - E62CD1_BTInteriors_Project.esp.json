@@ -1,0 +1,31 @@
+{
+  "FormKey": "E62CD1:BTInteriors_Project.esp",
+  "VersionControl": 8593,
+  "EditorID": "BTInt_Quincy_Letter_02",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloody Letter"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>\r\nDiane, \r\n\r\nI'm out here again working to set up O.P. 2. I feel like I have my Dick stuck out in the wind but, Preston says we'll be safer when we have our flanks covered. Personally I think the guy is a fool and couldn't lead his way out of a wet paper bag but who am I? I'm just a lowly volunteer, citizen soldier!.\r\n\r\nMaybe you were right, maybe we should have stayed back on the farm but I just needed to do something after what happened to M! She was so sweet and those damn raiders! The things they did to her and then they left her alive! Hanging on knowing what had just happened. \r\n\r\nWe've gotten most of our defenses set up and I'm looking forward to getting a full complement of Minutemen in this place. I sure will fill better when it's not just a few fools filling sandbags out here all alone. If all goes well we should get reinforcements by weeks end and I'll be able to come back to you and the little ones. \r\n\r\nI'm going to cut this short! more fucking sandbags to fill you know, and the faster I finish the sooner I can come home. \r\n\r\ntell the kids I love them\r\n\r\nLove always, \r\n\r\nJack\r\n\r\n</font>\r\n"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

@@ -1,0 +1,242 @@
+{
+  "FormKey": "06F035:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_OPTIONS_Terminal_02_1",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106F035_1",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_04",
+            "Object": "05D3B5:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_03",
+            "Object": "05D3B2:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_1_D",
+            "Object": "08ED65:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_06",
+            "Object": "05E2EC:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_05",
+            "Object": "05E2E9:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_02",
+            "Object": "05BCE1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_01"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_01a",
+            "Object": "05B542:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_NukaDecore_Book_Ref",
+            "Object": "06A42F:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_NukaColaDecore",
+            "Object": "05D3B1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_1_E",
+            "Object": "08ED66:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_1_TD",
+            "Object": "08ED67:BTInteriors_Project.esp"
+          }
+        ]
+      },
+      "Fragments": [
+        {
+          "FragmentIndex": 2,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106F035_1",
+          "FragmentName": "Fragment_Terminal_02"
+        },
+        {
+          "FragmentIndex": 1,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106F035_1",
+          "FragmentName": "Fragment_Terminal_01"
+        },
+        {
+          "FragmentIndex": 3,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106F035_1",
+          "FragmentName": "Fragment_Terminal_03"
+        }
+      ]
+    }
+  },
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Nuka-Cola Decor, \r\n\r\nAn optional crafting add-on which will add a new free form quest that adds perk magazines \"Nuka-Cola Digest\", that will allow you to craft Nuka-Cola item in at any settlement workbench. \r\n\r\n\r\n\r\n\r\n"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Enable Nuka-Cola Decor"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Nuka-Cola Decor,\r\n\r\nEnabling this option will add the new perk magazine \"Nuka-Cola Digest\" to the world.\r\n\r\n...Each copy of \"Nuka-Cola Digest\"  you collect, unlocks new Nuka-Cola  items items that will be added to the settlement workshop menus...\r\n\r\n"
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disable Nuka-Cola Decor"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Nuka-Cola Decor,\r\n\r\nDisabling this option will remove the new perk magazine \"Nuka-Cola Digest\" from the world. It also removes all copies of \"Nuka_Cola Digest\" from your inventory.\r\n\r\n...With no \"Nuka-Cola Digest\"  to find,  no new Nuka-Cola  items will be added to the settlement workshop menus...\r\n\r\n"
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Temporarily disable Nuka-Cola Decor"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Nuka-Cola Decor,\r\n\r\nThis option temporarily disable Nuka-Cola Decor and removes the crafting items from the workshop menu. It does not remvoe any perk magazines from your inventory or the world, you can enable the quest at any time to pick up where you left off by simply picking up any copies of  \"Nuka-Cola Digest\" that you have collected.\r\n\r\nNote...\r\nYou can use the temporarily disable option so clean up your crafting menus until you want to build more Nuka-Cola items. "
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

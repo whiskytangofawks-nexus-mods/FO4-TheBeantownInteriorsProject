@@ -1,0 +1,15 @@
+{
+  "FormKey": "24DC8C:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTint_ToyAssaultron_01_Icon",
+  "ObjectBounds": {
+    "First": "-5, -5, 0",
+    "Second": "6, 7, 22"
+  },
+  "PreviewTransform": "24DC72:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyAssaultron01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

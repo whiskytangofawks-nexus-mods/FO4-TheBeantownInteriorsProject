@@ -1,0 +1,27 @@
+{
+  "FormKey": "0AA80A:BTInteriors_Project.esp",
+  "VersionControl": 9111,
+  "EditorID": "BTint_ToyGIJoe_03d_Static",
+  "ObjectBounds": {
+    "First": "-5, -5, 1",
+    "Second": "5, 12, 21"
+  },
+  "PreviewTransform": "05518E:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\GIJoe03e.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "G.I. Joe"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

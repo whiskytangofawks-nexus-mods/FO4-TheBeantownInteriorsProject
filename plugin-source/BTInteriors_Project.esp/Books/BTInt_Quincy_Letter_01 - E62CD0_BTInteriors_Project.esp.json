@@ -1,0 +1,31 @@
+{
+  "FormKey": "E62CD0:BTInteriors_Project.esp",
+  "VersionControl": 8593,
+  "EditorID": "BTInt_Quincy_Letter_01",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "O.P. 1, Daily Report"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>\r\nO.P. 1 \r\n\r\nDaily Report\r\n\r\nStg. Lipton\r\n2nd Mass\r\nBravo Co. \r\n\r\n06:30, Easy Co. checked in for resupply before heading out on their patrol.\r\n\r\n09:00, Easy radioed in, Late as always but, they reported that they came across a nest of Molerats and dealt with them quickly. Martinez was injured, apparently it's just a flesh wound and they are continuing on the extended patrol. \r\n\r\n10:00, Nothing to report \"All's quiet on the Western Front!\" \r\n\r\n11:00, Gomez just cut himself opening a can of Cram! That idiot could hurt himself taking a piss! \r\n\r\n12:00, No word from Easy they are late as usual! \r\n\r\n1:30, Still no report from easy, I wonder if their radio is on the fritz again?\r\n\r\n2:30,  No report from Easy! \r\n\r\n3:30, Still no word from Easy, I reported in with Preston but he will not let us send Able Co. out to look for them. We just have to wait and hope for the best. \r\n\r\n4:00, Gunners are moving in! Radioed in with Preston and he says help is on the way. We will hold our ground as long as we can. \r\n\r\n</font>\r\n"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

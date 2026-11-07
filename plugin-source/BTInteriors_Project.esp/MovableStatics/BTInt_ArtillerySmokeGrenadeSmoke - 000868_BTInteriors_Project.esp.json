@@ -1,0 +1,38 @@
+{
+  "FormKey": "000868:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ArtillerySmokeGrenadeSmoke",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "FXDeleteSelfAfterGameTimer",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "fSecondsUntilDelete",
+            "Data": 0.3
+          }
+        ]
+      },
+      {
+        "Name": "MinArtillerySmokeScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MinArtilleryStart",
+            "Object": "0ADF74:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-9, 0, 3",
+    "Second": "3, 1, 10"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\SmokeGrenade01Signal.nif",
+    "Data": "0x0400000007000000000000000500000000000000C32A6A9364647300BE643C4CBD95063A64647300BE643C4CFDC36DD96464730038973CEAF673E60264647300582C5533C5442EF46464730038973CEAA6A09D25646473007801BBA0B8EC307B646473001CDB88C5"
+  },
+  "OnLocalMap": true
+}

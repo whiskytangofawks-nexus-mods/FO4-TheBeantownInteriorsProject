@@ -1,0 +1,11 @@
+{
+  "FormKey": "6BDE13:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "BTInt_DRGN_Msg_41",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" I don't trust anyone who does't drink! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

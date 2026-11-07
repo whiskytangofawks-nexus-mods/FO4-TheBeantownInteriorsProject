@@ -1,0 +1,44 @@
+{
+  "FormKey": "85D471:BTInteriors_Project.esp",
+  "VersionControl": 8519,
+  "EditorID": "BTInt_WarehouseBuildings_Floor",
+  "ObjectBounds": {
+    "First": "-256, -384, -33",
+    "Second": "128, 128, 0"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0085D471.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "08C81E:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-191.45825, -256.3745, 6.1035156E-05",
+          "Rotation": "0, -0, 1.5707964",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-192, 0, 0",
+          "Rotation": "0, -0, 1.5707964",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "01A829:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0.54174805, -256.3745, 6.1035156E-05",
+          "Rotation": "0, -0, -1.570796",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, -1.570796",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

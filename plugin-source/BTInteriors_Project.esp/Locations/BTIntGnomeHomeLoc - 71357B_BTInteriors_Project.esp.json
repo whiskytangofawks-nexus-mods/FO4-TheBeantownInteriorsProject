@@ -1,0 +1,26 @@
+{
+  "FormKey": "71357B:BTInteriors_Project.esp",
+  "VersionControl": 8590,
+  "EditorID": "BTIntGnomeHomeLoc",
+  "LocationRefTypeReferencesStatic": [
+    {
+      "LocationRefType": "0234E9:Fallout4.esm",
+      "Ref": "71357E:BTInteriors_Project.esp",
+      "Location": "70678F:BTInteriors_Project.esp",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "07828B:Fallout4.esm",
+      "Ref": "8070D7:BTInteriors_Project.esp",
+      "Location": "70678F:BTInteriors_Project.esp",
+      "Grid": "32767, 32767"
+    }
+  ],
+  "Keywords": [
+    "064EDE:Fallout4.esm",
+    "003954:Fallout4.esm"
+  ],
+  "Music": "08792C:Fallout4.esm",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0
+}

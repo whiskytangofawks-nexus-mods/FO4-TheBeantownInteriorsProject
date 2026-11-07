@@ -1,0 +1,250 @@
+{
+  "FormKey": "E381AC:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 9038,
+  "EditorID": "BTInt_OPTIONS_Terminal_03_2",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "Fragments:Terminals:TERM_BTInt_OPTIONS_Terminal__03E381AC",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_06_Halloween_D",
+            "Object": "FDF3B1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_06_Xmas_E",
+            "Object": "E381AE:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Halloween_LS_Ref",
+            "Object": "FDAF5F:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_06_Halloween_E",
+            "Object": "FDF3B0:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_XMas_LS_Ref",
+            "Object": "E26F08:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_06_Xmas_D",
+            "Object": "E381AD:BTInteriors_Project.esp"
+          }
+        ]
+      },
+      "Fragments": [
+        {
+          "FragmentIndex": 2,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Terminal__03E381AC",
+          "FragmentName": "Fragment_Terminal_02"
+        },
+        {
+          "FragmentIndex": 1,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Terminal__03E381AC",
+          "FragmentName": "Fragment_Terminal_01"
+        },
+        {
+          "FragmentIndex": 3,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Terminal__03E381AC",
+          "FragmentName": "Fragment_Terminal_03"
+        },
+        {
+          "FragmentIndex": 4,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Terminal__03E381AC",
+          "FragmentName": "Fragment_Terminal_04"
+        }
+      ]
+    }
+  },
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Seasonal Loading Screens,\r\n\r\n\r\n\r\n"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Enable Halloween Loading Screen"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling this option will show Halloween  Loading Screen."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "FDAF5F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disable Halloween Loading Screen"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling this option will hides Halloween Loading Screen."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "FDAF5F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Enable Xmas Loading Screen"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling this option will show xMas Loading Screen."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "E26F08:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disable Xmas Loading Screen"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling this option will hides xMas Loading Screen."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "E26F08:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

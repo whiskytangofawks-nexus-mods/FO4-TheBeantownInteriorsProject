@@ -1,0 +1,16 @@
+{
+  "FormKey": "9FD8DA:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_HouseKGrndAddonDeckKPostCol01b",
+  "ObjectBounds": {
+    "First": "-11, -11, -240",
+    "Second": "11, 11, 232"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\HouseKit\\BTInt_HouseKGrndAddonDeckKPostCol01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

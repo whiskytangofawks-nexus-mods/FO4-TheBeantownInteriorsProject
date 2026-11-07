@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510B6:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_22",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" Sobriety is for suckers! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

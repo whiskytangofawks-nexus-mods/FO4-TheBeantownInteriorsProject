@@ -1,0 +1,18 @@
+{
+  "FormKey": "8D1F17:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8521,
+  "EditorID": "CustomMaterialSwap038D1F15",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Architecture\\Buildings\\WallpaperSheet02.BGSM",
+      "ReplacementMaterial": "Architecture\\Buildings\\WallpaperSheet01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

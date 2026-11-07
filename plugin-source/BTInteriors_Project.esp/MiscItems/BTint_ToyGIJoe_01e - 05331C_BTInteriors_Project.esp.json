@@ -1,0 +1,24 @@
+{
+  "FormKey": "05331C:BTInteriors_Project.esp",
+  "VersionControl": 8778,
+  "EditorID": "BTint_ToyGIJoe_01e",
+  "ObjectBounds": {
+    "First": "-5, -3, 0",
+    "Second": "5, 3, 20"
+  },
+  "PreviewTransform": "0523DE:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "G.I. Joe"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\GIJoe_01a.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "20E89E:Fallout4.esm"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 5,
+  "Weight": 1.0
+}

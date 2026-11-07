@@ -1,0 +1,45 @@
+{
+  "FormKey": "033EDA:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_CarpetSq_02_Deco_Bowling",
+  "ObjectBounds": {
+    "First": "-196, -196, 0",
+    "Second": "196, 196, 1"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00033EDA.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "15CC7F:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -2.4434474",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, 2.2689404",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, -0.8726516",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, 0.69814605",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0D4456:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 0.69814456",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

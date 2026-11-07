@@ -1,0 +1,23 @@
+{
+  "FormKey": "17F7EC:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Garden_30a",
+  "ObjectBounds": {
+    "First": "-21, -14, 0",
+    "Second": "12, 13, 58"
+  },
+  "PreviewTransform": "144615:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Norton"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Traveler_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 50,
+  "Weight": 2.0
+}

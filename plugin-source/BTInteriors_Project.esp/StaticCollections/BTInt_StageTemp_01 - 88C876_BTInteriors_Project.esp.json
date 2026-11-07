@@ -1,0 +1,48 @@
+{
+  "FormKey": "88C876:BTInteriors_Project.esp",
+  "VersionControl": 8520,
+  "EditorID": "BTInt_StageTemp_01",
+  "ObjectBounds": {
+    "First": "0, -64, 0",
+    "Second": "288, 112, 78"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0088C876.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "076A4C:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -3.1415925",
+          "Scale": 1.0
+        },
+        {
+          "Position": "176, 112, 0",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.0
+        },
+        {
+          "Position": "288, -64, 0",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "077C98:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "112, 0, 0",
+          "Rotation": "-0, -0, -3.141592",
+          "Scale": 1.0
+        },
+        {
+          "Position": "176, 0, 0",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

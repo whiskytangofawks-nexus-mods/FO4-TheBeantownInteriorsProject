@@ -1,0 +1,20 @@
+{
+  "FormKey": "82D93C:BTInteriors_Project.esp",
+  "VersionControl": 8517,
+  "EditorID": "BTInt_UtilitySink",
+  "ObjectBounds": {
+    "First": "-6, 8, 72",
+    "Second": "6, 21, 82"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\UtilitySink\\BTInt_UtilitySink.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sink"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

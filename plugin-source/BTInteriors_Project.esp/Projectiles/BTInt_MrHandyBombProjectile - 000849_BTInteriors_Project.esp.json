@@ -1,0 +1,58 @@
+{
+  "FormKey": "000849:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_MrHandyBombProjectile",
+  "ObjectBounds": {
+    "First": "-6, -6, 0",
+    "Second": "6, 6, 17"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mr. Handy Fuel bomb"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\IED\\MrHandyFuelBombprojectile.nif",
+    "Data": "0x040000000400000000000000020000000100000074AC7E1164647300FEFD0268ADC0787264647300FEFD0268B329AD9264647300FEFD02680F2C2A00646473001CDB88C5131325CD6267736D6CF7E8E6"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "000852:BTInteriors_Project.esp"
+      }
+    ]
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion",
+    "AltTrigger",
+    "CanBeDisabled",
+    "CanBePickedUp"
+  ],
+  "Type": "Lobber",
+  "Gravity": 0.5,
+  "Speed": 400.0,
+  "Range": 15000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "ExplosionAltTriggerProximity": 100.0,
+  "ExplosionAltTriggerTimer": 1.5,
+  "Explosion": "000852:BTInteriors_Project.esp",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "CountdownSound": "052A0A:Fallout4.esm",
+  "DisaleSound": "0EF244:Fallout4.esm",
+  "CollisionRadius": 5.0,
+  "Lifetime": 150.0,
+  "RelaunchInterval": 0.25,
+  "CollisionLayer": "088766:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

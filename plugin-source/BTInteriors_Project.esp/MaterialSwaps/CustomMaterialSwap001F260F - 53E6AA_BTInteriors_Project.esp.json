@@ -1,0 +1,18 @@
+{
+  "FormKey": "53E6AA:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8451,
+  "EditorID": "CustomMaterialSwap001F260F",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\Signage\\SignGenericSheet02.BGSM",
+      "ReplacementMaterial": "BTInteriorsMaterials\\SetDressing\\Signage\\MRHANDYsignheet02.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

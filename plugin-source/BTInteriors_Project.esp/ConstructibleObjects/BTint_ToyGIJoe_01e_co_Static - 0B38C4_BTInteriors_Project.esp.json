@@ -1,0 +1,28 @@
+{
+  "FormKey": "0B38C4:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTint_ToyGIJoe_01e_co_Static",
+  "PickUpSound": "034921:Fallout4.esm",
+  "PutDownSound": "03C7B9:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "05331C:BTInteriors_Project.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "0A9135:BTInteriors_Project.esp",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 300
+    }
+  ]
+}

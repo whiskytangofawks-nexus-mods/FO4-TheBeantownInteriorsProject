@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510BC:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_30",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": " \" This Guy! This is the guy! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

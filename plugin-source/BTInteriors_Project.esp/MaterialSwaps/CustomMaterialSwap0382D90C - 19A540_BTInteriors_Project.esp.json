@@ -1,0 +1,12 @@
+{
+  "FormKey": "19A540:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 9085,
+  "EditorID": "CustomMaterialSwap0382D90C",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

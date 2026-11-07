@@ -1,0 +1,33 @@
+{
+  "FormKey": "059E62:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Container_Loot_Skeleton_Misc",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "070511:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "070511:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0585A4:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

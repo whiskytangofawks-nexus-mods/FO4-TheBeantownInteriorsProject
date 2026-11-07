@@ -1,0 +1,19 @@
+{
+  "FormKey": "00084D:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_FireHazardFlameFuelbomb",
+  "Model": {
+    "File": "Effects\\FXFireMedSmokey01.nif",
+    "Data": "0x04000000000000000200000000000000000000000500000006000000"
+  },
+  "Radius": 20.0,
+  "Lifetime": 16.0,
+  "TargetInterval": 0.3,
+  "Flags": [
+    "InheritDurationFromSpawnSpell",
+    "AlignToImpactNormal"
+  ],
+  "Effect": "2407FC:Fallout4.esm",
+  "Light": "15AE5B:Fallout4.esm",
+  "ImpactDataSet": "2461BB:Fallout4.esm"
+}

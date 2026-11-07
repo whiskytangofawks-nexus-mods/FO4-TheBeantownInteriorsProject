@@ -1,0 +1,11 @@
+{
+  "FormKey": "003F92:BTInteriors_Project.esp",
+  "VersionControl": 8411,
+  "EditorID": "BTInt_MagMadBomber_01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You've collected an issue of the Suicide Bomber's Guide to Survival. You can now build new explosives in the Mad Bombers Workshop."
+  },
+  "DisplayTime": 3,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

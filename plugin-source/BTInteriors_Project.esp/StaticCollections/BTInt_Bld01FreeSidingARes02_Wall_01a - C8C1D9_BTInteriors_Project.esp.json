@@ -1,0 +1,89 @@
+{
+  "FormKey": "C8C1D9:BTInteriors_Project.esp",
+  "VersionControl": 8582,
+  "EditorID": "BTInt_Bld01FreeSidingARes02_Wall_01a",
+  "ObjectBounds": {
+    "First": "-280, -295, -264",
+    "Second": "12, 12, 256"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00C8C1D9.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "9FD8D7:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-133.65771, 6.267334, -6.1035156E-05",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-133.65771, -8.020264, -6.1035156E-05",
+          "Rotation": "-0, -0, 1.570797",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8D4:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "5.9589844, -128.2002, -0.00012207031",
+          "Rotation": "-0, -0, 1.2515299E-06",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0E140C:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-195.15967, 1.5930176, -0.00012207031",
+          "Rotation": "-0, -0, -3.141592",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8CE:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-10.042969, -122.63843, 0",
+          "Rotation": "-0, -0, -3.1415913",
+          "Scale": 1.0
+        },
+        {
+          "Position": "5.6394043, -93.583984, 0",
+          "Rotation": "-0, -0, 4.7677327E-07",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8D1:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-10.362305, -167.47412, -0.00012207031",
+          "Rotation": "-0, -0, -3.1415906",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8DA:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-268.16467, 0, 0",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.1
+        },
+        {
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.1
+        }
+      ]
+    }
+  ]
+}

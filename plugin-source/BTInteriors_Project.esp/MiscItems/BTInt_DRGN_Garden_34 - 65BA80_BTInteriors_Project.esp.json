@@ -1,0 +1,44 @@
+{
+  "FormKey": "65BA80:BTInteriors_Project.esp",
+  "VersionControl": 8767,
+  "EditorID": "BTInt_DRGN_Garden_34",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DRGN_Gnome_Scipt_01",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTint_Gnome",
+            "Object": "65BA80:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Gnome_A",
+            "Object": "65BA92:BTInteriors_Project.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-11, -12, 0",
+    "Second": "13, 9, 45"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Drunken Gnome"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_AtomCat_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm",
+    "0E9447:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "6BDE0B:BTInteriors_Project.esp",
+  "Value": 50,
+  "Weight": 2.0
+}

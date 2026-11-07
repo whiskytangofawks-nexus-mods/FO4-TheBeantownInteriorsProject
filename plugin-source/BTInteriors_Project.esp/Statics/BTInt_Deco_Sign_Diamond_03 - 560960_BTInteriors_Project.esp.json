@@ -1,0 +1,16 @@
+{
+  "FormKey": "560960:BTInteriors_Project.esp",
+  "VersionControl": 8453,
+  "EditorID": "BTInt_Deco_Sign_Diamond_03",
+  "ObjectBounds": {
+    "First": "-23, -3, -39",
+    "Second": "24, 4, 39"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Signage\\SignParts\\BTInt_Deco_Sign_Diamond_03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

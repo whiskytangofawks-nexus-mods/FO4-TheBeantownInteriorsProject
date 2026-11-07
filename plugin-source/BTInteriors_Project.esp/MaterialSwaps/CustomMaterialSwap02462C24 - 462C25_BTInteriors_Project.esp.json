@@ -1,0 +1,22 @@
+{
+  "FormKey": "462C25:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8446,
+  "EditorID": "CustomMaterialSwap02462C24",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazinesHighRes\\Backside\\ComicBackBare01.BGSM",
+      "ReplacementMaterial": "PROPS\\ComicsAndMagazinesHighRes\\Backside\\ComicBackOrange.BGSM"
+    },
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazinesHighRes\\AwesomeTales\\AwesomeTales1.BGSM",
+      "ReplacementMaterial": "BTInteriorsmaterials\\PROPS\\ComicsAndMagazines\\Titter\\titter_16.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "24DC5A:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_DRGN_Garden_23_Icon",
+  "ObjectBounds": {
+    "First": "-11, -9, 0",
+    "Second": "12, 9, 46"
+  },
+  "PreviewTransform": "2497E9:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Piper_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

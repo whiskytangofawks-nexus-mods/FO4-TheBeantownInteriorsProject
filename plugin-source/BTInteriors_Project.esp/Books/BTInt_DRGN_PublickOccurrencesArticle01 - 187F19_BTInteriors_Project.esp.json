@@ -1,0 +1,35 @@
+{
+  "FormKey": "187F19:BTInteriors_Project.esp",
+  "VersionControl": 8593,
+  "EditorID": "BTInt_DRGN_PublickOccurrencesArticle01",
+  "ObjectBounds": {
+    "First": "-8, -6, 0",
+    "Second": "8, 6, 1"
+  },
+  "PreviewTransform": "21505E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Publick Occurences Special Edition"
+  },
+  "Model": {
+    "File": "Props\\NewspaperPublickOccurencesLowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<p align=\"center\">\r\n\r\n\r\nSpecial Edition\r\nDrunken Gnomes\r\nBy\r\nPiper Wright\r\n</p>[pagebreak]<p align=\"left\">\r\nAfter a failed kidnapping attempt of Drinking Buddy a mysterious group of gnomes raided Goodneighbor's Hotel Rexford and The 3rd Rail. One local described it like this, \"They were popping out of the heating vents, floorboards and ceiling tiles, It was like Charley was coming through the wire!\" This reporter doesn't know who this Charley is, probably a Synth but we should also probably keep a lookout for him too. \r\n\r\nIt's widely suspected that after disappearing into the Commonwealth they were heading to the Beantown Brewery. We can't get an interview with the locals for obvious reasons. \r\n\r\nThere is a reward for the capture of all 35 of these so called \"Drunken Gnomes\" but be warned they are considered extremely dangerous, sneaky and likely intoxicated. \r\n</p>"
+  },
+  "PickUpSound": "0BBFA8:Fallout4.esm",
+  "PutDownSound": "0BBFA9:Fallout4.esm",
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "TextOffsetX": 15,
+  "TextOffsetY": 75,
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "14DB9D:Fallout4.esm"
+}

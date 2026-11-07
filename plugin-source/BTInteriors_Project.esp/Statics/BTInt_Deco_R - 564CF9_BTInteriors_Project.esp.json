@@ -1,0 +1,16 @@
+{
+  "FormKey": "564CF9:BTInteriors_Project.esp",
+  "VersionControl": 8454,
+  "EditorID": "BTInt_Deco_R",
+  "ObjectBounds": {
+    "First": "-18, 0, -23",
+    "Second": "18, 0, 17"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Signage\\Letters\\Deco\\BTInt_Deco_R.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

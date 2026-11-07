@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510B4:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_20",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" Don't you know me from somewhere? \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

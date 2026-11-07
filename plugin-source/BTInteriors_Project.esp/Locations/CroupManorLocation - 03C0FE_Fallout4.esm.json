@@ -1,0 +1,24 @@
+{
+  "FormKey": "03C0FE:Fallout4.esm",
+  "VersionControl": 9048,
+  "EditorID": "CroupManorLocation",
+  "Version2": 15,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Croup Manor"
+  },
+  "Keywords": [
+    "064EDE:Fallout4.esm",
+    "0234F1:Fallout4.esm",
+    "083C9A:Fallout4.esm",
+    "0581DE:Fallout4.esm",
+    "0254BC:Fallout4.esm",
+    "0581C8:Fallout4.esm",
+    "247E50:Fallout4.esm"
+  ],
+  "ParentLocation": "002CF0:Fallout4.esm",
+  "Music": "02D4C2:Fallout4.esm",
+  "WorldLocationMarkerRef": "02BA8C:Fallout4.esm",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0
+}

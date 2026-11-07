@@ -1,0 +1,15 @@
+{
+  "FormKey": "24DC79:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyGIJoe_02b_Icon",
+  "ObjectBounds": {
+    "First": "-4, -5, 1",
+    "Second": "5, 7, 22"
+  },
+  "PreviewTransform": "24DC72:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\GIJoe02b.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

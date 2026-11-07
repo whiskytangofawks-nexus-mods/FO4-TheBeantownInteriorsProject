@@ -1,0 +1,31 @@
+{
+  "FormKey": "9CE70D:BTInteriors_Project.esp",
+  "VersionControl": 8549,
+  "EditorID": "BTInt_Alices_Letter",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ray"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>\r\nRay. \r\n  \r\nSorry I had to leave during the lunch rush.  I left Marla in charge till you got back.  Looks like that cleaning spree that you got the boys to do didn't end so well for them.  Instead of taking the trash to the dump, they tossed it in a gully.  I just got off the phone with Charlie and he said Obie called them down to the station and arrested them for illegal dumping and now I gotta go bail their asses out.  I got Obie on the call and the way he is carrying on you would have thought that this was the crime of the century.  Stupid son of a bitch apparently took dozens of photos of the \"crime scene\".  Top it all off the dumb fucker took their belts so they wouldn't go and off themselves.  Seriously Ray?  Killing themselves for littering?  Christ, I hate new cops.  Look I hope this won't take to long, but you may need to check on Facha and take her out for her walk. \r\n  \r\nLove you lots.  Hey babe, we'll probably laugh about this one for years to come.\r\n\r\nAlice\r\n\r\n</font>\r\n"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

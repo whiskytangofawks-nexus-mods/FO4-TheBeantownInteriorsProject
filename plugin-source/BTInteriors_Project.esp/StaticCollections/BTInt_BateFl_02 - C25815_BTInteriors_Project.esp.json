@@ -1,0 +1,56 @@
+{
+  "FormKey": "C25815:BTInteriors_Project.esp",
+  "VersionControl": 8580,
+  "EditorID": "BTInt_BateFl_02",
+  "ObjectBounds": {
+    "First": "0, -493, 0",
+    "Second": "464, 245, 3"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00C25815.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "162.63318, 106.00708, 2.5403137",
+          "Scale": 1.09
+        },
+        {
+          "Position": "324.7677, -279.12085, 2.8403015",
+          "Scale": 1.09
+        },
+        {
+          "Position": "162.63318, -353.68652, 2.9403076",
+          "Scale": 1.09
+        },
+        {
+          "Position": "162.63318, -74.36987, 2.9403076",
+          "Scale": 1.09
+        },
+        {
+          "Position": "162.63318, 64.782715, 2.6403198",
+          "Scale": 1.09
+        },
+        {
+          "Position": "324.7677, -1.9421387, 2.8403015",
+          "Scale": 1.09
+        },
+        {
+          "Position": "324.7677, 93.25708, 3.0403137",
+          "Scale": 1.09
+        }
+      ]
+    },
+    {
+      "Static": "082DAE:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.67
+        }
+      ]
+    }
+  ]
+}

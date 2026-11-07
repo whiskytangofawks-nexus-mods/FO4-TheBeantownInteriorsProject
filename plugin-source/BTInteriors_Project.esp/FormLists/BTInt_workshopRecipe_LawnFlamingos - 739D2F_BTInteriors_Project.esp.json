@@ -1,0 +1,13 @@
+{
+  "FormKey": "739D2F:BTInteriors_Project.esp",
+  "VersionControl": 8502,
+  "EditorID": "BTInt_workshopRecipe_LawnFlamingos",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Enslaved Lawn Flamingos"
+  },
+  "Items": [
+    "739D2D:BTInteriors_Project.esp",
+    "739D2E:BTInteriors_Project.esp"
+  ]
+}

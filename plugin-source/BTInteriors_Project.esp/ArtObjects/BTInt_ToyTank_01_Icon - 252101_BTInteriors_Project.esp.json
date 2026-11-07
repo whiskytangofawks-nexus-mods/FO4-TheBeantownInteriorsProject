@@ -1,0 +1,15 @@
+{
+  "FormKey": "252101:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyTank_01_Icon",
+  "ObjectBounds": {
+    "First": "-13, -7, 0",
+    "Second": "15, 6, 10"
+  },
+  "PreviewTransform": "252113:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTank.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

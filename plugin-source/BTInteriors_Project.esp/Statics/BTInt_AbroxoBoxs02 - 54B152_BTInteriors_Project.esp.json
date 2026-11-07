@@ -1,0 +1,20 @@
+{
+  "FormKey": "54B152:BTInteriors_Project.esp",
+  "VersionControl": 8452,
+  "EditorID": "BTInt_AbroxoBoxs02",
+  "ObjectBounds": {
+    "First": "-20, -22, 0",
+    "Second": "19, 21, 25"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\MrHandyBox\\BTInt_MrHandyBoxs02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Files"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

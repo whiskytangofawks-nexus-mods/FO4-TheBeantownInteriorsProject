@@ -1,0 +1,104 @@
+{
+  "FormKey": "86195C:BTInteriors_Project.esp",
+  "VersionControl": 8519,
+  "EditorID": "BTInt_MadameJealles_01",
+  "ObjectBounds": {
+    "First": "-192, 0, -41",
+    "Second": "23, 11, 38"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0086195C.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "564CF6:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-36.395508, 0, 0",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.97999996
+        },
+        {
+          "Position": "-169.52179, 0, 0",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.97999996
+        }
+      ]
+    },
+    {
+      "Static": "569087:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-103.09833, 2.3100586, -1.7924805",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.89
+        }
+      ]
+    },
+    {
+      "Static": "564CF1:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-69.61603, 2.9560547, -0.9414673",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.97999996
+        },
+        {
+          "Position": "-133.88092, 2.1699219, 0.022460938",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.97999996
+        }
+      ]
+    },
+    {
+      "Static": "56908B:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 0.97999996
+        }
+      ]
+    },
+    {
+      "Static": "560960:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-0.585083, 6.437744, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-71.536194, 6.437744, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-137.29791, 6.437744, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-38.239807, 6.3376465, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-104.001526, 6.3376465, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-169.05292, 6.3376465, -1.3479004",
+          "Rotation": "-0, -0, 3.2480202E-06",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

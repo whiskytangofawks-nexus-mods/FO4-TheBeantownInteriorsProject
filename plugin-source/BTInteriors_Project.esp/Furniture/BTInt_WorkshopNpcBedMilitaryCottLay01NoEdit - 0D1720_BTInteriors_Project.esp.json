@@ -1,0 +1,117 @@
+{
+  "FormKey": "0D1720:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 268443648,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_WorkshopNpcBedMilitaryCottLay01NoEdit",
+  "Fallout4MajorRecordFlags": [
+    "0x2000",
+    "0x10000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-34, -67, 0",
+    "Second": "34, 67, 45"
+  },
+  "PreviewTransform": "0F902D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sofa Bed"
+  },
+  "Model": {
+    "File": "Furniture\\MilitaryCot\\WorkshopMilitaryCot01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "021B18:Fallout4.esm",
+    "0BC262:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "020592:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000334:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "MustExitToTalk",
+    "IsSleepFurniture"
+  ],
+  "EnabledEntryPoints": [
+    "Right",
+    "Left"
+  ],
+  "MarkerEntryPoints": [
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    }
+  ],
+  "MarkerModel": "Markers\\SleepBed.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -6, 0",
+      "RotationZ": 90.00003,
+      "EntryTypes": [
+        "Right",
+        "Left",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x2000",
+    "MustExitToTalk"
+  ]
+}

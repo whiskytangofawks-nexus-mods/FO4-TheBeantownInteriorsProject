@@ -1,0 +1,35 @@
+{
+  "FormKey": "861986:BTInteriors_Project.esp",
+  "VersionControl": 8519,
+  "EditorID": "BTInt_Bld02FrontSidingACom_Celing_Temp",
+  "ObjectBounds": {
+    "First": "-128, -384, 223",
+    "Second": "384, 128, 224"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00861986.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "01A7F8:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, -256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, -256, 0",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

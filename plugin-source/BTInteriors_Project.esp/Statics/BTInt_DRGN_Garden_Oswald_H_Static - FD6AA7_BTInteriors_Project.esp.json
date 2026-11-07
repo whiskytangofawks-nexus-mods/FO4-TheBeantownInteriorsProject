@@ -1,0 +1,27 @@
+{
+  "FormKey": "FD6AA7:BTInteriors_Project.esp",
+  "VersionControl": 9037,
+  "EditorID": "BTInt_DRGN_Garden_Oswald_H_Static",
+  "ObjectBounds": {
+    "First": "-11, -12, 0",
+    "Second": "9, 18, 49"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Model": {
+    "File": "DRGN_SL_Meshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Oswald_H.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Drunken Gnome"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

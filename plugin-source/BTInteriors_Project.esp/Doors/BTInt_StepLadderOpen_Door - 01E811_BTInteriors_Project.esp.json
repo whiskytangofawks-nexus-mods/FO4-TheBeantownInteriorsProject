@@ -1,0 +1,22 @@
+{
+  "FormKey": "01E811:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_StepLadderOpen_Door",
+  "ObjectBounds": {
+    "First": "-19, -41, 0",
+    "Second": "19, 44, 166"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": " Step Ladder"
+  },
+  "Model": {
+    "File": "SetDressing\\StepLadder\\StepLadder_Standing.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "OpenSound": "0ED709:Fallout4.esm",
+  "AlternateTextOpen": {
+    "TargetLanguage": "English",
+    "Value": "Climb"
+  }
+}

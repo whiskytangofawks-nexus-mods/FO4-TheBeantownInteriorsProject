@@ -1,0 +1,38 @@
+{
+  "FormKey": "77E2D6:BTInteriors_Project.esp",
+  "VersionControl": 8503,
+  "EditorID": "BTInt_DLC04_Nukacade_WhacaCommieTarget_04",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "dlc04:dlc04arcadewhackamoletarget",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "scoresOnEnter"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "SingleScoringObject",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ScoredSound",
+            "Object": "04F63C:DLCNukaWorld.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-2, -6, -61",
+    "Second": "8, 19, -1"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\Games\\DLC04_Nukacade_Commie01\\BTInt_DLC04_Nukacade_Commie04.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

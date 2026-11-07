@@ -1,0 +1,51 @@
+{
+  "FormKey": "000871:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_fragGrenadeClusterProjectile_01",
+  "ObjectBounds": {
+    "First": "-2, -5, -2",
+    "Second": "2, 5, 2"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cluster Grenade"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\GrenadeFragClusterProjectile.nif",
+    "Data": "0x04000000040000000000000002000000010000008E6D245364647300FE876A015701223064647300FE876A0149E8F7D064647300FE876A010F2C2A00646473001CDB88C55409672C6267736DC1BF1D49"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "0E574F:Fallout4.esm"
+      }
+    ]
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion"
+  ],
+  "Type": "Lobber",
+  "Gravity": 0.5,
+  "Speed": 1400.0,
+  "Range": 15000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "Explosion": "000872:BTInteriors_Project.esp",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "CollisionRadius": 5.0,
+  "Lifetime": 100.0,
+  "RelaunchInterval": 0.25,
+  "CollisionLayer": "088766:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

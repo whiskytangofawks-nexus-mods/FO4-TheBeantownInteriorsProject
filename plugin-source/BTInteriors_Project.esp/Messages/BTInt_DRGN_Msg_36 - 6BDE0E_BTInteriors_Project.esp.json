@@ -1,0 +1,11 @@
+{
+  "FormKey": "6BDE0E:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "BTInt_DRGN_Msg_36",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" The more you drink the less you think! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

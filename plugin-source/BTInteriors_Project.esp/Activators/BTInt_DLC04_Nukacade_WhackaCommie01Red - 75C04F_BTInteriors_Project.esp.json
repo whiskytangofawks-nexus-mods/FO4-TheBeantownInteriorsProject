@@ -1,0 +1,523 @@
+{
+  "FormKey": "75C04F:BTInteriors_Project.esp",
+  "VersionControl": 8503,
+  "EditorID": "BTInt_DLC04_Nukacade_WhackaCommie01Red",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC04:DLC04ArcadeWhackAMole",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "StartingGameSound",
+            "Object": "04F63F:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HighScoreGlobal",
+            "Object": "0504F7:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "gameLimiterTime",
+            "Data": 30.0
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "TokenSlots",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04BD3B:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "tokens"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "EndingGameSound",
+            "Object": "04F63B:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04MQ04TutorialQuest",
+            "Object": "03E633:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "ScoreEvents",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "PointValue",
+                    "Data": 100
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "ScorePerTicket",
+            "Data": 200
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "HighScoreBoard",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore08"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore07"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore06"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore05"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore04"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore03"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore02"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "HighScore01"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BlockWorkshopInteractionKeyword",
+            "Object": "1BDBA6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FastLoopTransition",
+            "Object": "05619E:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "scoreboard",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score08"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score07"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score06"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score05"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score04"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score03"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score02"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04E138:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Score01"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FastGameLoopSound02",
+            "Object": "0560FC:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04NukaCade",
+            "Object": "0311C9:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "Lights",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "1FA275:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "LightNode01"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "GameLoopSound01",
+            "Object": "04F639:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "Moles",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "7648F2:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole01"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "775A33:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole02"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "779E84:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole03"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "77E2D5:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole04"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "77E2D6:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole05"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "775A33:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole06"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "7648F2:BTInteriors_Project.esp"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "mole07"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FastGameLoopSound01"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "TicketSlots",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "formToPlace",
+                    "Object": "04BD3A:DLCNukaWorld.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "nodeName",
+                    "Data": "Tickets"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "gameLimiterScoringEvents",
+            "Data": 99999
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "GameLoopSound02",
+            "Object": "04F63A:DLCNukaWorld.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-48, -40, 0",
+    "Second": "48, 55, 179"
+  },
+  "PreviewTransform": "055807:DLCNukaWorld.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Whac-a-Flamingo"
+  },
+  "Model": {
+    "File": "DLC04\\SetDressing\\Games\\DLC04_Nukacade_WhackaCommie01.nif",
+    "ColorRemappingIndex": 0.067,
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "75C050:BTInteriors_Project.esp"
+  },
+  "Keywords": [
+    "1CD02B:Fallout4.esm"
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

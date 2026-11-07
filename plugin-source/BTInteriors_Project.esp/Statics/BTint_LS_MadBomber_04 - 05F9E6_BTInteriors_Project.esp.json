@@ -1,0 +1,17 @@
+{
+  "FormKey": "05F9E6:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTint_LS_MadBomber_04",
+  "ObjectBounds": {
+    "First": "-95, -40, 0",
+    "Second": "93, 72, 134"
+  },
+  "PreviewTransform": "210610:Fallout4.esm",
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM000081D9.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

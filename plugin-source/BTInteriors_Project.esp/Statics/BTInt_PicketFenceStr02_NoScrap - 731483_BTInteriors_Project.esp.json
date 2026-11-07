@@ -1,0 +1,21 @@
+{
+  "FormKey": "731483:BTInteriors_Project.esp",
+  "VersionControl": 8502,
+  "EditorID": "BTInt_PicketFenceStr02_NoScrap",
+  "ObjectBounds": {
+    "First": "-64, -15, 0",
+    "Second": "64, 5, 95"
+  },
+  "PreviewTransform": "0F78FB:Fallout4.esm",
+  "Model": {
+    "File": "SetDressing\\FencesGrates\\PicketFence\\PicketFenceStr02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Picket Fence"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,42 @@
+{
+  "FormKey": "B1C23E:BTInteriors_Project.esp",
+  "VersionControl": 9086,
+  "EditorID": "BTInt_ModernDomesticSideTableLrg01_Dirty",
+  "ObjectBounds": {
+    "First": "-60, -27, 0",
+    "Second": "61, 28, 48"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Dresser"
+  },
+  "Model": {
+    "File": "SetDressing\\ModernDomestic\\ModernDomesticSideTableLrg01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "06D4BB:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "OpenSound": "123DE6:Fallout4.esm",
+  "CloseSound": "123DE7:Fallout4.esm"
+}

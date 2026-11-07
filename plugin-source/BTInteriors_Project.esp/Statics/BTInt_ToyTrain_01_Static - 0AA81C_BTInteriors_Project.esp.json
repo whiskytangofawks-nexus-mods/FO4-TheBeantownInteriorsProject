@@ -1,0 +1,27 @@
+{
+  "FormKey": "0AA81C:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyTrain_01_Static",
+  "ObjectBounds": {
+    "First": "-1, -9, 0",
+    "Second": "1, 9, 7"
+  },
+  "PreviewTransform": "04EE97:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTrainEngine01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Train Engine"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

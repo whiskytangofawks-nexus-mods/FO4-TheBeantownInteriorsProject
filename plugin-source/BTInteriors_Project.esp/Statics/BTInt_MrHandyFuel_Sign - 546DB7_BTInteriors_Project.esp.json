@@ -1,0 +1,16 @@
+{
+  "FormKey": "546DB7:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_MrHandyFuel_Sign",
+  "ObjectBounds": {
+    "First": "-47, -2, -19",
+    "Second": "47, 2, 19"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Signage\\BTInt_Sign_MH_03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

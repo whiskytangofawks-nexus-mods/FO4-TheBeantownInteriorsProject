@@ -1,0 +1,31 @@
+{
+  "FormKey": "985BC6:BTInteriors_Project.esp",
+  "VersionControl": 8534,
+  "EditorID": "BTInt_Freddys_Letter",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Freddy"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>\r\nFreddy,\r\n\r\n\tMan, this was the best fucking idea you've ever had! I thought you were nuts when you asked to borrow my camera and said you were going to spend the weekend at Nuka-World. I mean why the fuck would you want to go to that hell hole with all the brats and fake happy people. You were fucking right although it must have sucked for you! When you fucking came back with photos of the new Nuka-Girl Rocket suit and said we were gonna make knock offs I still thought you were crazy!\r\n\r\n \tJust an FYI I was a little pissed at you for taking my camera! I missed a chance to take some hot photos of the girl next door in the shower! Man she looked fucking amazing. I really hope she forgets to close the curtain again! \r\n\r\n \tBack on topic, we are making mad cash with these cheap imitations. Fucking Idiots will pay anything for something that says Nuka-Cola on it! I think I've sold our last Rocket Suit about ten times now. Fucking Idiots, I even sold the last one, then sold the last one again to the next person in line and they fucking still didn't get it. I'm marking them up by 50% of retail for the originals and people still happily pay! What did you say you were making these out of by the way? That ain't leather, I know that much! \r\n\r\n \tTo bad we couldn't have gotten a look at the Pint Sized Slasher costumes too. We actually sold out of them the first day they went on sale. Next year we gotta try to have more knock offs like the Nuka-Girl stuff. \r\n\r\n\t I think after the holiday, when things cool down we should head out to Vegas and spend some of this cash. I know, I know you said you didn't want to go until the grand opening of the Sierra Madre but, every fucking time I look they have another construction delay. I don't think that place will ever open and if it does it's been hyped to death. I bet it won't live up to it. \r\n\r\n \tA guy I know from hanging out at The Sand Bar, told me about this place called The Gomorrah or something like that. He said the slots are as loose as the women. I was thinking we could check it out. I mean really man, what's the worst that could happen? We get lucky even if we lose at the tables! \r\n\r\n\tGot to run, here comes another mark, I mean hottie, I mean customer  that I think I should try to slip into a Nuka-Girl Rocket Suit! Wouldn't mind slipping her something else but the guy she's with looks like a marine or some other kind of meat head! Damn, if he were off killing commies like he should be, I'd be all over that! \r\n\r\nAnyway think about Vegas!\r\n\r\nTony\r\n\r\n</font>\r\n"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

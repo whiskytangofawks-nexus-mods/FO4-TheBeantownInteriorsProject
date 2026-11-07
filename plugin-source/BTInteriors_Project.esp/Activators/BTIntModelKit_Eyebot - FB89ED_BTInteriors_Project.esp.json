@@ -1,0 +1,42 @@
+{
+  "FormKey": "FB89ED:BTInteriors_Project.esp",
+  "VersionControl": 9036,
+  "EditorID": "BTIntModelKit_Eyebot",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ModelBotKitScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "OBJLunchboxKidsRobotBuild",
+            "Object": "1F252D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pBotModelSentry",
+            "Object": "FB89EE:BTInteriors_Project.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-4, -6, 0",
+    "Second": "4, 6, 4"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ralphy Model Kit"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\ModelKitRobot.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Build"
+  },
+  "Flags": []
+}

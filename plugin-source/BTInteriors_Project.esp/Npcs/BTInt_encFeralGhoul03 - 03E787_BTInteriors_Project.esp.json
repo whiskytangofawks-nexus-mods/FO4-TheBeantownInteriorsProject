@@ -1,0 +1,178 @@
+{
+  "FormKey": "03E787:BTInteriors_Project.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9046,
+  "EditorID": "BTInt_encFeralGhoul03",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -23, 0",
+    "Second": "22, 23, 117"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 22,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 15
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3644",
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "22D0F3:Fallout4.esm",
+  "Voice": "09B20A:Fallout4.esm",
+  "DefaultTemplate": "0758AD:Fallout4.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "0758AD:Fallout4.esm",
+    "SpellListTemplate": "0758AD:Fallout4.esm",
+    "AiDataTemplate": "0758AD:Fallout4.esm",
+    "AiPackagesTemplate": "0758AD:Fallout4.esm",
+    "ScriptTemplate": "0758AD:Fallout4.esm",
+    "DefPackListTemplate": "0758AD:Fallout4.esm",
+    "AttackDataTemplate": "0758AD:Fallout4.esm"
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "AttackRace": "06B4EC:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 30.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 45.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 80.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 30.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "215CD8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "05E142:Fallout4.esm",
+          "Value": 1,
+          "FunctionType": "Add"
+        }
+      ]
+    },
+    {
+      "Default": true
+    },
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "05E143:Fallout4.esm",
+          "Value": 1,
+          "FunctionType": "Add"
+        }
+      ]
+    },
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "05E141:Fallout4.esm",
+          "Value": 1,
+          "FunctionType": "Add"
+        }
+      ]
+    },
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "05E140:Fallout4.esm",
+          "Value": 1,
+          "FunctionType": "Add"
+        }
+      ]
+    }
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mr. Penuchi"
+  },
+  "CalculatedHealth": 180,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "09990E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.05,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "098175:Fallout4.esm",
+  "DefaultOutfit": "0A0780:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

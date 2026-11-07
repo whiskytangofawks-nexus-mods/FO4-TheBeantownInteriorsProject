@@ -1,0 +1,41 @@
+{
+  "FormKey": "B3A19A:BTInteriors_Project.esp",
+  "VersionControl": 8572,
+  "EditorID": "BTInt_RedChair_Temp",
+  "ObjectBounds": {
+    "First": "-40, -72, 0",
+    "Second": "61, 8, 56"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00B3A19A.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "1A7245:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "5.8476562, -35.717773, -0.36297607",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1A7246:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1A7244:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0, -64, 0",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

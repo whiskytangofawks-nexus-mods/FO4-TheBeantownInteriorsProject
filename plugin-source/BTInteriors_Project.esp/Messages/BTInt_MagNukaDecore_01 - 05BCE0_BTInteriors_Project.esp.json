@@ -1,0 +1,11 @@
+{
+  "FormKey": "05BCE0:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_MagNukaDecore_01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You've collected an issue of Nuka-Cola Digest. You can now craft new Nuka-Cola Decorations. Each copy of Nuka-Cola Digest Unlocks new items to build."
+  },
+  "DisplayTime": 3,
+  "Swf": "Components\\Quest Vault Boys\\Miscellaneous Quests\\DefaultBoy.swf"
+}

@@ -1,0 +1,97 @@
+{
+  "FormKey": "C8C1CE:BTInteriors_Project.esp",
+  "VersionControl": 8582,
+  "EditorID": "BTInt_Bld01FreeSidingARes02_Wall_02",
+  "ObjectBounds": {
+    "First": "-93, -22, -264",
+    "Second": "140, 421, 256"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00C8C1CE.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "9FD8D7:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "135.4674, 284.4065, -6.1035156E-05",
+          "Scale": 1.0
+        },
+        {
+          "Position": "120.17993, 284.4065, -6.1035156E-05",
+          "Rotation": "-0, -0, -3.1415925",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8D4:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "136.38525, 35.263916, -0.00015258789",
+          "Rotation": "0, -0, 1.847744E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "122.063965, 124.32666, -0.00012207031",
+          "Rotation": "0, -0, -3.1415918",
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, -16.001953, -0.00012207031",
+          "Rotation": "-0, -0, 1.5707972",
+          "Scale": 1.0
+        },
+        {
+          "Position": "34.616333, 0.31933594, -0.00012207031",
+          "Rotation": "-0, -0, -1.5707946",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0E140C:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "128.07275, 345.90845, -0.00012207031",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8CE:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "137.06592, 124.326904, 0",
+          "Rotation": "0, -0, 9.834768E-07",
+          "Scale": 1.0
+        },
+        {
+          "Position": "121.383545, 35.26367, 0",
+          "Rotation": "0, -0, -3.1415925",
+          "Scale": 1.0
+        },
+        {
+          "Position": "34.616455, -15.682373, 0",
+          "Rotation": "-0, -0, 1.5707965",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "-0, -0, -1.5707954",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8DA:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "128.20032, -10.042969, 0",
+          "Scale": 1.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "FormKey": "A284F3:BTInteriors_Project.esp",
+  "VersionControl": 8553,
+  "EditorID": "BTInt_Lamplight_Holotape",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 3, 1"
+  },
+  "PreviewTransform": "0995A5:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lamplight Daycare"
+  },
+  "Model": {
+    "File": "Props\\Holotape_Prop.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "PickUpSound": "0BBFA8:Fallout4.esm",
+  "PutDownSound": "0BBFA9:Fallout4.esm",
+  "Data": {
+    "MutagenObjectType": "HolotapeTerminal",
+    "Terminal": "A2C945:BTInteriors_Project.esp"
+  }
+}

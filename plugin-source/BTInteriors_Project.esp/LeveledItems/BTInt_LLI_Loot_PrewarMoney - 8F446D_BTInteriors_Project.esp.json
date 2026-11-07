@@ -1,0 +1,59 @@
+{
+  "FormKey": "8F446D:BTInteriors_Project.esp",
+  "VersionControl": 8522,
+  "EditorID": "BTInt_LLI_Loot_PrewarMoney",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 25,
+        "ChanceNone": 0.1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 3,
+        "ChanceNone": 0.15
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 4,
+        "ChanceNone": 0.3
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 5,
+        "ChanceNone": 0.5
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 6,
+        "ChanceNone": 0.75
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "059B02:Fallout4.esm",
+        "Count": 7,
+        "ChanceNone": 0.9
+      }
+    }
+  ]
+}

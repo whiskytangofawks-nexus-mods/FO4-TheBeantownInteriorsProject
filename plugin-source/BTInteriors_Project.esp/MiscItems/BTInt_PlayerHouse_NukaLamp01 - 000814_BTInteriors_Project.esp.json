@@ -1,0 +1,30 @@
+{
+  "FormKey": "000814:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_PlayerHouse_NukaLamp01",
+  "ObjectBounds": {
+    "First": "-9, -11, 0",
+    "Second": "11, 9, 46"
+  },
+  "PreviewTransform": "248D42:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Lamp"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\NukaLamp\\BTInt_NukaColaLamp01.nif",
+    "Data": "0x0400000004000000000000000200000001000000DB7B00FD64647300EA8E64990217069E64647300EA8E64991CFED37E64647300EA8E64990F2C2A00646473001CDB88C503B6BC5F6267736DD5B613D1"
+  },
+  "Value": 7,
+  "Weight": 3.5,
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 3
+    }
+  ]
+}

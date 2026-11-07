@@ -1,0 +1,18 @@
+{
+  "FormKey": "9928CB:BTInteriors_Project.esp",
+  "VersionControl": 8534,
+  "EditorID": "BTInt_NukaGirlBoxsOpen04",
+  "ObjectBounds": {
+    "First": "-20, -17, 0",
+    "Second": "10, 17, 23"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Box"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\NukaGirl\\BTInt_NukaGirlBoxsOpen04.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "OnLocalMap": true
+}

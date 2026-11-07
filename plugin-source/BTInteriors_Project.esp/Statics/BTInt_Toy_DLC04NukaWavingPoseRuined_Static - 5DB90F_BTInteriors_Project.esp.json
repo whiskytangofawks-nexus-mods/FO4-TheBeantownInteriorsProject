@@ -1,0 +1,27 @@
+{
+  "FormKey": "5DB90F:BTInteriors_Project.esp",
+  "VersionControl": 8483,
+  "EditorID": "BTInt_Toy_DLC04NukaWavingPoseRuined_Static",
+  "ObjectBounds": {
+    "First": "-16, -7, 0",
+    "Second": "10, 8, 36"
+  },
+  "PreviewTransform": "04EE9A:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\CartoonCharacters\\BTInt_ToyNukaWavingPose.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bottle Toy"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

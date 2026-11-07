@@ -1,0 +1,27 @@
+{
+  "FormKey": "0B21EC:BTInteriors_Project.esp",
+  "VersionControl": 9111,
+  "EditorID": "BTInt_ToyLibertyPrime_01_Static",
+  "ObjectBounds": {
+    "First": "-10, -6, 0",
+    "Second": "10, 4, 38"
+  },
+  "PreviewTransform": "0B21ED:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\LibertyPrimeToy.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Liberty Prime Toy"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,27 @@
+{
+  "FormKey": "66434C:BTInteriors_Project.esp",
+  "VersionControl": 8488,
+  "EditorID": "BTInt_DRGN_Garden_36_Static",
+  "ObjectBounds": {
+    "First": "-12, -10, 0",
+    "Second": "12, 12, 52"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Cappy_02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Drunken Gnome"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

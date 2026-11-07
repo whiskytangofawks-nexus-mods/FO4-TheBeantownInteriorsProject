@@ -1,0 +1,22 @@
+{
+  "FormKey": "05F228:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8396,
+  "EditorID": "CustomMaterialSwap01003F97",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Grognak\\GrognakApril.BGSM",
+      "ReplacementMaterial": "BTInteriorsMaterials\\PROPS\\ComicsAndMagazines\\MadBomber\\MadBomber_03.bgsm"
+    },
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Backside\\ComicBackLightBlue.BGSM",
+      "ReplacementMaterial": "BTInteriorsMaterials\\PROPS\\ComicsAndMagazines\\MadBomber\\MadBomber_Back.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

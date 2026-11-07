@@ -1,0 +1,18 @@
+{
+  "FormKey": "535F83:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8451,
+  "EditorID": "CustomMaterialSwap0011546B",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Architecture\\Unique\\GoodNeighbor\\GoodNeighborSigns01.BGSM",
+      "ReplacementMaterial": "BTInteriorsmaterials\\Architecture\\Unique\\Goodneighbor\\robinsonssigns02.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

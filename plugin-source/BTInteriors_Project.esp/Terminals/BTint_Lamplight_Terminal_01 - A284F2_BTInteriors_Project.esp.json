@@ -1,0 +1,256 @@
+{
+  "FormKey": "A284F2:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 8553,
+  "EditorID": "BTint_Lamplight_Terminal_01",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-20, -24, 56",
+    "Second": "20, 19, 93"
+  },
+  "WelcomeText": {
+    "TargetLanguage": "English",
+    "Value": "..............The Aftermath .............."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "The Aftermath"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOn.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0286E6:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0A56D7:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 1"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Oh my god! The fools have gone and done it! The bombs are falling, we can see flashes of light and mushroom clouds. \r\n\r\nThe windows all blew out but fortunately our core curriculum revolves around the principals of \"Duck and Cover\" and patriotism. The children only received some minor cuts and bruises since they all know just what to do and were under their desks as soon as we heard the first explosion. \r\n\r\nMiss Landers has patch them all up and the new intern Penny is comforting them in the play area. \r\n\r\nHopefully some of the parents start to filter in to pick up their children if they are even still alive. \r\n"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 7"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "No such luck, No parents have retrieved their children. We haven't even seen Police Officer Medford, Gus the Fireman, or even any Military presence in the town. I've only seen a group of men ransacking and looting the house across the street. \r\n\r\nWe've been hold up in the daycare center for a week now and I'm not sure what to do. We only have one working car, Penny's little Flea and it can't hold us all. In the morning I think we are going to pack Penny and the smallest of the children up in it and send her off to D.C.. At least we can save some of the children and D.C. has to be better off then we are. It's the capital and surely well defended. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 8"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "It's 5am and we have sent Penny off. It was hard and the children were really upset. For some reason they just love that girl. I'm not sure why, she gets on my nerves! \r\n\r\nMiss Landers and I will stay here with the older children for a time but we may try to make it into the city to look for help. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 14"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "It's odd, I think the children are changing! They are not eating as much, which is good because we don't have a lot of food in the first place but, they just seem different. They are also not talking as much which is also good! I couldn't shut them up at first and with the looters around I didn't want to draw attention to ourselves. \r\n\r\nMaybe they're in shock or going through some sort of depression. I just don't know but Mrs. Landers is keeping a close eye on them.  "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 20"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "No, it's not shock or depression! it's something else but nothing I've ever read about in the Civil Defense Handbooks. I think it's the radiation, the Fallout it's having an unexpected effect on them, though us adults seem to be doing just fine"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 22"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 6,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "One of the brats attacked Miss Landers! She was bitten on the leg and when it happened the rest of them all went into a frenzy. We've locked them in the play pen and only toss food and water in now. They are not coming out again! I've always hated children! "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 30"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 7,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Miss Landers leg is infected and it looks bad. I've pumped her full of Med-X and am keeping an eye on her but she can't even walk now. I'm on my own with these little brats and they are actin stranger by the day. I just don't know what to do.  "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 50"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 8,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I woke up this morning to find Miss Landers had overdosed on the last of our Med-X she was holding a scrap of paper that only said  \"God Forgive me\". I can't believe that bitch would take the easy way out and leave me all alone. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 53"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 9,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "The brats are all in a rage, clawing and scratching at the fence trying to get out. They won't eat anything and just grown, growl at me. I've never been so afraid. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 54"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 10,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "One of the little fuckers got out and tried to attack me! I had to bash his head in with a 2x4! I can't believe I killed a child! I had no choice, God I had no choice. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 60"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 11,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "That's it! It's them or me! I'm not going to die for some abandoned children my life is more important. I have a lot to accomplish still! \r\n\r\nI'm doing what I have to and will just have to learn to live with it! "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath Day 80"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 12,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I'm out of food, I killed the poor children, what kind of a person am I? On top of all of that I can feel that I'm changing to. None of this was in the handbooks how could the Government have been so wrong? \r\n\r\nI hope Penny and the others are better off in the capital\r\n\r\nMiss Landers was right! \"God Forgive us!\" I'm not going to change like the children did. I guess I'll just take the easy way out too. \r\n\r\nIf anyone finds this please forgive us. \r\n\r\nPrinciple Haskell "
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

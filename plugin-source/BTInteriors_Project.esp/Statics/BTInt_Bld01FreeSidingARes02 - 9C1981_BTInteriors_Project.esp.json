@@ -1,0 +1,20 @@
+{
+  "FormKey": "9C1981:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 16,
+  "VersionControl": 8542,
+  "EditorID": "BTInt_Bld01FreeSidingARes02",
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "ObjectBounds": {
+    "First": "-320, -592, -240",
+    "Second": "538, 476, 615"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\SmallTown\\BTInt_Bld01FreeSidingARes02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

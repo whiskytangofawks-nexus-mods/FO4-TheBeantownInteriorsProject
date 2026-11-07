@@ -1,0 +1,23 @@
+{
+  "FormKey": "17F7DD:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Garden_15a",
+  "ObjectBounds": {
+    "First": "-11, -15, 0",
+    "Second": "12, 21, 45"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Al Coholic"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Longfellow_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 50,
+  "Weight": 2.0
+}

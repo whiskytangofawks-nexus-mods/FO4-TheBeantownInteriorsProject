@@ -1,0 +1,58 @@
+{
+  "FormKey": "8D1F69:BTInteriors_Project.esp",
+  "VersionControl": 8521,
+  "EditorID": "BTInt_OTB_Sign",
+  "ObjectBounds": {
+    "First": "-18, 0, -36",
+    "Second": "82, 6, 35"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM008D1F69.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "564CF7:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "56095B:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "63.577087, 4.2453613, -5.503418",
+          "Scale": 0.78999996
+        },
+        {
+          "Position": "0.11071777, 4.2453613, -5.503418",
+          "Scale": 0.78999996
+        },
+        {
+          "Position": "30.896423, 3.8359375, -5.503418",
+          "Scale": 0.78999996
+        }
+      ]
+    },
+    {
+      "Static": "5690A3:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "29.649292, 0, 0",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "569083:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "65.95758, 0, 0",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

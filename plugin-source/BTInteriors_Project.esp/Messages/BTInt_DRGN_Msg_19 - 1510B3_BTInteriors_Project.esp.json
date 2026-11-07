@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510B3:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_19",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" Can you spare a liver? Mine seems to be Broken! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

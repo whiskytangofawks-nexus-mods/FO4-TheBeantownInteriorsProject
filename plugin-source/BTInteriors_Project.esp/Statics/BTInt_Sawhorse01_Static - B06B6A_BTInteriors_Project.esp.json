@@ -1,0 +1,20 @@
+{
+  "FormKey": "B06B6A:BTInteriors_Project.esp",
+  "VersionControl": 8571,
+  "EditorID": "BTInt_Sawhorse01_Static",
+  "ObjectBounds": {
+    "First": "-39, -19, 0",
+    "Second": "40, 21, 68"
+  },
+  "Model": {
+    "File": "SetDressing\\Construction\\SawHorse01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Plywood"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

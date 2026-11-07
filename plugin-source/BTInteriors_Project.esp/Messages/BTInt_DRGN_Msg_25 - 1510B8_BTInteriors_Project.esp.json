@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510B8:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_25",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" No I am the King of Beers! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

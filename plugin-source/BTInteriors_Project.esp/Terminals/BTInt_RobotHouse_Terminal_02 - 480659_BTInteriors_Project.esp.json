@@ -1,0 +1,118 @@
+{
+  "FormKey": "480659:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8447,
+  "EditorID": "BTInt_RobotHouse_Terminal_02",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-17, -28, -1",
+    "Second": "11, 27, 100"
+  },
+  "HeaderText": {
+    "TargetLanguage": "English",
+    "Value": "Robinson's Robots Repair Dept."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Speedies Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnImprovised.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "01D7D8:Fallout4.esm",
+    "0FCB12:Fallout4.esm",
+    "224A6B:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "-3.336, -67.322, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There were some really nice robots in New Vegas and I was even able to bring a few back. It kind of sucks that I couldn't get the one I wanted but I just didn't want to die!"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Secretions"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Man those things are impressive and they look fast as hell. I wish I could have gotten my hands on one but just before I came back they got some sort of upgrade and they kind of scared the shit out of me after that."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "ED-E"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I found this old Eyebot in a Mojave Express office. I got him up and runny fairly easily but he keeps trying to get to some place called Navarro, even after I tried to reprogram him. \r\n\r\nI've just shut him down until I can wipe his memory or find the parts to fix whatever malfunction is going on. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Fisto"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Fisto is fast but not on the track! I can't even get him to run and I won't even talk about what he wants to do to me!"
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

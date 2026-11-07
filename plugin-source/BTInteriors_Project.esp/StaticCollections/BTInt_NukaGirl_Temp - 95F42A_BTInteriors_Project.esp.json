@@ -1,0 +1,88 @@
+{
+  "FormKey": "95F42A:BTInteriors_Project.esp",
+  "VersionControl": 8533,
+  "EditorID": "BTInt_NukaGirl_Temp",
+  "ObjectBounds": {
+    "First": "-126, -101, -103",
+    "Second": "103, 387, 240"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0095F42A.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "03407E:DLCNukaWorld.esm",
+      "Placements": [
+        {
+          "Position": "-51.651367, 56.660156, 81.45874",
+          "Rotation": "1.1725489, -0.46017084, 0.5227345",
+          "Scale": 0.66999996
+        }
+      ]
+    },
+    {
+      "Static": "0F3BBC:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-54.15039, 315.4746, 216.1001",
+          "Rotation": "0, -0, 4.712391",
+          "Scale": 0.74
+        }
+      ]
+    },
+    {
+      "Static": "080D89:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-102.14844, 363.375, 232",
+          "Rotation": "0, -0, 4.7683733E-07",
+          "Scale": 0.75
+        },
+        {
+          "Position": "-102.14844, 267.375, 232",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 0.75
+        },
+        {
+          "Position": "-6.1484375, 267.375, 232",
+          "Rotation": "0, -0, 3.1415935",
+          "Scale": 0.75
+        },
+        {
+          "Position": "-6.1503906, 363.375, 232",
+          "Rotation": "0, -0, 1.5707972",
+          "Scale": 0.75
+        }
+      ]
+    },
+    {
+      "Static": "041580:DLCNukaWorld.esm",
+      "Placements": [
+        {
+          "Rotation": "0.7860166, 0.83624744, 4.8220024",
+          "Scale": 0.17999999
+        }
+      ]
+    },
+    {
+      "Static": "080D87:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-102.14844, 363.375, 232",
+          "Scale": 0.75
+        },
+        {
+          "Position": "-102.14844, 267.375, 232",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 0.75
+        },
+        {
+          "Position": "-6.1484375, 267.375, 232",
+          "Rotation": "0, -0, 3.1415935",
+          "Scale": 0.75
+        }
+      ]
+    }
+  ]
+}

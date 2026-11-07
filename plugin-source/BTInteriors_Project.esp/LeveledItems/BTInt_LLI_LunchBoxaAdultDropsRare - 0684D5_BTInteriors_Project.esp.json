@@ -1,0 +1,68 @@
+{
+  "FormKey": "0684D5:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_LLI_LunchBoxaAdultDropsRare",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D3:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0684D4:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

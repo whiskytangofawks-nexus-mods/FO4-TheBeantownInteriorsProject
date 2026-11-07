@@ -1,0 +1,16 @@
+{
+  "FormKey": "02FCF1:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_PlayerHouse_HvacUnit01",
+  "ObjectBounds": {
+    "First": "-29, -55, 0",
+    "Second": "24, 30, 211"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse\\PlayerHouse_HvacUnit01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

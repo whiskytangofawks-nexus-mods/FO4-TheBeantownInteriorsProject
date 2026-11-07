@@ -1,0 +1,21 @@
+{
+  "FormKey": "17822E:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_PlayerHouse_Ruin_Stove01",
+  "ObjectBounds": {
+    "First": "-33, -36, 0",
+    "Second": "33, 27, 83"
+  },
+  "PreviewTransform": "1A03DB:Fallout4.esm",
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_KitchenStove01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stove"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

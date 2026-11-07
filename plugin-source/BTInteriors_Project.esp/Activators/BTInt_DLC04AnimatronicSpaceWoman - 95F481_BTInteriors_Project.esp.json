@@ -1,0 +1,48 @@
+{
+  "FormKey": "95F481:BTInteriors_Project.esp",
+  "VersionControl": 8533,
+  "EditorID": "BTInt_DLC04AnimatronicSpaceWoman",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC04:DLC04_AnimatronicControlSSScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicNamesRemoved",
+            "Object": "00A520:DLCNukaWorld.esm",
+            "Alias": 14
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04GZTrackingQuest",
+            "Object": "01E34C:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicActivateTextBlank",
+            "Object": "0448A5:DLCNukaWorld.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-42, -26, 0",
+    "Second": "43, 18, 134"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Captain Casmos Animatronic"
+  },
+  "Model": {
+    "File": "Actors\\DLC04\\Animatronic\\AnimatronicSpaceWoman.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Take Spacesuit"
+  },
+  "Flags": []
+}

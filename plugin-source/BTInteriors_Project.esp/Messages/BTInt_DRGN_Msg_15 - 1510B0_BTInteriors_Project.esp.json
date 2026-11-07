@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510B0:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_15",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" I certainly do not drink all the time.\r\nI have to sleep you know. \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

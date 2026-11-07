@@ -1,0 +1,84 @@
+{
+  "FormKey": "FB00A8:BTInteriors_Project.esp",
+  "VersionControl": 9036,
+  "EditorID": "TinkersToys_O3",
+  "ObjectBounds": {
+    "First": "-97, -4, -42",
+    "Second": "54, 4, 39"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00FB00A8.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "55C5AE:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "36.055786, -5.633789, -1.0288696",
+          "Rotation": "-0, -0, 2.0238442E-06",
+          "Scale": 1.25
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-74.227295, 0, 0",
+          "Rotation": "-0, -0, 4.4048375E-06",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "-0, -0, 4.4048375E-06",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "55C5A8:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-71.90677, -4.196289, -1.9544067",
+          "Rotation": "-0, -0, 2.0238442E-06",
+          "Scale": 1.56
+        }
+      ]
+    },
+    {
+      "Static": "55C5A2:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "4.0279236, -3.6855469, -8.247864",
+          "Rotation": "-0, -0, 2.0238442E-06",
+          "Scale": 1.43
+        }
+      ]
+    },
+    {
+      "Static": "560960:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "36.245605, -0.91748047, 0",
+          "Rotation": "-0, -0, 4.4048375E-06",
+          "Scale": 0.77
+        },
+        {
+          "Position": "-37.382812, -0.9169922, 0",
+          "Rotation": "-0, -0, 4.4048375E-06",
+          "Scale": 0.77
+        }
+      ]
+    },
+    {
+      "Static": "55C59E:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-35.826447, -3.6855469, -8.844177",
+          "Rotation": "-0, -0, 2.0238442E-06",
+          "Scale": 1.28
+        }
+      ]
+    }
+  ]
+}

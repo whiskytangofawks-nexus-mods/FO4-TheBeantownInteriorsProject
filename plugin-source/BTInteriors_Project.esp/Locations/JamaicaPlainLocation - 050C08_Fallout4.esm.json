@@ -1,0 +1,71 @@
+{
+  "FormKey": "050C08:Fallout4.esm",
+  "VersionControl": 9054,
+  "EditorID": "JamaicaPlainLocation",
+  "Version2": 7,
+  "PersistentActorReferencesAdded": [
+    {
+      "Actor": "05CB26:BTInteriors_Project.esp",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "2, -16"
+    }
+  ],
+  "LocationRefTypeReferencesAdded": [
+    {
+      "LocationRefType": "07828B:Fallout4.esm",
+      "Ref": "111830:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "07828B:Fallout4.esm",
+      "Ref": "111834:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "1E819A:Fallout4.esm",
+      "Ref": "05C838:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "1E819A:Fallout4.esm",
+      "Ref": "05C83B:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "02FD6F:Fallout4.esm",
+      "Ref": "0E9B89:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "038C13:Fallout4.esm",
+      "Ref": "1AE2EF:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -17"
+    }
+  ],
+  "InitiallyDisabledReferencesAdded": [
+    "05CB26:BTInteriors_Project.esp"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Jamaica Plain"
+  },
+  "Keywords": [
+    "0581C9:Fallout4.esm",
+    "064EDE:Fallout4.esm",
+    "0581DE:Fallout4.esm",
+    "0254BC:Fallout4.esm",
+    "083C9A:Fallout4.esm",
+    "0234F1:Fallout4.esm"
+  ],
+  "ParentLocation": "002CF0:Fallout4.esm",
+  "WorldLocationMarkerRef": "05E630:Fallout4.esm",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0,
+  "Color": "#0080FF00"
+}

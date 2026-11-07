@@ -1,0 +1,15 @@
+{
+  "FormKey": "2520FD:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyMotorcycle_01_Icon",
+  "ObjectBounds": {
+    "First": "-3, -9, 0",
+    "Second": "3, 9, 9"
+  },
+  "PreviewTransform": "25210F:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyMotorcycle_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

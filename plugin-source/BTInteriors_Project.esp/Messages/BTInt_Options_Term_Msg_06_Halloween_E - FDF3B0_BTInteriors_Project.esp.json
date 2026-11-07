@@ -1,0 +1,11 @@
+{
+  "FormKey": "FDF3B0:BTInteriors_Project.esp",
+  "VersionControl": 9038,
+  "EditorID": "BTInt_Options_Term_Msg_06_Halloween_E",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Halloween Loading Screens Enabled.\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

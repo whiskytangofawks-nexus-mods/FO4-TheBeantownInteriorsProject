@@ -1,0 +1,18 @@
+{
+  "FormKey": "EE73B4:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8786,
+  "EditorID": "CustomMaterialSwap03000818",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "BTInteriorsMaterials\\SetDressing\\PlayerHouse_Ruin\\BTInt_Nukalamp.bgsm",
+      "ReplacementMaterial": "BTInteriorsMaterials\\SetDressing\\PlayerHouse_Ruin\\btint_nukalamp01.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

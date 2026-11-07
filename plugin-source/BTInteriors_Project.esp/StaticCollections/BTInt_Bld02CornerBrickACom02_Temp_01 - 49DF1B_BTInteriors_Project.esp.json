@@ -1,0 +1,158 @@
+{
+  "FormKey": "49DF1B:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_Bld02CornerBrickACom02_Temp_01",
+  "ObjectBounds": {
+    "First": "-201, -162, -247",
+    "Second": "440, 350, 527"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0049DF1B.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "090F34:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-116.25073, 40.91577, 230.06055",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092AAB:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-45.697266, 263.97534, 5.0706787",
+          "Rotation": "-0, -0, 1.5707965",
+          "Scale": 0.79999995
+        }
+      ]
+    },
+    {
+      "Static": "343870:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "13.029785, 349.39648, -7.300415",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0949F3:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "133.50269, -30.513428, 235.26135",
+          "Rotation": "-0, -0, -1.5707957",
+          "Scale": 0.79999995
+        },
+        {
+          "Position": "133.50269, -30.513428, 209.9707",
+          "Rotation": "-0, -0, -1.5707957",
+          "Scale": 0.79999995
+        },
+        {
+          "Position": "133.50269, 108.91797, 209.87097",
+          "Rotation": "6.556513E-07, -0, -1.5707957",
+          "Scale": 0.79999995
+        }
+      ]
+    },
+    {
+      "Static": "092AB5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "133.50269, 262.51782, 209.87073",
+          "Rotation": "6.556513E-07, -0, 1.5707967",
+          "Scale": 0.79999995
+        }
+      ]
+    },
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "128.45068, 195.57837, 5.1707764",
+          "Scale": 0.77
+        },
+        {
+          "Position": "128.45068, -1.5415039, 5.1707764",
+          "Scale": 0.77
+        },
+        {
+          "Position": "-68.66943, -1.5415039, 5.1707764",
+          "Scale": 0.77
+        },
+        {
+          "Position": "-68.66943, 195.57837, 5.1707764",
+          "Scale": 0.77
+        }
+      ]
+    },
+    {
+      "Static": "092ABB:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "24.60205, -51.592285, 5.1707764",
+          "Rotation": "0, -0, 1.5707967",
+          "Scale": 0.58
+        }
+      ]
+    },
+    {
+      "Static": "07BA7D:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "189.22388, 217.80566, 6.0250244",
+          "Rotation": "3.8743025E-07, -1.8474111E-13, -3.141592",
+          "Scale": 0.79999995
+        },
+        {
+          "Position": "189.42407, 13.640625, 6.0250244",
+          "Rotation": "3.8743025E-07, -1.8474111E-13, -3.141592",
+          "Scale": 0.79999995
+        },
+        {
+          "Position": "184.13525, 262.6267, 6.0250244",
+          "Rotation": "3.8743025E-07, -1.8474111E-13, 1.5707968",
+          "Scale": 0.79999995
+        }
+      ]
+    },
+    {
+      "Static": "090F29:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "262.3352, 44.816406, 129.80896",
+          "Rotation": "1.5707958, -1.3411045E-06, 1.5707959",
+          "Scale": 0.82
+        },
+        {
+          "Position": "92.10034, 44.816406, 129.80896",
+          "Rotation": "1.5707958, -1.3411045E-06, 1.5707959",
+          "Scale": 0.82
+        },
+        {
+          "Position": "-78.356445, 44.816406, 129.80896",
+          "Rotation": "1.5707958, -1.3411045E-06, 1.5707959",
+          "Scale": 0.82
+        },
+        {
+          "Position": "137.76636, -60.57959, 225.9502",
+          "Rotation": "0, -0, -1.5707957",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "117D36:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0.32175052, 1.570308, 1.8925469",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

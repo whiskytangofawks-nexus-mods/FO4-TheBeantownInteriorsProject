@@ -1,0 +1,41 @@
+{
+  "FormKey": "00086C:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ArtillerySmokeGrenadeProjectile01",
+  "ObjectBounds": {
+    "First": "-2, -4, -2",
+    "Second": "2, 5, 2"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "M-18 Artillery Smoke Grenade (Red)"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\SmokeGrenadeProjectile01.nif",
+    "Data": "0x0400000004000000000000000200000000000000C32A6A9364647300BE643C4CBD95063A64647300BE643C4CA6A09D25646473007801BBA0B8EC307B646473001CDB88C5"
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion",
+    "AltTrigger",
+    "CanBePickedUp"
+  ],
+  "Type": "Lobber",
+  "Gravity": 0.5,
+  "Speed": 2500.0,
+  "Range": 10000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "ExplosionAltTriggerTimer": 1.6,
+  "Explosion": "00086D:BTInteriors_Project.esp",
+  "Sound": "01D565:Fallout4.esm",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 5.0,
+  "CollisionRadius": 10.0,
+  "Lifetime": 5.0,
+  "RelaunchInterval": 0.25,
+  "TracerFrequency": 4,
+  "VATSProjectile": "06B4D9:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

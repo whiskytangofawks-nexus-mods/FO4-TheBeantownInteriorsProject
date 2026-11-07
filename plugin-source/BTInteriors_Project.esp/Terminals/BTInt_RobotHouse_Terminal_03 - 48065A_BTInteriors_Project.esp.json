@@ -1,0 +1,111 @@
+{
+  "FormKey": "48065A:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8447,
+  "EditorID": "BTInt_RobotHouse_Terminal_03",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-17, -28, -1",
+    "Second": "11, 27, 100"
+  },
+  "HeaderText": {
+    "TargetLanguage": "English",
+    "Value": "Robinson's Robots Repair Dept."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Speedies Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnImprovised.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "01D7D8:Fallout4.esm",
+    "0FCB12:Fallout4.esm",
+    "224A6B:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "-3.336, -67.322, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "See-Bisket status"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I've gotten her basic functions working, she gets up and moves around and will even run for me but she is slow as Hell! I don't need her to be smart just fast. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Buttercup Parts"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I tried to upgrade her with some Buttercup parts and that helped to get her moving fast but not fast enough to win. \r\n\r\nI know when I paint the racing stripes she'll get even faster, I'm just not sure that will be enough."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Slog"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I met a ghoul over at the Slog the other day. Strange guy, obsessed with Bittercup toys. He asked me to find some prototype parts that were in a factory down by Quincy. I said I would do it but I'm fucking bringing those parts back here for See-Bisket. I bet the prototype parts will be just enough to get her to win. \r\n\r\nI know there are gunners in Quincy but I can just sneak past them. In and out that is the key! \r\n\r\nDamn! I'm so excited I'm finally going to have the bot to take that purse! I may even take the family to Nuka World to celebrate my win!\r\n\r\nWell, I would take them if I hadn't sold them to buy RL-3! I miss my Mom! "
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

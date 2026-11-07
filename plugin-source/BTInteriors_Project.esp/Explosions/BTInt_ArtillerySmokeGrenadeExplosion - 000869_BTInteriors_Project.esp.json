@@ -1,0 +1,28 @@
+{
+  "FormKey": "000869:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ArtillerySmokeGrenadeExplosion",
+  "ObjectBounds": {
+    "First": "-2, -2, 0",
+    "Second": "2, 2, 0"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Grenade Smoke (Blue)"
+  },
+  "Model": {
+    "File": "Weapons\\Flare\\FlareEmptyExplosion01.nif",
+    "Data": "0x04000000010000000000000001000000000000003450ABB06464730038973CEA"
+  },
+  "PlacedObject": "000868:BTInteriors_Project.esp",
+  "Force": 25.0,
+  "OuterRadius": 50.0,
+  "Flags": [
+    "0x1",
+    "AlwaysUsesWorldOrientation",
+    "IgnoreImageSpaceSwap",
+    "NoControllerVibration",
+    "PlacedObjectPersists"
+  ],
+  "SoundLevel": "Normal"
+}

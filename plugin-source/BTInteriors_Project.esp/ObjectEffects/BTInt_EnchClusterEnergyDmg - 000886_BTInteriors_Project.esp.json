@@ -1,0 +1,21 @@
+{
+  "FormKey": "000886:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_EnchClusterEnergyDmg",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Energy Dmg"
+  },
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "EnchantType": "Enchantment",
+  "Effects": [
+    {
+      "BaseEffect": "2458BD:Fallout4.esm",
+      "Data": {
+        "Magnitude": 75.0,
+        "Duration": 1
+      }
+    }
+  ]
+}

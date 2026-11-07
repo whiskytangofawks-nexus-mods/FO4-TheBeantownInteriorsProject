@@ -1,0 +1,244 @@
+{
+  "FormKey": "06FF69:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_OPTIONS_Terminal_02_2",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106FF69_1",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_03",
+            "Object": "003F97:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_MadBombersWorkshopQuest",
+            "Object": "05C47E:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_01",
+            "Object": "003F95:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_2_D",
+            "Object": "08ED68:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_04",
+            "Object": "003F98:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_00",
+            "Object": "05F22B:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_05",
+            "Object": "003F99:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_MadBomber_Book_Ref",
+            "Object": "06A42D:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_02",
+            "Object": "003F96:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_2_E",
+            "Object": "08ED69:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_2_TD",
+            "Object": "08ED6A:BTInteriors_Project.esp"
+          }
+        ]
+      },
+      "Fragments": [
+        {
+          "FragmentIndex": 2,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106FF69_1",
+          "FragmentName": "Fragment_Terminal_02"
+        },
+        {
+          "FragmentIndex": 1,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106FF69_1",
+          "FragmentName": "Fragment_Terminal_01"
+        },
+        {
+          "FragmentIndex": 3,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106FF69_1",
+          "FragmentName": "Fragment_Terminal_03"
+        }
+      ]
+    }
+  },
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "The Mad Bomber's Workshop,\r\n\r\nAn optional crafting add-on which adds a new free form quest that adds perk magazines \"The Suicide bomber's Guide to Survival\", this magazine allow you to craft a Mad bomber's Workshop at any settlement workbench. \r\n\r\nAt this workbenc you'll be able to create new explosives. \r\n\r\n"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Enable The Mad Bomber's Workshop"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "The Mad Bomber's Workshop,\r\n\r\nEnabling this option will add the new perk magazine \"The Suicide Bombers Guide to Survival\" to the world.\r\n\r\n...Each copy of \"The Suicide Bombers Guide to Survival\"  you collect, unlocks a new crafting station to build at the any settlement workshop...\r\n\r\n...The more copies you collect the more new explosives get added to the Mad Bomber's Workshop...\r\n"
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disable The Mad Bomber's Workshop"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "The Mad Bomber's Workshop,\r\n\r\nDisabling this option will remove the new perk magazine \"The Suicide Bombers Guide to Survival\" to the world. It also removes all copies of \"The Suicide bomber's Guide to Survival\" from your inventory. \r\n\r\n...Without \"The Suicide Bombers Guide to Survival\"  to  collect, no new crafting station to build at the settlement workshop menu...\r\n\r\nNote...\r\n\r\nIf you have already built a Mad Bomber's Workshop it will remain in game and you can still use it to create bombs. \r\n"
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Temporarily disable The Mad Bomber's Workshop"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "The Mad Bomber's Workshop,\r\n\r\nThis option temporarily disable The Mad Bomber's Workshopr and removes the Mad Bombeer's Workshop from the workshop menu. It does not remove any perk magazines from your inventory or the world, you can enable the quest at any time to pick up where you left off by simply picking up any copies of  \"The Suicide Bomber's Guide to Survival\" that you have collected.\r\n\r\nYou can also set the quest to enabled via this menu and the Perk magazines which you haven't found will be back in the game. \r\n\r\nNote...\r\nIf you have already built a Mad Bomber's Workshop it will remain in game and you can still use it to create bombs. "
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

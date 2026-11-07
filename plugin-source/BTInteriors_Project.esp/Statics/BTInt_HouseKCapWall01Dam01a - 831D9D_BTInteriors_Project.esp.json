@@ -1,0 +1,16 @@
+{
+  "FormKey": "831D9D:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_HouseKCapWall01Dam01a",
+  "ObjectBounds": {
+    "First": "-8, -128, 0",
+    "Second": "0, 136, 256"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\HouseKit\\BTInt_HouseKCapWall01Dam01a.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

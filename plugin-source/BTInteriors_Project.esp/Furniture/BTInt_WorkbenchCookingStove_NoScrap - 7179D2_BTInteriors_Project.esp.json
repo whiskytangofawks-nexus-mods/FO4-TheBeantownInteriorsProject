@@ -1,0 +1,76 @@
+{
+  "FormKey": "7179D2:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8212,
+  "VersionControl": 8505,
+  "EditorID": "BTInt_WorkbenchCookingStove_NoScrap",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "WorkbenchScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-13, 20, 0",
+    "Second": "73, 93, 147"
+  },
+  "PreviewTransform": "23C9BF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cooking Stove"
+  },
+  "Model": {
+    "File": "Furniture\\Workstations\\WorkbenchCookingStove\\WorkbenchCookingStove.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "102152:Fallout4.esm",
+    "0A56D8:Fallout4.esm",
+    "1865BA:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "091FD4:Fallout4.esm"
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "Items": [],
+  "BenchType": "Alchemy",
+  "MarkerModel": "Markers\\WorkbenchCookingStoveMarker.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "HasContainer",
+    "0x10",
+    "0x2000"
+  ]
+}

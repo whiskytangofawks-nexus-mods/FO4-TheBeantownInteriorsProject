@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510A1:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_02",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" I'm on the Vodka and Tonic diet!\r\nSo far I've lost two days! \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

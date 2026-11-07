@@ -1,0 +1,73 @@
+{
+  "FormKey": "000840:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaCocktail",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 23"
+  },
+  "PreviewTransform": "000862:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Cocktail"
+  },
+  "Model": {
+    "File": "BtInteriorsMeshes\\Weapons\\Grenade\\NukaCocktail.nif",
+    "Data": "0x040000000A000000000000000400000002000000CB49F12664647300037A31DABF79ECA764647300BE643C4C509709CB64647300037A31DAC06C9AF764647300517E3F609DE9680664647300037A31DA748C06956464730038973CEA5A6CBB8564647300037A31DADE854F1764647300517E3F609712DA4864647300037A31DA71D5D693646473001CDB88C5829333596267736D1D0476FA67DDDF7B6267736D75666179"
+  },
+  "EquipmentType": "046AAC:Fallout4.esm",
+  "Keywords": [
+    "0F4AEA:Fallout4.esm",
+    "10C415:Fallout4.esm",
+    "1CC46A:Fallout4.esm",
+    "21A29F:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 1000.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 1.0,
+  "OnHit": "NoDismemberOrExplode",
+  "Flags": [
+    "CritEffectOnDeath",
+    "SecondaryWeapon"
+  ],
+  "AnimationType": "Grenade",
+  "SecondaryDamage": 3.0,
+  "Weight": 0.5,
+  "Value": 30,
+  "BaseDamage": 1,
+  "SoundLevel": "Normal",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.8333334,
+  "ActionPointCost": 50.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.1,
+    "RumbleRightMotorStrength": 0.3,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 2.3333,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1,
+    "ProjectileOverride": "000847:BTInteriors_Project.esp"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "CritEffect": "1478EC:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

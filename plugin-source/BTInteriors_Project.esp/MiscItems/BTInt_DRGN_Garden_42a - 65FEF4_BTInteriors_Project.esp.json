@@ -1,0 +1,23 @@
+{
+  "FormKey": "65FEF4:BTInteriors_Project.esp",
+  "VersionControl": 8488,
+  "EditorID": "BTInt_DRGN_Garden_42a",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "9, 17, 46"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Drunken Gnome"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_West_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 50,
+  "Weight": 2.0
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "00085A:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Bomb_Loot_Flatware_02",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00085B:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "08ED6E:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Options_Term_Msg_03_TC_E",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Collectables Crafting Enabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

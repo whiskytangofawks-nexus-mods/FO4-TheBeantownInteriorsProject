@@ -1,0 +1,27 @@
+{
+  "FormKey": "5DB90E:BTInteriors_Project.esp",
+  "VersionControl": 8483,
+  "EditorID": "BTInt_Toy_DLC04CappyWavingPose_Static",
+  "ObjectBounds": {
+    "First": "-10, -20, 0",
+    "Second": "7, 11, 22"
+  },
+  "PreviewTransform": "5DFD6B:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\CartoonCharacters\\BTInt_ToyCappyWavingPose.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cappy Toy"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

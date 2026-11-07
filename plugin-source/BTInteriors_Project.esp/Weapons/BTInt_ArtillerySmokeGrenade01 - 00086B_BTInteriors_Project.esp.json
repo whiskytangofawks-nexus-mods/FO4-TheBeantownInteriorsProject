@@ -1,0 +1,68 @@
+{
+  "FormKey": "00086B:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8474,
+  "EditorID": "BTInt_ArtillerySmokeGrenade01",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-2, -4, -2",
+    "Second": "2, 5, 2"
+  },
+  "PreviewTransform": "00086A:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "M-18 Vertibird Signal Grenade (Red)"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\SmokeGrenade01.nif",
+    "Data": "0x0400000004000000000000000200000000000000C32A6A9364647300BE643C4CBD95063A64647300BE643C4CA6A09D25646473007801BBA0B8EC307B646473001CDB88C5"
+  },
+  "EquipmentType": "046AAC:Fallout4.esm",
+  "Keywords": [
+    "10C415:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 1000.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 1.0,
+  "Flags": [
+    "PlayerOnly",
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "Grenade",
+  "SecondaryDamage": 3.0,
+  "Weight": 0.5,
+  "Value": 30,
+  "BaseDamage": 1,
+  "SoundLevel": "Normal",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.8333334,
+  "ActionPointCost": 20.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.1,
+    "RumbleRightMotorStrength": 0.3,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 2.3333,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1,
+    "ProjectileOverride": "00086C:BTInteriors_Project.esp"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

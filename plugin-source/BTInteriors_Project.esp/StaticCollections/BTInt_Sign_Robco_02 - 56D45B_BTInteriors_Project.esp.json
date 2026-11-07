@@ -1,0 +1,104 @@
+{
+  "FormKey": "56D45B:BTInteriors_Project.esp",
+  "VersionControl": 8453,
+  "EditorID": "BTInt_Sign_Robco_02",
+  "ObjectBounds": {
+    "First": "-3, -97, -30",
+    "Second": "41, 96, 74"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0056D45B.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "56093F:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "6.176758, 36.740723, 5.121765",
+          "Rotation": "-0, -0, -1.5707952",
+          "Scale": 1.17
+        }
+      ]
+    },
+    {
+      "Static": "56093B:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "6.8986816, 3.946045, 10.008667",
+          "Rotation": "-0, -0, -1.5707952",
+          "Scale": 1.56
+        }
+      ]
+    },
+    {
+      "Static": "546DB5:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -1.570796",
+          "Scale": 0.65999997
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "4.130615, -37.078613, 12.046814",
+          "Rotation": "-0, -0, -1.5707928",
+          "Scale": 0.77
+        },
+        {
+          "Position": "4.130615, 36.549805, 12.046814",
+          "Rotation": "-0, -0, -1.5707928",
+          "Scale": 0.77
+        }
+      ]
+    },
+    {
+      "Static": "55C5A0:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "6.176758, -71.42944, 5.090149",
+          "Rotation": "-0, -0, -1.5707952",
+          "Scale": 1.56
+        }
+      ]
+    },
+    {
+      "Static": "560960:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "3.213379, 0.30419922, 12.046814",
+          "Rotation": "-0, -0, -1.5707928",
+          "Scale": 1.0
+        },
+        {
+          "Position": "3.213379, 72.249756, 12.046814",
+          "Rotation": "-0, -0, -1.5707928",
+          "Scale": 1.0
+        },
+        {
+          "Position": "3.213379, -73.923096, 12.046814",
+          "Rotation": "-0, -0, -1.5707928",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "55C59E:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "6.176758, -35.559082, 7.124695",
+          "Rotation": "-0, -0, -1.5707952",
+          "Scale": 1.17
+        },
+        {
+          "Position": "6.176758, 72.75928, 2.6680298",
+          "Rotation": "-0, -0, -1.5707952",
+          "Scale": 1.56
+        }
+      ]
+    }
+  ]
+}

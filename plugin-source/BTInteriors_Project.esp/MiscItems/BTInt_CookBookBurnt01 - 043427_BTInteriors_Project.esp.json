@@ -1,0 +1,19 @@
+{
+  "FormKey": "043427:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_CookBookBurnt01",
+  "ObjectBounds": {
+    "First": "-13, -7, 0",
+    "Second": "14, 10, 3"
+  },
+  "PreviewTransform": "1D8455:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Cook book"
+  },
+  "Model": {
+    "File": "Props\\BurntBook02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Weight": 1.0
+}

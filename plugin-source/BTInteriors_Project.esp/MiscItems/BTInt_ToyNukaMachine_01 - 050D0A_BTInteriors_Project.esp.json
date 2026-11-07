@@ -1,0 +1,24 @@
+{
+  "FormKey": "050D0A:BTInteriors_Project.esp",
+  "VersionControl": 8418,
+  "EditorID": "BTInt_ToyNukaMachine_01",
+  "ObjectBounds": {
+    "First": "-7, -6, 0",
+    "Second": "8, 7, 23"
+  },
+  "PreviewTransform": "050D0B:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Nuka-Cola Machine"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyNukaMachine01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "256EBE:BTInteriors_Project.esp"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 7,
+  "Weight": 0.5
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "206A6E:BTInteriors_Project.esp",
+  "VersionControl": 8413,
+  "EditorID": "BTInt_NPCCouchMemoryLoungeSit01Static",
+  "ObjectBounds": {
+    "First": "-73, -25, 0",
+    "Second": "72, 17, 64"
+  },
+  "PreviewTransform": "1A03B6:Fallout4.esm",
+  "Model": {
+    "File": "Furniture\\MemoryLounge\\MemoryLoungeCouch01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Couch"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

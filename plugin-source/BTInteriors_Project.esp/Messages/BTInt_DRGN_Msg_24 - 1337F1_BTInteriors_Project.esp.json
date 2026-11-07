@@ -1,0 +1,11 @@
+{
+  "FormKey": "1337F1:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_24",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" There are gnomes in need of booze!\r\nLet me mark them on your map! \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

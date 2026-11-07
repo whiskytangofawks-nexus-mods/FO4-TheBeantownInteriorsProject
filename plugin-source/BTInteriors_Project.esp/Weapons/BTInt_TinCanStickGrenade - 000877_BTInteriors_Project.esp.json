@@ -1,0 +1,70 @@
+{
+  "FormKey": "000877:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_TinCanStickGrenade",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-2, -10, -3",
+    "Second": "3, 9, 3"
+  },
+  "PreviewTransform": "0263BF:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tin Can Stick Grenade"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\TinCanStickGrenade.nif",
+    "Data": "0x04000000040000000000000002000000010000008E6D245364647300FE876A015701223064647300FE876A0149E8F7D064647300FE876A010F2C2A00646473001CDB88C55409672C6267736DC1BF1D49"
+  },
+  "EquipmentType": "046AAC:Fallout4.esm",
+  "Keywords": [
+    "04C922:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "10C415:Fallout4.esm",
+    "1CC46A:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 1000.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 1.0,
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "Grenade",
+  "SecondaryDamage": 3.0,
+  "Weight": 0.5,
+  "Value": 50,
+  "BaseDamage": 1,
+  "SoundLevel": "Silent",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "AnimationAttackSeconds": 1.8333334,
+  "ActionPointCost": 20.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.1,
+    "RumbleRightMotorStrength": 0.3,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 2.3333,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1,
+    "ProjectileOverride": "000878:BTInteriors_Project.esp"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "0E41E6:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

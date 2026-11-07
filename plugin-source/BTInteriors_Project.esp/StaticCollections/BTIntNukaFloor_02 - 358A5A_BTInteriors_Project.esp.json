@@ -1,0 +1,43 @@
+{
+  "FormKey": "358A5A:BTInteriors_Project.esp",
+  "VersionControl": 8437,
+  "EditorID": "BTIntNukaFloor_02",
+  "ObjectBounds": {
+    "First": "-128, -384, 0",
+    "Second": "640, 128, 0"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00358A5A.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "512, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "512, -256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, -256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, -256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

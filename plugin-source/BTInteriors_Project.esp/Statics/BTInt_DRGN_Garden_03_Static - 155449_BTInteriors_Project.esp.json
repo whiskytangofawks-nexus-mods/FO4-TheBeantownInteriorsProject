@@ -1,0 +1,27 @@
+{
+  "FormKey": "155449:BTInteriors_Project.esp",
+  "VersionControl": 8407,
+  "EditorID": "BTInt_DRGN_Garden_03_Static",
+  "ObjectBounds": {
+    "First": "-11, -13, 0",
+    "Second": "15, 9, 50"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Chef_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Cook Cook"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

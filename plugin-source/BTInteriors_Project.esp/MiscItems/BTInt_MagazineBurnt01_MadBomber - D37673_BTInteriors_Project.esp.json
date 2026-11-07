@@ -1,0 +1,19 @@
+{
+  "FormKey": "D37673:BTInteriors_Project.esp",
+  "VersionControl": 8586,
+  "EditorID": "BTInt_MagazineBurnt01_MadBomber",
+  "ObjectBounds": {
+    "First": "-12, -8, 0",
+    "Second": "12, 11, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Suicide Bombers Guide To Survival"
+  },
+  "Model": {
+    "File": "Props\\MagazineBurnt03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 1
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "0CA443:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_PictureFrame01_MB",
+  "ObjectBounds": {
+    "First": "-52, -4, -52",
+    "Second": "52, 0, 52"
+  },
+  "Model": {
+    "File": "SetDressing\\ConcMuseum\\PictureFrame01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0CA445:BTInteriors_Project.esp"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Picture Frame"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

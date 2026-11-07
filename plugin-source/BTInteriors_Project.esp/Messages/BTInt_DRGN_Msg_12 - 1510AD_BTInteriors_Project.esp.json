@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510AD:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_12",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" A drunken man's words are a sober man's thoughts. \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "94E151:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_PSS_AdvertsPoster04",
+  "ObjectBounds": {
+    "First": "-30, 0, -47",
+    "Second": "30, 0, 47"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC04\\setdressing\\Games\\BTint_PSS_Poster_04.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

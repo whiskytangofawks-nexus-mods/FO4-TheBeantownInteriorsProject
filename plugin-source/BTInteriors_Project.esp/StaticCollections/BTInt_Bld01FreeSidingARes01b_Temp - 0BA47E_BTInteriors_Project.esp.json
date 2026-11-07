@@ -1,0 +1,139 @@
+{
+  "FormKey": "0BA47E:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Bld01FreeSidingARes01b_Temp",
+  "ObjectBounds": {
+    "First": "-428, -499, -240",
+    "Second": "312, 409, 416"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM000BA47E.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "094901:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "115.15625, -91.1875, 40",
+          "Rotation": "0, -0, 4.593685",
+          "Scale": 1.0
+        },
+        {
+          "Position": "111.82031, -108.0957, 40",
+          "Rotation": "0, -0, 1.4520916",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-99.390625, 67.33984, 40",
+          "Rotation": "0, -0, 4.593686",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-5.9296875, -285.3164, 40",
+          "Rotation": "0, -0, 3.0228877",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "090EE0:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-1.3671875, -254.16602, 40",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 1.11
+        },
+        {
+          "Position": "-18.09375, -115.63086, 40",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 1.11
+        },
+        {
+          "Position": "-80.5625, 205.15991, 40",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 1.11
+        },
+        {
+          "Position": "-65.671875, 63.376953, 40",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 1.11
+        }
+      ]
+    },
+    {
+      "Static": "09493B:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-15.171875, -200.72461, 416.20117",
+          "Rotation": "3.141592, 7.8231096E-08, 3.2602983",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-1.5, -199.83984, 416.20117",
+          "Rotation": "3.1415918, 7.823109E-08, 0.11870593",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-67.57031, 147.8982, 416.20117",
+          "Rotation": "3.1415918, 7.823109E-08, 0.11870593",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-81.74219, 146.16577, 416.20117",
+          "Rotation": "3.141592, 7.8231096E-08, 3.2602983",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "090F28:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-74.61719, 133.8728, 232.44873",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 0.74
+        },
+        {
+          "Position": "-13.3046875, -192.05664, 232.44873",
+          "Rotation": "0, 0, 3.0228875",
+          "Scale": 0.74
+        }
+      ]
+    },
+    {
+      "Static": "000889:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Rotation": "-2.6614659E-17, -3.319732E-16, 3.0228872",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "094900:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "117.03125, -106.63672, 40",
+          "Rotation": "0, -0, 1.452094",
+          "Scale": 1.0
+        },
+        {
+          "Position": "109.94531, -92.646484, 40",
+          "Rotation": "0, -0, 4.593686",
+          "Scale": 1.0
+        },
+        {
+          "Position": "9.5234375, -283.4375, 40",
+          "Rotation": "0, -0, 6.164482",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-97.515625, 51.914062, 40",
+          "Rotation": "0, -0, 1.4520928",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

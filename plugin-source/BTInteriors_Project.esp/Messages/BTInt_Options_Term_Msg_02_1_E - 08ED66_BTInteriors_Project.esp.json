@@ -1,0 +1,11 @@
+{
+  "FormKey": "08ED66:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Options_Term_Msg_02_1_E",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Decor Enabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

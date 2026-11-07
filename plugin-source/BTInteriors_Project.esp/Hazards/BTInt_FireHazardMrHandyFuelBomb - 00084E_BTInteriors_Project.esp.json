@@ -1,0 +1,19 @@
+{
+  "FormKey": "00084E:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_FireHazardMrHandyFuelBomb",
+  "Model": {
+    "File": "Effects\\FXFireMedSmokey01.nif",
+    "Data": "0x04000000000000000200000000000000000000000500000006000000"
+  },
+  "Radius": 25.0,
+  "Lifetime": 25.0,
+  "TargetInterval": 0.3,
+  "Flags": [
+    "InheritDurationFromSpawnSpell",
+    "AlignToImpactNormal"
+  ],
+  "Effect": "023C62:Fallout4.esm",
+  "Light": "15AE5B:Fallout4.esm",
+  "ImpactDataSet": "2461BB:Fallout4.esm"
+}

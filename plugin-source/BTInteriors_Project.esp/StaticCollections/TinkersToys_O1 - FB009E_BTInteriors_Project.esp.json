@@ -1,0 +1,139 @@
+{
+  "FormKey": "FB009E:BTInteriors_Project.esp",
+  "VersionControl": 9036,
+  "EditorID": "TinkersToys_O1",
+  "ObjectBounds": {
+    "First": "-23, -6, -42",
+    "Second": "245, 4, 39"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00FB009E.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "55C5B0:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "200.37952, -5.7353516, 10.497803",
+          "Rotation": "0, -0.39999953, 2.0241152E-06",
+          "Scale": 0.89
+        }
+      ]
+    },
+    {
+      "Static": "55C598:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "150.28046, -3.6855469, -5.3999634",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.28
+        }
+      ]
+    },
+    {
+      "Static": "55C5B6:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "36.24832, -2.963379, -3.056427",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.25
+        }
+      ]
+    },
+    {
+      "Static": "560960:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "220.96045, 0, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "146.17282, 0, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 1.0
+        },
+        {
+          "Position": "74.227264, 0, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "183.81567, -0.91796875, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 0.77
+        },
+        {
+          "Position": "110.47287, -0.91748047, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 0.77
+        },
+        {
+          "Position": "36.84445, -0.9169922, 0",
+          "Rotation": "-0, -0, 4.4054277E-06",
+          "Scale": 0.77
+        }
+      ]
+    },
+    {
+      "Static": "55C5A0:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "184.54114, -4.5805664, -6.6345825",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.17
+        }
+      ]
+    },
+    {
+      "Static": "55C5A6:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "76.512024, -3.6855469, -3.2789612",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.28
+        }
+      ]
+    },
+    {
+      "Static": "55C5AE:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "222.61102, -5.7353516, -5.3999634",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.28
+        }
+      ]
+    },
+    {
+      "Static": "560947:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "113.31442, -3.6855469, -4.600128",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.28
+        }
+      ]
+    },
+    {
+      "Static": "55C5A8:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-1.3389282, -4.196289, -1.9544373",
+          "Rotation": "-0, -0, 2.0241155E-06",
+          "Scale": 1.56
+        }
+      ]
+    }
+  ]
+}

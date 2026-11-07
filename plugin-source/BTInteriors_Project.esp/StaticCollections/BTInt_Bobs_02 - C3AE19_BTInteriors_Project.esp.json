@@ -1,0 +1,66 @@
+{
+  "FormKey": "C3AE19:BTInteriors_Project.esp",
+  "VersionControl": 8581,
+  "EditorID": "BTInt_Bobs_02",
+  "ObjectBounds": {
+    "First": "-150, 0, -42",
+    "Second": "23, 9, 37"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00C3AE19.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "564CF9:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Scale": 1.3
+        }
+      ]
+    },
+    {
+      "Static": "569083:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-123.60156, 0, -1.8626709",
+          "Scale": 1.3
+        }
+      ]
+    },
+    {
+      "Static": "56908B:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-45.1875, 0, -1.8626709",
+          "Scale": 1.2099999
+        },
+        {
+          "Position": "-84.328125, 0, -1.8626709",
+          "Scale": 1.2099999
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-4.3828125, 4.6191406, -2.501709",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-45.164062, 3.6191406, -2.501709",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-86.10156, 4.6191406, -2.501709",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-127.28906, 3.6191406, -2.501709",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

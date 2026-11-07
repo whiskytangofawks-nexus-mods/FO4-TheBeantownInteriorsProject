@@ -1,0 +1,11 @@
+{
+  "FormKey": "1E0A5F:BTInteriors_Project.esp",
+  "VersionControl": 8410,
+  "EditorID": "BTInt_Options_Term_Msg_02_3_E",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Drunken Gnomes Enabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

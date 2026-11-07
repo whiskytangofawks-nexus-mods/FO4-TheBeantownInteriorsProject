@@ -1,0 +1,46 @@
+{
+  "FormKey": "974A1A:BTInteriors_Project.esp",
+  "VersionControl": 8533,
+  "EditorID": "BTInt_DLC04_Armor_Western_Hat_02",
+  "ObjectBounds": {
+    "First": "-11, -12, 0",
+    "Second": "11, 13, 11"
+  },
+  "PreviewTransform": "24951F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Costume Cowboy Hat"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "DLC04\\Clothes\\Western\\WesternHat02_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairTop",
+      "Headband"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "12EEE8:Fallout4.esm",
+    "07820B:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "042320:DLCNukaWorld.esm"
+    }
+  ],
+  "Value": 2,
+  "Weight": 0.3,
+  "Unused": "0x000000"
+}

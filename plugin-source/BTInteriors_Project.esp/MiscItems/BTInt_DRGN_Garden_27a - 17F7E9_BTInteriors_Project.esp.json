@@ -1,0 +1,23 @@
+{
+  "FormKey": "17F7E9:BTInteriors_Project.esp",
+  "VersionControl": 8410,
+  "EditorID": "BTInt_DRGN_Garden_27a",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "13, 12, 49"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Uncle Leo"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_SM_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 50,
+  "Weight": 2.0
+}

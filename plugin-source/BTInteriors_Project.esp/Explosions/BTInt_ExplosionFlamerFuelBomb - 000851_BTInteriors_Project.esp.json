@@ -1,0 +1,31 @@
+{
+  "FormKey": "000851:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ExplosionFlamerFuelBomb",
+  "ObjectBounds": {
+    "First": "-30, -25, -1",
+    "Second": "30, 25, 15"
+  },
+  "Model": {
+    "File": "Weapons\\Grenade\\ExplosionMolotovCocktail.nif",
+    "Data": "0x0400000006000000030000000600000000000000A4BB0FE86464730038973CEA29F70F0064647300582C55333450ABB06464730038973CEACC3E35C964647300582C553362F091FC6464730038973CEA820707ED6464730038973CEA060000000500000004000000"
+  },
+  "ImageSpaceModifier": "15B07D:Fallout4.esm",
+  "Light": "21BF34:Fallout4.esm",
+  "Sound1": "02FDB3:Fallout4.esm",
+  "ImpactDataSet": "01F5B0:Fallout4.esm",
+  "PlacedObject": "00084D:BTInteriors_Project.esp",
+  "Force": 7.0,
+  "Damage": 75.0,
+  "InnerRadius": 300.0,
+  "OuterRadius": 750.0,
+  "ISRadius": 1275.0,
+  "VerticalOffsetMult": 1.0,
+  "Flags": [
+    "0x1",
+    "AlwaysUsesWorldOrientation",
+    "IgnoreImageSpaceSwap"
+  ],
+  "PlacedObjectAutoFadeDelay": 10.0,
+  "Stagger": "Small"
+}

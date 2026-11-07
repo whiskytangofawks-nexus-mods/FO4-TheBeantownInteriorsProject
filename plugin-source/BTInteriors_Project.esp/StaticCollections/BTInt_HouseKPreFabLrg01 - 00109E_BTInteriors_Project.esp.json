@@ -1,0 +1,129 @@
+{
+  "FormKey": "00109E:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_HouseKPreFabLrg01",
+  "ObjectBounds": {
+    "First": "-396, -668, -934",
+    "Second": "290, 451, 287"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0000109E.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "092AAB:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-87.99988, -228.2185, -496",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA4E:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.3411046E-06",
+          "Scale": 1.06
+        }
+      ]
+    },
+    {
+      "Static": "07BA8C:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "1.8477783, -196.67163, 16",
+          "Rotation": "-0, -0, -3.1067045",
+          "Scale": 1.0
+        },
+        {
+          "Position": "15.248169, 187.0979, 16",
+          "Rotation": "-0, -0, 0.034888312",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0949F3:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "104.00012, -4.218506, -240",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA57:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-183.99988, 59.781494, -240",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA58:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-7.999878, -20.218506, -240",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA59:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "200.00012, 59.781494, -240",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA51:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-183.99988, 59.781494, -496",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA56:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "200.00012, 59.781494, -496",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA55:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-5.410034, -404.54272, -496",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092AB5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-87.99988, -4.218506, -240",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA50:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-7.999878, -20.218506, -496",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

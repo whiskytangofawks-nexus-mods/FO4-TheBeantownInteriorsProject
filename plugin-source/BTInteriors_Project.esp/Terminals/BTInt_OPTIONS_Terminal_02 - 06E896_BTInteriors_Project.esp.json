@@ -1,0 +1,106 @@
+{
+  "FormKey": "06E896:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 8488,
+  "EditorID": "BTInt_OPTIONS_Terminal_02",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Free Form Quests,\r\n\r\n\r\n\r\n"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Nuka_Cola Decor"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing............"
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 1,
+      "Submenu": "06F035:BTInteriors_Project.esp"
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Mad Bomber's Workshop"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing............"
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 2,
+      "Submenu": "06FF69:BTInteriors_Project.esp"
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Drunken Gnomes"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing............"
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 3,
+      "Submenu": "1E0A60:BTInteriors_Project.esp"
+    }
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

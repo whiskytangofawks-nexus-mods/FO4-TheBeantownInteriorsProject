@@ -1,0 +1,31 @@
+{
+  "FormKey": "BCFD59:BTInteriors_Project.esp",
+  "VersionControl": 8579,
+  "EditorID": "BTInt_VaultTec_Accepted_Letter",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vaut-Tec Acceptance Letter"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$MAIN_Font' size='16'>\r\nCongratulations on your family's recent inclusion in the Vault 101 community!\r\n\r\nYou will find outlined in your application materials a full review of rules and procedures related to preparing for shelter in a Vault-Tec facility, but we will outline a few key points here:\r\n\r\n* Vault-Tec provides all clothing, bedding, and accommodations for residents.  Personal belongings must be reviewed and approved of by an authorized Vault-Tec hermetics technician before such belongings can be delivered to your reserved quarters within the Vault.  In the event of an emergency entrance to the Vault, no personal belongings will be permitted beyond the main door of the facility.\r\n* All Vault residents must attend an orientation seminar.  If you did not attend such a seminar as part of the application process, you must make an appointment with your Vault-Tec representative.\r\n* In the event of a Vault activation, whether actual or drill, Vault-Tec will sound a siren audible in the immediate vicinity of the Vault facility entrance, and residents will be contacted via holotape message at the phone number provided in their resident profile records.  Please report promptly to Vault 101 to await admittance and processing upon such a notification.\r\n\r\nVault-Tec looks forward to having you and your family as valued residents!  Be sure to present this letter to your Vault-Tec representative to receive your special, commemorative Vault Boy bobble-head toy!  Sincerely;\r\n\r\nVault-Tec \r\nDept of Public Relations\r\nBoston, Mass.\r\n</font>"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

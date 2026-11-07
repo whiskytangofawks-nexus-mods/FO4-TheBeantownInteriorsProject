@@ -1,0 +1,26 @@
+{
+  "FormKey": "0EA78E:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 9059,
+  "EditorID": "CustomMaterialSwap030EA78D",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "DLC04\\PROPS\\Cola\\DLC04NukaDark.BGSM",
+      "ReplacementMaterial": "DLC04\\Props\\DLC04NukaCide.BGSM"
+    },
+    {
+      "OriginalMaterial": "Props\\NukaColaFull.BGSM",
+      "ReplacementMaterial": "DLC04\\Props\\DLC04NukaSlime.BGSM"
+    },
+    {
+      "OriginalMaterial": "Props\\NukaColaCherry.BGSM",
+      "ReplacementMaterial": "DLC04\\Props\\DLC04NukaMix.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

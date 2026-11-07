@@ -1,0 +1,11 @@
+{
+  "FormKey": "08ED63:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Options_Term_Msg_00_D",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "All Beantown Interiors Free Form Quests Disabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

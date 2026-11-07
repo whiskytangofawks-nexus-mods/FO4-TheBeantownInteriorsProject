@@ -1,0 +1,22 @@
+{
+  "FormKey": "05F9D9:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8396,
+  "EditorID": "CustomMaterialSwap0105F9D8",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazinesHighRes\\Backside\\ComicBackBare01.BGSM",
+      "ReplacementMaterial": "Props\\ComicsAndMagazinesHighRes\\Backside\\ComicBackBare.BGSM"
+    },
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazinesHighRes\\AwesomeTales\\AwesomeTales1.BGSM",
+      "ReplacementMaterial": "BTInteriorsMaterials\\PROPS\\ComicsAndMagazines\\MadBomber\\MadBomber_03.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

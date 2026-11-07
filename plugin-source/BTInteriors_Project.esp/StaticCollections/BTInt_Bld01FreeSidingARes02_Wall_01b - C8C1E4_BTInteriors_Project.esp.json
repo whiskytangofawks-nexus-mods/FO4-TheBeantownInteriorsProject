@@ -1,0 +1,69 @@
+{
+  "FormKey": "C8C1E4:BTInteriors_Project.esp",
+  "VersionControl": 8582,
+  "EditorID": "BTInt_Bld01FreeSidingARes02_Wall_01b",
+  "ObjectBounds": {
+    "First": "-269, -128, -263",
+    "Second": "22, 146, 256"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00C8C1E4.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "9FD8D7:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-123.29541, 140.48071, 6.1035156E-05",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-123.29541, 126.193115, 6.1035156E-05",
+          "Rotation": "-0, -0, 1.5707968",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "BE982D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "16.001709, -0.9741211, 0.00012207031",
+          "Rotation": "-0, -0, 4.7670937E-07",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "-0, -0, -3.1415906",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0E140C:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-184.79736, 135.8064, 0",
+          "Rotation": "-0, -0, -3.141592",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "9FD8DA:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "10.362305, 134.21338, 0.00012207031",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.1
+        },
+        {
+          "Position": "-257.80237, 134.21338, 0.00012207031",
+          "Rotation": "-0, -0, -1.570796",
+          "Scale": 1.1
+        }
+      ]
+    }
+  ]
+}

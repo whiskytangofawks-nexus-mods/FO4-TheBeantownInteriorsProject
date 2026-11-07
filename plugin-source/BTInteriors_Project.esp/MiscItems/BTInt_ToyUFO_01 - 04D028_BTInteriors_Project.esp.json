@@ -1,0 +1,23 @@
+{
+  "FormKey": "04D028:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyUFO_01",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "12, 11, 7"
+  },
+  "PreviewTransform": "04EE9B:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "UFO Toy"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyUFO.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 15,
+  "Weight": 1.0
+}

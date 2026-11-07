@@ -1,0 +1,15 @@
+{
+  "FormKey": "25211B:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyLibertyPrime_01_Icon",
+  "ObjectBounds": {
+    "First": "-10, -6, 0",
+    "Second": "10, 4, 38"
+  },
+  "PreviewTransform": "252119:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\LibertyPrimeToy.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

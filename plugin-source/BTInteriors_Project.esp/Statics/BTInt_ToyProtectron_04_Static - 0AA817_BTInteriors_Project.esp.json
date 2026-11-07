@@ -1,0 +1,27 @@
+{
+  "FormKey": "0AA817:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyProtectron_04_Static",
+  "ObjectBounds": {
+    "First": "-4, -3, 0",
+    "Second": "3, 3, 14"
+  },
+  "PreviewTransform": "248C81:Fallout4.esm",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyProtectron_04.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Protectron Toy"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

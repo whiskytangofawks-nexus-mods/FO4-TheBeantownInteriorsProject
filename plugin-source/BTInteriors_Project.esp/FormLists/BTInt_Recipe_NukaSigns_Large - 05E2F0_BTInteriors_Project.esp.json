@@ -1,0 +1,15 @@
+{
+  "FormKey": "05E2F0:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Recipe_NukaSigns_Large",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Sign"
+  },
+  "Items": [
+    "000802:BTInteriors_Project.esp",
+    "000803:BTInteriors_Project.esp",
+    "000804:BTInteriors_Project.esp",
+    "000805:BTInteriors_Project.esp"
+  ]
+}

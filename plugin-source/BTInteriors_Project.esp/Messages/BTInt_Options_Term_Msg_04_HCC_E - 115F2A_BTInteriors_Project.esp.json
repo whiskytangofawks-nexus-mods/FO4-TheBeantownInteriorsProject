@@ -1,0 +1,11 @@
+{
+  "FormKey": "115F2A:BTInteriors_Project.esp",
+  "VersionControl": 8407,
+  "EditorID": "BTInt_Options_Term_Msg_04_HCC_E",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Hardcore Clutter Enabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

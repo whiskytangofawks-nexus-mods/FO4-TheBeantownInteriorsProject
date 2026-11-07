@@ -1,0 +1,82 @@
+{
+  "FormKey": "00085C:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Bomb_Loot_Flatware_Fork",
+  "ChanceNone": 0.1,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm"
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 4
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 5
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 6
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 7
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 8
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "060E93:Fallout4.esm",
+        "Count": 9
+      }
+    }
+  ]
+}

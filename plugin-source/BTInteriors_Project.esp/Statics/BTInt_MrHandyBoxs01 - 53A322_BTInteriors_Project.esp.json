@@ -1,0 +1,20 @@
+{
+  "FormKey": "53A322:BTInteriors_Project.esp",
+  "VersionControl": 8451,
+  "EditorID": "BTInt_MrHandyBoxs01",
+  "ObjectBounds": {
+    "First": "-14, -16, 0",
+    "Second": "12, 15, 23"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\MrHandyBox\\BTInt_MrHandyBoxs01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Files"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "051C3F:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyVaultTecVan_01",
+  "ObjectBounds": {
+    "First": "-13, -7, 0",
+    "Second": "15, 6, 12"
+  },
+  "PreviewTransform": "248D80:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pristine Toy Vault-Tec Van"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyVautTecVan_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 50,
+  "Weight": 1.0
+}

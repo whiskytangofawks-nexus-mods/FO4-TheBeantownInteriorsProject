@@ -1,0 +1,31 @@
+{
+  "FormKey": "BA0CC7:BTInteriors_Project.esp",
+  "VersionControl": 8579,
+  "EditorID": "BTInt_VaultTec_Rejection_Letter",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vaut-Tec Rejection Letter"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$MAIN_Font' size='16'>\r\nDear Safety-Conscious Citizen - \r\n\r\nWe are writing to inform you that your family was not selected for inclusion in your chosen Vault-Tec facility.  Your deposit has been retained, and your application added to a waiting list for your preferred Vault.  In the interest of your family's security in the event of a minor nuclear event, please consider relocating to one of these areas, where Vault-Tec facilities are available without a waiting list:\r\n\r\nFor a full list of Vault-Tec facilities with available accommodations, in exciting locales such as Oklahoma and newly-annexed Canada, contact your local Vault-Tec representative!\r\n\r\nVault-Tec wishes you and your family the best of luck in the uncertain future.  Best regards; \r\n\r\nVault-Tec\r\nPublic Relations Dept\r\nBoston, Mass.\r\n</font>"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

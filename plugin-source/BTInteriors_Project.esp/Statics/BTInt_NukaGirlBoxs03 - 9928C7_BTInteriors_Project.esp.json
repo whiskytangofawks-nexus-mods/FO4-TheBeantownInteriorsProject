@@ -1,0 +1,20 @@
+{
+  "FormKey": "9928C7:BTInteriors_Project.esp",
+  "VersionControl": 8534,
+  "EditorID": "BTInt_NukaGirlBoxs03",
+  "ObjectBounds": {
+    "First": "-14, -17, 0",
+    "Second": "15, 17, 23"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\NukaGirl\\BTInt_NukaGilrBoxs03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Box"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

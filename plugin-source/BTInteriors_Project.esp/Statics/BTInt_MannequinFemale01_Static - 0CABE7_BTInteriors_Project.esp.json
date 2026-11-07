@@ -1,0 +1,16 @@
+{
+  "FormKey": "0CABE7:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_MannequinFemale01_Static",
+  "ObjectBounds": {
+    "First": "-18, -19, 0",
+    "Second": "20, 18, 130"
+  },
+  "Model": {
+    "File": "SetDressing\\Mannequin\\FemaleMannequin1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

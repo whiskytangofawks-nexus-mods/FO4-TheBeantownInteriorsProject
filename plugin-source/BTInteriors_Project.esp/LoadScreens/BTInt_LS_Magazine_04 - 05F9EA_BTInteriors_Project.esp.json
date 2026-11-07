@@ -1,0 +1,19 @@
+{
+  "FormKey": "05F9EA:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_LS_Magazine_04",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Every issue of Nuka-Cola Digest you collect allows you to craft new Nuka-Cola decorations at the workshops."
+  },
+  "LoadingScreenNif": "05F9DC:BTInteriors_Project.esp",
+  "Transform": "249731:Fallout4.esm",
+  "Rotation": {
+    "Min": -180,
+    "Max": 180
+  },
+  "Zoom": {
+    "Min": -0.5,
+    "Max": 2.0
+  }
+}

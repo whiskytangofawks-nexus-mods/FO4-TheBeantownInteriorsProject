@@ -1,0 +1,363 @@
+{
+  "FormKey": "06E895:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 9115,
+  "EditorID": "BTInt_OPTIONS_Terminal_00",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106E895_1",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_03",
+            "Object": "003F97:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_03",
+            "Object": "05D3B2:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_01",
+            "Object": "003F95:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_05",
+            "Object": "05E2E9:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_04",
+            "Object": "003F98:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_01",
+            "Object": "05B542:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_00_TD",
+            "Object": "08ED64:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_NukaDecore_Book_Ref",
+            "Object": "06A42F:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_00_D",
+            "Object": "08ED63:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_04",
+            "Object": "05D3B5:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_06",
+            "Object": "05E2EC:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_02",
+            "Object": "05BCE1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_05",
+            "Object": "003F99:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_00",
+            "Object": "05F22B:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_00_E",
+            "Object": "08ED62:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_MadBomber_Book_Ref",
+            "Object": "06A42D:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_NukaColaDecore",
+            "Object": "05D3B1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_MadBombersWorkshopQuest",
+            "Object": "05C47E:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_02",
+            "Object": "003F96:BTInteriors_Project.esp"
+          }
+        ]
+      },
+      "Fragments": [
+        {
+          "FragmentIndex": 5,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106E895_1",
+          "FragmentName": "Fragment_Terminal_05"
+        },
+        {
+          "FragmentIndex": 2,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106E895_1",
+          "FragmentName": "Fragment_Terminal_02"
+        },
+        {
+          "FragmentIndex": 1,
+          "Unknown2": 1,
+          "ScriptName": "Fragments:Terminals:TERM_BTInt_OPTIONS_Termina_0106E895_1",
+          "FragmentName": "Fragment_Terminal_01"
+        }
+      ]
+    }
+  },
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "WelcomeText": {
+    "TargetLanguage": "English",
+    "Value": ".............. Version 9.3.2.............."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Beantiown Interiors Options,\r\n\r\nThis holotape allows you to customize your experience within Beantown Interiors. You're able to choose crafting options at any time.\r\n\r\nMore options will be added as the mod expands. \r\n\r\n"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Enable All"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Enabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "..........This option enables all free form quests.........."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Important Customization Info"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing............"
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 3,
+      "Submenu": "078097:BTInteriors_Project.esp"
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Disable and remove All"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "...........This option disables all free form quests and removes all quest magazines from your inventory..........."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Temporarily disable All"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Disabling............"
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "...........This option temporarily disable all free form quests but does not remove any quest magazines from your inventory or the world........."
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42F:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown1": "0x6F2441",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Reference",
+            "Reference": "06A42D:BTInteriors_Project.esp",
+            "Function": "GetDisabled"
+          }
+        }
+      ]
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Customize Options"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing............"
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 4,
+      "Submenu": "070703:BTInteriors_Project.esp"
+    }
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

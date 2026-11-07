@@ -1,0 +1,76 @@
+{
+  "FormKey": "003F94:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8212,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_WorkbenchMadBomber_02",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "WorkbenchScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-33, 11, 0",
+    "Second": "113, 74, 90"
+  },
+  "PreviewTransform": "1A7265:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "The Mad bomber's Workshop"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Furniture\\Workstations\\MadBomber\\workstationMadBomber_01.nif",
+    "Data": "0x04000000080000000000000004000000050000007B3365FD64647300DF481D57A25F639E64647300DF481D57228D23FF64647300DF481D57FBE1259C64647300DF481D57E508F07C64647300DF481D570F2C2A00646473001CDB88C5BCB6B67E64647300DF481D5719191C8A646473001CDB88C5E121CC3E6267736DB3C7BFF45B70C5A76267736DB3C7BFF45B70C5A76267656DB3C7BFF47C97720E6267736DB3C7BFF4E18D9A3F6267736DB3C7BFF4"
+  },
+  "Keywords": [
+    "091FD4:Fallout4.esm",
+    "0A56D8:Fallout4.esm",
+    "058F16:BTInteriors_Project.esp",
+    "12F848:Fallout4.esm",
+    "1487BE:Fallout4.esm"
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "Items": [],
+  "BenchType": "Alchemy",
+  "MarkerModel": "Markers\\WorkstationChemistryA01Marker.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "HasContainer",
+    "0x10",
+    "0x2000"
+  ]
+}

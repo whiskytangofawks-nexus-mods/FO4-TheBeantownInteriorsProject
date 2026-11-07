@@ -1,0 +1,22 @@
+{
+  "FormKey": "41F356:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8445,
+  "EditorID": "CustomMaterialSwap0241F354",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Grognak\\GrognakApril.BGSM",
+      "ReplacementMaterial": "BTInteriorsmaterials\\PROPS\\ComicsAndMagazines\\Titter\\titter_01.bgsm"
+    },
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Backside\\ComicBackLightBlue.BGSM",
+      "ReplacementMaterial": "PROPS\\ComicsAndMagazinesHighRes\\Backside\\ComicBackOrange.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

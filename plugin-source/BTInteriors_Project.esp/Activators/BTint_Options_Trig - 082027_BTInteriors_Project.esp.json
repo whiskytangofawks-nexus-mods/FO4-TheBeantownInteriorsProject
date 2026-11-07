@@ -1,0 +1,29 @@
+{
+  "FormKey": "082027:BTInteriors_Project.esp",
+  "VersionControl": 8447,
+  "EditorID": "BTint_Options_Trig",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "BTint_Options_Trig_Script",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_OPT",
+            "Object": "07D42C:BTInteriors_Project.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-669, -728, -384",
+    "Second": "669, 728, 384"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "BTInt_OPT"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

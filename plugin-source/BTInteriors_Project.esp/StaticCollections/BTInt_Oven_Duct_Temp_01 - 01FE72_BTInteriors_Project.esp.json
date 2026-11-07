@@ -1,0 +1,38 @@
+{
+  "FormKey": "01FE72:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1024,
+  "VersionControl": 9044,
+  "EditorID": "BTInt_Oven_Duct_Temp_01",
+  "Fallout4MajorRecordFlags": [
+    "0x400"
+  ],
+  "ObjectBounds": {
+    "First": "-32, -16, -32",
+    "Second": "41, 16, 16"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0001FE72.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "0518E8:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0518E9:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.0
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "Loadscreen"
+  ]
+}

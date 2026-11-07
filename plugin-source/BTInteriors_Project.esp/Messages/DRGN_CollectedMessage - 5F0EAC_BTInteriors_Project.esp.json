@@ -1,0 +1,11 @@
+{
+  "FormKey": "5F0EAC:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "DRGN_CollectedMessage",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "%.0f/35 Drunken Gnomes Captured"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

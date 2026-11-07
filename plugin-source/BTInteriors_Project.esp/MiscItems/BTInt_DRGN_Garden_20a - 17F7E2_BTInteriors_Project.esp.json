@@ -1,0 +1,24 @@
+{
+  "FormKey": "17F7E2:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Garden_20a",
+  "ObjectBounds": {
+    "First": "-11, -17, -2",
+    "Second": "12, 15, 47"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Gomer"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_MinuteMan_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "1510B4:BTInteriors_Project.esp",
+  "Value": 50,
+  "Weight": 2.0
+}

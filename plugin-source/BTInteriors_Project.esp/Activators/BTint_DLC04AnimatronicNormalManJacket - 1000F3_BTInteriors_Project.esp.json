@@ -1,0 +1,54 @@
+{
+  "FormKey": "1000F3:BTInteriors_Project.esp",
+  "VersionControl": 9060,
+  "EditorID": "BTint_DLC04AnimatronicNormalManJacket",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC04:DLC04_AnimatronicControlOutfitScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicNamesRemoved",
+            "Object": "00A520:DLCNukaWorld.esm",
+            "Alias": 14
+          },
+          {
+            "MutagenObjectType": "ScriptObjectListProperty",
+            "Name": "AnimatronicOutfitComponents",
+            "Objects": [
+              {
+                "Name": "",
+                "Object": "044DA8:DLCNukaWorld.esm"
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicActivateTextBlank",
+            "Object": "0448A5:DLCNukaWorld.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-43, -26, -119",
+    "Second": "43, 17, 134"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Consumer Animatronic"
+  },
+  "Model": {
+    "File": "Actors\\DLC04\\Animatronic\\AnimatronicNormalManJacket.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0367CF:DLCNukaWorld.esm"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Take Outfit"
+  },
+  "Flags": []
+}

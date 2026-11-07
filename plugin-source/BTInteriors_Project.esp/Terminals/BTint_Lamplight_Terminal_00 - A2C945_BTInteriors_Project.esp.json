@@ -1,0 +1,148 @@
+{
+  "FormKey": "A2C945:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 8553,
+  "EditorID": "BTint_Lamplight_Terminal_00",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-20, -24, 56",
+    "Second": "20, 19, 93"
+  },
+  "WelcomeText": {
+    "TargetLanguage": "English",
+    "Value": "..............Lamplight Daycare.............."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOn.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0286E6:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0A56D7:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "From the desk of,\r\nPrinciple Haskell, Lamplight Daycare\r\n----------------------------------------------------------------------------------------------------"
+      }
+    }
+  ],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Lamplight Daycare Staff"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Staff,\r\n----------------------------------------------------------------------------------------------------\r\nEdward Haskell, Principal/Head Master\r\nMiss Landers, Teacher/Head Nurse\r\nPenny Woods, Student Teacher/intern\r\n----------------------------------------------------------------------------------------------------"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Lamplight Daycare Roll Call"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Roll                       Status\r\n----------------------------------------------------------------------------------------------------\r\nAnderson, Chester..........Present\r\nBates, Gilbert.............Present\r\nBrown, Tooey...............Absent\r\nFoster, Julie..............Present\r\nHensler, Judy..............Present\r\nRogers, Mary Ellen.........Present\r\nRickover, Richard..........Absent\r\nRutheford, Clarence........Present\r\nRutheford, Fred............Present\r\nWhitney, Whitey............Absent\r\n----------------------------------------------------------------------------------------------------"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Lesson Plan"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Lesson Plan\r\n----------------------------------------------------------------------------------------------------\r\n8:30-9:00..........Oath of Allegiance\r\n9:00-10:00.........Duck and Cover\r\n10:00-11:00........America The Greatest Country\r\n11:00-12:00........How to spot a Commie\r\n12:00-12:30........Lunch\r\n12:30-1:00.........Reporting Un-American Activity\r\n1:00-1:45..........Recess\r\n1:45-2.30..........Nap time\r\n2:30-3:00..........American History\r\n3:00...............School day ends\r\n----------------------------------------------------------------------------------------------------"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "The Aftermath"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 3,
+      "Submenu": "A284F2:BTInteriors_Project.esp"
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Lamplight Daycare Roll Call"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing.........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "last Roll,                 Status\r\n----------------------------------------------------------------------------------------------------\r\nAnderson, Chester..........Deceased\r\nBates, Gilbert.............Deceased\r\nBrown, Tooey...............Unknown\r\nFoster, Julie..............Deceased\r\nHensler, Judy..............Unknown\r\nRogers, Mary Ellen.........Unknown\r\nRickover, Richard..........Unknown\r\nRutheford, Clarence........Unknown\r\nRutheford, Fred............Deceased\r\nWhitney, Whitey............Unknown\r\n----------------------------------------------------------------------------------------------------"
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

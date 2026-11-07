@@ -1,0 +1,31 @@
+{
+  "FormKey": "198E69:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1024,
+  "VersionControl": 8409,
+  "EditorID": "BTInt_LS_DRGN_Art_03",
+  "Fallout4MajorRecordFlags": [
+    "0x400"
+  ],
+  "ObjectBounds": {
+    "First": "-12, -9, 0",
+    "Second": "11, 12, 47"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00198E69.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "1229B8:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -3.1415913",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "Loadscreen"
+  ]
+}

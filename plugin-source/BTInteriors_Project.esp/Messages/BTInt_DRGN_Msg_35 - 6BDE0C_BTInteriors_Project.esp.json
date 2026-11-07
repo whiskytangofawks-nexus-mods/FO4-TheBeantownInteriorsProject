@@ -1,0 +1,11 @@
+{
+  "FormKey": "6BDE0C:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "BTInt_DRGN_Msg_35",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" I only drink on days that end in \"Y\"! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

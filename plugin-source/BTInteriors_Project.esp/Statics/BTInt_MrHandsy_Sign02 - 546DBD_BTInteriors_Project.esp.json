@@ -1,0 +1,16 @@
+{
+  "FormKey": "546DBD:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_MrHandsy_Sign02",
+  "ObjectBounds": {
+    "First": "-71, -4, -48",
+    "Second": "71, 4, 48"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Signage\\BTInt_Sign_MH_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

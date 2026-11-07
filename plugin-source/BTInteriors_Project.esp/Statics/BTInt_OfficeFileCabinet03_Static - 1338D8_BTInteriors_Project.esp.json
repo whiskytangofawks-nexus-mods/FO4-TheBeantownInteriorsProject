@@ -1,0 +1,16 @@
+{
+  "FormKey": "1338D8:BTInteriors_Project.esp",
+  "VersionControl": 9068,
+  "EditorID": "BTInt_OfficeFileCabinet03_Static",
+  "ObjectBounds": {
+    "First": "-20, -48, 0",
+    "Second": "20, 9, 55"
+  },
+  "Model": {
+    "File": "SetDressing\\Office\\OfficeFileCabinet03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "058F00:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_Nuka_FloorLamp_Icon_01",
+  "ObjectBounds": {
+    "First": "-3, -3, -8",
+    "Second": "3, 3, 8"
+  },
+  "PreviewTransform": "23C9B8:Fallout4.esm",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Interface\\Workshop\\icon_NukaFloorLamp_01.nif",
+    "Data": "0x04000000070000000000000003000000020000003D17D01564647300C6D74BEDE47BD67664647300C6D74BEDBD95063A64647300BE643C4C8CB86876646473001043F0E79251BD96646473001043F0E7CE353C09646473001CDB88C5FA92039664647300C6D74BED7F8E2EA96267736DC23D6406C8B312E26267736DAA58E94E"
+  },
+  "Type": "MagicCasting"
+}

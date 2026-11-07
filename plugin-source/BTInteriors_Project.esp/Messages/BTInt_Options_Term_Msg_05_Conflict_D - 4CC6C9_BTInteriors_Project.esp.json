@@ -1,0 +1,11 @@
+{
+  "FormKey": "4CC6C9:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_Options_Term_Msg_05_Conflict_D",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Conflict Resolution Disabled."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

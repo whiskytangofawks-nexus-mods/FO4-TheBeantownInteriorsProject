@@ -1,0 +1,23 @@
+{
+  "FormKey": "04FDD0:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyTractor_01",
+  "ObjectBounds": {
+    "First": "-8, -6, 0",
+    "Second": "8, 6, 7"
+  },
+  "PreviewTransform": "04FDD4:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Tractor"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTractor_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 10,
+  "Weight": 1.0
+}

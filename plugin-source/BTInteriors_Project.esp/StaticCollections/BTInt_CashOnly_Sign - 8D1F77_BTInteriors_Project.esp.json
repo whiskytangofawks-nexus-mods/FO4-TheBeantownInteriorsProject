@@ -1,0 +1,101 @@
+{
+  "FormKey": "8D1F77:BTInteriors_Project.esp",
+  "VersionControl": 8521,
+  "EditorID": "BTInt_CashOnly_Sign",
+  "ObjectBounds": {
+    "First": "-95, -2, -20",
+    "Second": "69, 0, 29"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM008D1F77.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "56093F:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-64.06531, 0, 0",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "55C5B0:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-82.25879, -0.9265137, 4.488617",
+          "Rotation": "0, 0.3000007, 0",
+          "Scale": 0.72999996
+        },
+        {
+          "Position": "58.099365, -0.9265137, -0.45257568",
+          "Rotation": "0, -0.29999954, 0",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C5B2:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-21.68982, -0.9265137, -0.88586426",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C59C:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "29.199585, -0.9265137, -4.5241394",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C5A6:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "16.106812, -0.8466797, 0",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C5AE:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-34.865723, -0.9265137, 2.587677",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C594:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "-48.35376, 0, 0",
+          "Scale": 0.72999996
+        }
+      ]
+    },
+    {
+      "Static": "55C59E:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "55C5A2:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "42.264038, -1.7546387, -5.176361",
+          "Scale": 0.72999996
+        }
+      ]
+    }
+  ]
+}

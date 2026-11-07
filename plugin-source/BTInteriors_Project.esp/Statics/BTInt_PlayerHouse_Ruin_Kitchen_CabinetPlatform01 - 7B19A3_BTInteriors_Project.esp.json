@@ -1,0 +1,20 @@
+{
+  "FormKey": "7B19A3:BTInteriors_Project.esp",
+  "VersionControl": 8505,
+  "EditorID": "BTInt_PlayerHouse_Ruin_Kitchen_CabinetPlatform01",
+  "ObjectBounds": {
+    "First": "-32, -30, 0",
+    "Second": "35, 30, 11"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_Kitchen_CabinetPlatform01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cabinet"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

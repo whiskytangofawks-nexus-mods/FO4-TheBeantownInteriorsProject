@@ -1,0 +1,878 @@
+{
+  "FormKey": "01637F:BTInteriors_Project.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Con_EncMrHandy_01",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-27, -27, 0",
+    "Second": "27, 27, 120"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 12,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 7
+  },
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "058304:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "01B34B:Fallout4.esm",
+  "Voice": "019FE3:Fallout4.esm",
+  "Race": "0359F4:Fallout4.esm",
+  "AttackRace": "0359F4:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 30.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "22DB8F:Fallout4.esm",
+    "1C5020:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default_MrHandy"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "157C63:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C65:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "1 Arm: Middle"
+      },
+      "Keywords": [
+        "157C85:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "2 Arm: Left, Middle"
+      },
+      "Keywords": [
+        "157C86:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C63:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "3 Arm: Left, Middle, Right"
+      },
+      "Keywords": [
+        "157C87:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C65:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C63:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Right"
+      },
+      "AddonIndex": 1,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left"
+      },
+      "AddonIndex": 1,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Middle"
+      },
+      "AddonIndex": 1,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left and Right"
+      },
+      "AddonIndex": 1,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Right"
+      },
+      "AddonIndex": 2,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left"
+      },
+      "AddonIndex": 2,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Middle"
+      },
+      "AddonIndex": 2,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left and Right"
+      },
+      "AddonIndex": 2,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Right"
+      },
+      "AddonIndex": 3,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left"
+      },
+      "AddonIndex": 3,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Middle"
+      },
+      "AddonIndex": 3,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left and Right"
+      },
+      "AddonIndex": 3,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "3 Arm: Left, Middle, Flamer"
+      },
+      "Keywords": [
+        "157C96:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C95:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C63:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Right"
+      },
+      "AddonIndex": 16,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left"
+      },
+      "AddonIndex": 16,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Middle"
+      },
+      "AddonIndex": 16,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left and Right"
+      },
+      "AddonIndex": 16,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "3 Arm: Left, Middle, Saw"
+      },
+      "Keywords": [
+        "157C97:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C99:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C9B:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Right"
+      },
+      "AddonIndex": 21,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left"
+      },
+      "AddonIndex": 21,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Middle"
+      },
+      "AddonIndex": 21,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Missing Eyes: Left and Right"
+      },
+      "AddonIndex": 21,
+      "Includes": [
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C66:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "3 Arm: Standard"
+      },
+      "Keywords": [
+        "157C9C:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "157C64:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C95:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "157C9B:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E19:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E23:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E35:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 2,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E29:Fallout4.esm",
+          "AttachPointIndex": 1,
+          "DontUseAll": true
+        },
+        {
+          "Mod": "047E2E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "072B4E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC71:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0CAC72:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "0EF217:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wodsworth"
+  },
+  "CalculatedHealth": 200,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0EF218:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "037005:Fallout4.esm",
+  "DefaultPackageList": "22D9EB:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

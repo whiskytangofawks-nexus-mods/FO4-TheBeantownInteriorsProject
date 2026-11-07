@@ -1,0 +1,23 @@
+{
+  "FormKey": "0B12AD:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyTank_01",
+  "ObjectBounds": {
+    "First": "-13, -7, 0",
+    "Second": "15, 6, 10"
+  },
+  "PreviewTransform": "248D80:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Tank"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTank.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 15,
+  "Weight": 1.0
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "3B5945:BTInteriors_Project.esp",
+  "VersionControl": 8519,
+  "EditorID": "BTInt_MagazineBurnt01_Nuka",
+  "ObjectBounds": {
+    "First": "-12, -8, 0",
+    "Second": "12, 11, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Nuka-Cola Digest"
+  },
+  "Model": {
+    "File": "Props\\MagazineBurnt03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 1
+}

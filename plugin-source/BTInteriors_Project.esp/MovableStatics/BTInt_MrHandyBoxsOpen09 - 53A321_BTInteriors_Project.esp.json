@@ -1,0 +1,18 @@
+{
+  "FormKey": "53A321:BTInteriors_Project.esp",
+  "VersionControl": 8451,
+  "EditorID": "BTInt_MrHandyBoxsOpen09",
+  "ObjectBounds": {
+    "First": "-13, -16, 0",
+    "Second": "14, 17, 2"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Box"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\MrHandyBox\\BTInt_MrHandyBoxsOpen09.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "OnLocalMap": true
+}

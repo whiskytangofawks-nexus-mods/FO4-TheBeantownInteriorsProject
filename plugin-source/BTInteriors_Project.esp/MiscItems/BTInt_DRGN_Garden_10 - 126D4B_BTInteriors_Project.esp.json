@@ -1,0 +1,44 @@
+{
+  "FormKey": "126D4B:BTInteriors_Project.esp",
+  "VersionControl": 8767,
+  "EditorID": "BTInt_DRGN_Garden_10",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DRGN_Gnome_Scipt_01",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTint_Gnome",
+            "Object": "126D4B:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Gnome_A",
+            "Object": "17F7D8:BTInteriors_Project.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-16, -12, 0",
+    "Second": "13, 10, 45"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Babe"
+  },
+  "Model": {
+    "File": "DRGN_SL_Meshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Baseball_02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm",
+    "1B3FAC:Fallout4.esm"
+  ],
+  "FeaturedItemMessage": "1510AB:BTInteriors_Project.esp",
+  "Value": 50,
+  "Weight": 2.0
+}

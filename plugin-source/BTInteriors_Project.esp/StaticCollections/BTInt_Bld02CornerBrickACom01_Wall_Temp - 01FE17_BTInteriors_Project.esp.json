@@ -1,0 +1,51 @@
+{
+  "FormKey": "01FE17:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1024,
+  "VersionControl": 9044,
+  "EditorID": "BTInt_Bld02CornerBrickACom01_Wall_Temp",
+  "Fallout4MajorRecordFlags": [
+    "0x400"
+  ],
+  "ObjectBounds": {
+    "First": "-128, -8, 0",
+    "Second": "264, 255, 256"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0001FE17.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "084674:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.0430816E-06",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0E13CF:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "256, -0.00012207031, 0",
+          "Rotation": "0, -0, -1.570796",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "084675:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "256.00012, 255.99988, 0",
+          "Rotation": "0, -0, -1.5707952",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "Loadscreen"
+  ]
+}

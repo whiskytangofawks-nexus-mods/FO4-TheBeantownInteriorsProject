@@ -1,0 +1,58 @@
+{
+  "FormKey": "95F47A:BTInteriors_Project.esp",
+  "VersionControl": 8533,
+  "EditorID": "BTInt_DLC04AnimatronicWesternWoman03",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC04:DLC04_AnimatronicControlOutfitScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicNamesRemoved",
+            "Object": "00A520:DLCNukaWorld.esm",
+            "Alias": 14
+          },
+          {
+            "MutagenObjectType": "ScriptObjectListProperty",
+            "Name": "AnimatronicOutfitComponents",
+            "Objects": [
+              {
+                "Name": "",
+                "Object": "029C0B:DLCNukaWorld.esm"
+              },
+              {
+                "Name": "",
+                "Object": "042322:DLCNukaWorld.esm"
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicActivateTextBlank",
+            "Object": "0448A5:DLCNukaWorld.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-42, -37, -119",
+    "Second": "43, 37, 133"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Western Animatronic"
+  },
+  "Model": {
+    "File": "Actors\\DLC04\\Animatronic\\AnimatronicWesternWomanHat2.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0417D1:DLCNukaWorld.esm"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Take Outfit"
+  },
+  "Flags": []
+}

@@ -1,0 +1,18 @@
+{
+  "FormKey": "256EC6:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8418,
+  "EditorID": "CustomMaterialSwap0206666B",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\LunchBox\\LunchBox.BGSM",
+      "ReplacementMaterial": "SetDressing\\LunchBox\\LunchBox.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

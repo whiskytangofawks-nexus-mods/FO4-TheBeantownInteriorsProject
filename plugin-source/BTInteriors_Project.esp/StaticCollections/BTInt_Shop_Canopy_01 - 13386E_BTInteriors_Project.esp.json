@@ -1,0 +1,35 @@
+{
+  "FormKey": "13386E:BTInteriors_Project.esp",
+  "VersionControl": 9068,
+  "EditorID": "BTInt_Shop_Canopy_01",
+  "ObjectBounds": {
+    "First": "-1792, -200, 192",
+    "Second": "256, 56, 512"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0013386E.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "094F72:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-1024.0002, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-1536.0002, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-512.00006, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

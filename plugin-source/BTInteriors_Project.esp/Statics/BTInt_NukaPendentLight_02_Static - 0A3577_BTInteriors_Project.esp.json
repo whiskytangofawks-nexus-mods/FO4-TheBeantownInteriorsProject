@@ -1,0 +1,20 @@
+{
+  "FormKey": "0A3577:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaPendentLight_02_Static",
+  "ObjectBounds": {
+    "First": "-9, -11, -44",
+    "Second": "11, 9, 0"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\lightfixtures\\BTInt_NukaPendent03a.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Pendent"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

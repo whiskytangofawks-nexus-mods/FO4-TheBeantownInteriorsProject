@@ -1,0 +1,20 @@
+{
+  "FormKey": "0A357A:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaLamp_Floor_01_Static",
+  "ObjectBounds": {
+    "First": "-15, -16, 0",
+    "Second": "15, 14, 126"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\SetDressing\\LightFixtures\\BTInt_NukaColaLamp_Floor_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Floor Lamp"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

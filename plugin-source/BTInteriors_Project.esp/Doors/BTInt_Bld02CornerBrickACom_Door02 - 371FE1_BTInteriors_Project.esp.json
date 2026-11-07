@@ -1,0 +1,27 @@
+{
+  "FormKey": "371FE1:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 16,
+  "VersionControl": 8438,
+  "EditorID": "BTInt_Bld02CornerBrickACom_Door02",
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "ObjectBounds": {
+    "First": "0, -23, 0",
+    "Second": "4, 50, 169"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\SmallTown\\BLD_robboten\\Door\\BTInt_Bld02CornerBrickACom_Door02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "NativeTerminal": "108BC2:Fallout4.esm",
+  "OpenSound": "02B952:Fallout4.esm",
+  "CloseSound": "02B953:Fallout4.esm",
+  "MajorFlags": [
+    "NonOccluder"
+  ]
+}

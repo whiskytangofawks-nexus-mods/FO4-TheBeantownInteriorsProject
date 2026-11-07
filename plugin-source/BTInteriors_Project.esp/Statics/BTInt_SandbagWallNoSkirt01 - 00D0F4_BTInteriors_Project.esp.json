@@ -1,0 +1,21 @@
+{
+  "FormKey": "00D0F4:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_SandbagWallNoSkirt01",
+  "ObjectBounds": {
+    "First": "-76, -27, -2",
+    "Second": "68, 27, 65"
+  },
+  "PreviewTransform": "2381B4:Fallout4.esm",
+  "Model": {
+    "File": "SetDressing\\SandbagWalls\\SandbagWallNS01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sandbag Wall"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

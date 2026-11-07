@@ -1,0 +1,19 @@
+{
+  "FormKey": "000859:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Bomb_Loot_Flatware_01",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00085A:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "EpicLootChance": "03F1E4:Fallout4.esm"
+}

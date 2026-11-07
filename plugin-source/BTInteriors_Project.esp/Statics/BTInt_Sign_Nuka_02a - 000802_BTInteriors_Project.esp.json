@@ -1,0 +1,21 @@
+{
+  "FormKey": "000802:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Sign_Nuka_02a",
+  "ObjectBounds": {
+    "First": "-43, -2, -26",
+    "Second": "44, 2, 20"
+  },
+  "PreviewTransform": "0B102D:Fallout4.esm",
+  "Model": {
+    "File": "BTInteriorsMeshes\\SetDressing\\Signage\\BTInt_Sign_Nuka_02a.nif",
+    "Data": "0x0400000003000000000000000100000001000000EB1FA363646473007492EEE13273A500646473007492EEE12C9A70E0646473007492EEE1780587796267736D54AC7AB3"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Sign"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

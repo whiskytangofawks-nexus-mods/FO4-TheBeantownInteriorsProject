@@ -1,0 +1,67 @@
+{
+  "FormKey": "82D7F6:BTInteriors_Project.esp",
+  "VersionControl": 8517,
+  "EditorID": "BTInt_DinerTempFloor_01",
+  "ObjectBounds": {
+    "First": "-384, -128, 0",
+    "Second": "384, 896, 0"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0082D7F6.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Scale": 1.0
+        },
+        {
+          "Position": "-256, 0, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, 256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-256, 256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-256, 512, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-256, 768, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, 512, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "0, 768, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 768, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 512, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 256, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 0, 0",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

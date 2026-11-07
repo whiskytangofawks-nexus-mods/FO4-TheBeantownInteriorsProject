@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510A5:BTInteriors_Project.esp",
+  "VersionControl": 8428,
+  "EditorID": "BTInt_DRGN_Msg_03",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" Beer! A good substitute for food! \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

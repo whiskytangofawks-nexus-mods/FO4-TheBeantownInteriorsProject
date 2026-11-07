@@ -1,0 +1,20 @@
+{
+  "FormKey": "EC511E:BTInteriors_Project.esp",
+  "VersionControl": 9111,
+  "EditorID": "BTInt_ToyRockEmRobot",
+  "ObjectBounds": {
+    "First": "-12, -16, 0",
+    "Second": "12, 16, 17"
+  },
+  "PreviewTransform": "25211A:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rock' Em Sock' Em Vaultboys"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\RockemRobot_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 21,
+  "Weight": 1.0
+}

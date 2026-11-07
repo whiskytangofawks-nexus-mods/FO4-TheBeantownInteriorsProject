@@ -1,0 +1,99 @@
+{
+  "FormKey": "0931D0:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Loot_Trunk_Vault111_Cheats_01",
+  "ObjectBounds": {
+    "First": "-45, -28, 0",
+    "Second": "45, 26, 54"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Chest"
+  },
+  "Model": {
+    "File": "SetDressing\\SteamerTrunk\\SteamerTrunkVault111.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "003F95:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "003F96:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "003F97:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "003F98:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "003F99:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05B542:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05BCE1:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05D3B2:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05D3B5:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05E2E9:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05E2EC:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05F22B:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "085929:Fallout4.esm",
+  "CloseSound": "08592A:Fallout4.esm"
+}

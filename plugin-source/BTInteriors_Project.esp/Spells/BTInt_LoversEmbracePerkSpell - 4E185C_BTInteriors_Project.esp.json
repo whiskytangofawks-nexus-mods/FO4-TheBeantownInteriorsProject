@@ -1,0 +1,31 @@
+{
+  "FormKey": "4E185C:BTInteriors_Project.esp",
+  "VersionControl": 8451,
+  "EditorID": "BTInt_LoversEmbracePerkSpell",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Self Lover's Embrace"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "4DD4D8:BTInteriors_Project.esp",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 600
+      }
+    },
+    {
+      "BaseEffect": "047666:Fallout4.esm",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 180
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "252103:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyTrain_01_Icon",
+  "ObjectBounds": {
+    "First": "-1, -9, 0",
+    "Second": "1, 9, 7"
+  },
+  "PreviewTransform": "252115:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyTrainEngine01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

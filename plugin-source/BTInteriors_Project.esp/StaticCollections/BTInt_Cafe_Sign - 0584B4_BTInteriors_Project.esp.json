@@ -1,0 +1,84 @@
+{
+  "FormKey": "0584B4:BTInteriors_Project.esp",
+  "VersionControl": 9047,
+  "EditorID": "BTInt_Cafe_Sign",
+  "ObjectBounds": {
+    "First": "-10, -5, -22",
+    "Second": "84, 0, 27"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM000584B4.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "56093F:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "69.30078, 0.31640625, -3.0098267",
+          "Rotation": "0, -0, -3.1415906",
+          "Scale": 0.96999997
+        }
+      ]
+    },
+    {
+      "Static": "55C598:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -3.1415906",
+          "Scale": 0.71999997
+        }
+      ]
+    },
+    {
+      "Static": "55C592:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "23.612305, 0, 2.0136108",
+          "Rotation": "0, -0, -3.1415906",
+          "Scale": 0.96
+        }
+      ]
+    },
+    {
+      "Static": "56095D:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "1.546875, -1.71875, 2.7054443",
+          "Rotation": "0, -0, -3.1415882",
+          "Scale": 0.48
+        },
+        {
+          "Position": "47.194336, -1.71875, 2.7054443",
+          "Rotation": "0, -0, -3.1415882",
+          "Scale": 0.48
+        }
+      ]
+    },
+    {
+      "Static": "560960:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "24.018555, -2.2851562, 2.7054443",
+          "Rotation": "0, -0, -3.1415882",
+          "Scale": 0.62
+        },
+        {
+          "Position": "70.04004, -2.2851562, 2.7054443",
+          "Rotation": "0, -0, -3.1415882",
+          "Scale": 0.62
+        }
+      ]
+    },
+    {
+      "Static": "55C594:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "46.249023, -0.01171875, 2.4976196",
+          "Rotation": "0, -0, -3.1415906",
+          "Scale": 0.78
+        }
+      ]
+    }
+  ]
+}

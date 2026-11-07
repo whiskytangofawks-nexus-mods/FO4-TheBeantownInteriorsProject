@@ -1,0 +1,20 @@
+{
+  "FormKey": "17822D:BTInteriors_Project.esp",
+  "VersionControl": 9085,
+  "EditorID": "BTInt_PlayerHouse_Ruin_KitchenRefrigeratorDoor02Static",
+  "ObjectBounds": {
+    "First": "-32, -41, 0",
+    "Second": "32, -25, 130"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_KitchenRefrigeratorDoor01_Static.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fridge Door"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

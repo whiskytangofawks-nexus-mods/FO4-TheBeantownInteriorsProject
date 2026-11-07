@@ -1,0 +1,73 @@
+{
+  "FormKey": "00087F:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_PlasmaCluster",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-2, -5, -2",
+    "Second": "2, 5, 2"
+  },
+  "PreviewTransform": "02548A:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Micro Fusion Cluster"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\GrenadeMFCluster.nif",
+    "Data": "0x040000000300000000000000010000000100000091018212646473003E078103486D8471646473003E07810356845191646473003E07810377D0695D6267736DEBDD5D73"
+  },
+  "EquipmentType": "046AAC:Fallout4.esm",
+  "BlockBashImpactDataSet": "0183FF:Fallout4.esm",
+  "Keywords": [
+    "04C922:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "1CC46A:Fallout4.esm",
+    "21968D:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 1000.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 1.0,
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "Grenade",
+  "SecondaryDamage": 3.0,
+  "Weight": 0.5,
+  "Value": 135,
+  "SoundLevel": "Silent",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "EquipSound": "03D526:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.8333334,
+  "ActionPointCost": 20.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.1,
+    "RumbleRightMotorStrength": 0.3,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 2.3333,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1,
+    "ProjectileOverride": "000880:BTInteriors_Project.esp"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "CritEffect": "139F8C:Fallout4.esm",
+  "ImpactDataSet": "0E41E6:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

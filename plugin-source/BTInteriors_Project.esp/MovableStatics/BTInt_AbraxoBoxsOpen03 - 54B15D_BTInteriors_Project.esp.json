@@ -1,0 +1,18 @@
+{
+  "FormKey": "54B15D:BTInteriors_Project.esp",
+  "VersionControl": 8452,
+  "EditorID": "BTInt_AbraxoBoxsOpen03",
+  "ObjectBounds": {
+    "First": "-13, -17, 0",
+    "Second": "19, 17, 21"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Box"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\setdressing\\Office\\Abraxo\\BTInt_AbraxoBoxsOpen03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "OnLocalMap": true
+}

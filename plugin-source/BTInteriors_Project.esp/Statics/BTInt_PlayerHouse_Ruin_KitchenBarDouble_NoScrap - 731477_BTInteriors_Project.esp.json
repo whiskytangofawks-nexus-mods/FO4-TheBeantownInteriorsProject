@@ -1,0 +1,20 @@
+{
+  "FormKey": "731477:BTInteriors_Project.esp",
+  "VersionControl": 8502,
+  "EditorID": "BTInt_PlayerHouse_Ruin_KitchenBarDouble_NoScrap",
+  "ObjectBounds": {
+    "First": "-177, -34, 0",
+    "Second": "177, 27, 78"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_KitchenBarDouble.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bar"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "FormKey": "000856:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_LunboxBombExplosion",
+  "ObjectBounds": {
+    "First": "-94, -94, -58",
+    "Second": "94, 94, 98"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Effects\\explosionLunchboxBomb.nif",
+    "Data": "0x040000000F000000000000000D00000000000000365636AA6464730038973CEAA03DFE2764647300B7D70CE1BED42BC764647300B7D70CE10D670EB76464730038973CEA4FE0EC5F64647300582C5533EF85FDED6464730038973CEAE0FE05A564647300582C5533A230A3396464730038973CEAE28687BB64647300582C5533FB6002BB6464730038973CEA8641EC0564647300582C55336151EDFC6464730038973CEA24B2798D64647300582C5533011DD59B6464730038973CEADECFE8EA6464730038973CEA"
+  },
+  "ImageSpaceModifier": "23E8F1:Fallout4.esm",
+  "Sound1": "212ED3:Fallout4.esm",
+  "PlacedObject": "000858:BTInteriors_Project.esp",
+  "SpawnProjectile": "1B88D9:Fallout4.esm",
+  "Force": 100.0,
+  "Damage": 250.0,
+  "InnerRadius": 100.0,
+  "OuterRadius": 500.0,
+  "ISRadius": 1700.0,
+  "Flags": [
+    "0x1",
+    "AlwaysUsesWorldOrientation",
+    "IgnoreImageSpaceSwap",
+    "PlacedObjectPersists"
+  ],
+  "SoundLevel": "Normal",
+  "Stagger": "Small",
+  "SpawnPosition": "0, 0, 1"
+}

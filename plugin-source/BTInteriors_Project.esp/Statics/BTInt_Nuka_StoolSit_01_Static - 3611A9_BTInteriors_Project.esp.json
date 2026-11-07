@@ -1,0 +1,20 @@
+{
+  "FormKey": "3611A9:BTInteriors_Project.esp",
+  "VersionControl": 8437,
+  "EditorID": "BTInt_Nuka_StoolSit_01_Static",
+  "ObjectBounds": {
+    "First": "-15, -15, 0",
+    "Second": "15, 15, 54"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\SetDressing\\NukaStool\\NukaStool_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Stool"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

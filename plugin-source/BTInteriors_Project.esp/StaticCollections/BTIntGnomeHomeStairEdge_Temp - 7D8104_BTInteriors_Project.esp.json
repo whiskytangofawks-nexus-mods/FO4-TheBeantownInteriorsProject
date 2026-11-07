@@ -1,0 +1,29 @@
+{
+  "FormKey": "7D8104:BTInteriors_Project.esp",
+  "VersionControl": 8506,
+  "EditorID": "BTIntGnomeHomeStairEdge_Temp",
+  "ObjectBounds": {
+    "First": "-128, -146, -32",
+    "Second": "383, -127, 0"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM007D8104.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "01A850:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.5707968",
+          "Scale": 1.0
+        },
+        {
+          "Position": "256, 0, 0",
+          "Rotation": "0, -0, 1.5707968",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

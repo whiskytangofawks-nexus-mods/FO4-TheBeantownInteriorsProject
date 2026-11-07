@@ -1,0 +1,32 @@
+{
+  "FormKey": "4D9154:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8451,
+  "EditorID": "BTInt_LoversEmbracePerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Self Lover's Embrace"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "After spending some quality time with a special Magazine, you feel completely relaxed and ready for anything! +5% XP earned and -1 perception for a limited time. And stop doing that or you'll go blind!"
+  },
+  "NumRanks": 1,
+  "Swf": "Components\\Magazine perks\\MP_Live_Love.swf",
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 1,
+      "EntryPoint": "ModExp",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 1.05
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "0C9CA7:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Painting_CanvasSwapToPainting01_MB",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "BTInteriorsmaterials\\SetDressing\\PlayerHouse_Ruin\\PaintingsGeneric\\btint_paintings_mb_01.bgsm",
+      "ReplacementMaterial": "SetDressing\\PaintingsGeneric\\PaintingGeneric01.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "3DFC99:BTInteriors_Project.esp",
+  "VersionControl": 8440,
+  "EditorID": "BTInt_Bld02CornerBrickACom_Door_Static",
+  "ObjectBounds": {
+    "First": "0, -48, 0",
+    "Second": "3, 22, 169"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Architecture\\Buildings\\SmallTown\\BLD_robboten\\Door\\BTInt_Bld02CornerBrickACom_Door_Static.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

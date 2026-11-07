@@ -1,0 +1,21 @@
+{
+  "FormKey": "61B9CD:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "BTInt_DRGN_GnomeHomeKey",
+  "ObjectBounds": {
+    "First": "-1, -5, -2",
+    "Second": "1, 9, 9"
+  },
+  "PreviewTransform": "248893:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Alcohol Abuse Center Key"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\BTInt_DRGN_Key01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "1B3FAC:Fallout4.esm"
+  ]
+}

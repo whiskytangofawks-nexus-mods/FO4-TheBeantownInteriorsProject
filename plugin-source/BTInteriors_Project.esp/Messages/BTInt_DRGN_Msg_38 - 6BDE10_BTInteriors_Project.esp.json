@@ -1,0 +1,11 @@
+{
+  "FormKey": "6BDE10:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "BTInt_DRGN_Msg_38",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" I'll cut you! \" "
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

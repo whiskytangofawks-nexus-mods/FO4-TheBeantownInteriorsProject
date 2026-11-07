@@ -1,0 +1,39 @@
+{
+  "FormKey": "8911D7:BTInteriors_Project.esp",
+  "VersionControl": 8520,
+  "EditorID": "BTInt_BarMerror_01",
+  "ObjectBounds": {
+    "First": "-105, -1, -14",
+    "Second": "21, 0, 14"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM008911D7.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "14BF76:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-42.12195, -0.012939453, 0",
+          "Rotation": "0, -1.570451, 0",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "14BF92:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-84.26465, 0, 0",
+          "Rotation": "0, -1.570451, 0",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "3.1415927, 1.570308, 3.1415927",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "FormKey": "462CA5:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8446,
+  "EditorID": "CustomMaterialSwap02462CA4",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Grognak\\GrognakApril.BGSM",
+      "ReplacementMaterial": "BTInteriorsmaterials\\PROPS\\ComicsAndMagazines\\Eyeful\\eyeful_19.bgsm"
+    },
+    {
+      "OriginalMaterial": "Props\\ComicsAndMagazines\\Backside\\ComicBackLightBlue.BGSM",
+      "ReplacementMaterial": "PROPS\\ComicsAndMagazinesHighRes\\Backside\\ComicBackBlue.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

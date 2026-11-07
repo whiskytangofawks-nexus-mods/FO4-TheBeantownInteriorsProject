@@ -1,0 +1,23 @@
+{
+  "FormKey": "7537A8:BTInteriors_Project.esp",
+  "VersionControl": 8503,
+  "EditorID": "BTInt_DLC04_Nukacade_WhackaCommie01RedStatic",
+  "ObjectBounds": {
+    "First": "-48, -40, 0",
+    "Second": "48, 55, 179"
+  },
+  "PreviewTransform": "0505FD:DLCNukaWorld.esm",
+  "Model": {
+    "File": "DLC04\\SetDressing\\Games\\DLC04_Nukacade_WhackaCommie01.nif",
+    "ColorRemappingIndex": 0.077,
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "7537AA:BTInteriors_Project.esp"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Whack-a-Flamingo"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

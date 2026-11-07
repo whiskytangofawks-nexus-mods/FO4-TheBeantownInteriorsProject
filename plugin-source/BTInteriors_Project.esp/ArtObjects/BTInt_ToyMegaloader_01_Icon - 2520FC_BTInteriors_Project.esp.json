@@ -1,0 +1,15 @@
+{
+  "FormKey": "2520FC:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyMegaloader_01_Icon",
+  "ObjectBounds": {
+    "First": "-13, -6, 0",
+    "Second": "15, 6, 13"
+  },
+  "PreviewTransform": "25210E:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyMegaloader01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

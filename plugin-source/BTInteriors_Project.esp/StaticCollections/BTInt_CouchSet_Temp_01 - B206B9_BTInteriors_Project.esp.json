@@ -1,0 +1,59 @@
+{
+  "FormKey": "B206B9:BTInteriors_Project.esp",
+  "VersionControl": 8572,
+  "EditorID": "BTInt_CouchSet_Temp_01",
+  "ObjectBounds": {
+    "First": "-35, -155, 0",
+    "Second": "192, 10, 73"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00B206B9.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "1A7229:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0, -40, 0",
+          "Rotation": "0, -0, 1.5707966",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1A93E7:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "111.99902, -120, 0",
+          "Rotation": "0, -0, 8.940698E-08",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1A7227:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0, -120, 0",
+          "Rotation": "0, -0, 8.940698E-08",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1A722D:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.5707965",
+          "Scale": 1.0
+        },
+        {
+          "Position": "184, -120, 0",
+          "Rotation": "0, -0, 8.940698E-08",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

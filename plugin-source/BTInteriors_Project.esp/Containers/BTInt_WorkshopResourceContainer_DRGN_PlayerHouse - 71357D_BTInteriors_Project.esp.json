@@ -1,0 +1,21 @@
+{
+  "FormKey": "71357D:BTInteriors_Project.esp",
+  "VersionControl": 8501,
+  "EditorID": "BTInt_WorkshopResourceContainer_DRGN_PlayerHouse",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Workshop Container"
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "22B5F7:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

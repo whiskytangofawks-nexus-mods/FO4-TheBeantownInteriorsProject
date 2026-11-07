@@ -1,0 +1,189 @@
+{
+  "FormKey": "480656:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8447,
+  "EditorID": "BTInt_RobotHouse_Terminal_01",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-17, -28, -1",
+    "Second": "11, 27, 100"
+  },
+  "HeaderText": {
+    "TargetLanguage": "English",
+    "Value": "Robinson's Robots Repair Dept."
+  },
+  "WelcomeText": {
+    "TargetLanguage": "English",
+    "Value": "............Welcome user how may we help you?............"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Speedies Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnImprovised.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "01D7D8:Fallout4.esm",
+    "0FCB12:Fallout4.esm",
+    "224A6B:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "-3.336, -67.322, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "D.C."
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I'm back from D.C., that place is a mess! Been looking for the perfect racer and I think I've found him. I met this guy \"Tinker Joe\" he was traveling the wasteland selling robots and I picked up one called RL-3 fairly cheap. \r\n\r\nI've set up shop just out side of the track where I can watch the races for free, take notes and when I'm ready I'm going to finally win that purse. \r\n\r\nThere was a \"Robinson's Robots\" and a \"Robco Repair\" shop just down the street. It took me weeks of dragging shit back but my workshop is finally all together."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "RL-3"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Well this took some work but I think I've finally gotten RL-3 to run races for me. I had to tell him every day I was going out to feed orphans, give them puppies and do good things. \r\n\r\nEven had to let him see me do it once but after that he agreed to work with me.\r\n\r\n This kind of shit makes me fucking sick and once he takes the purse \"I'm going to feed those fucking orphans to the puppies!\" "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "He lost! He fucking lost bad!!!!"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I really thought a war-bot  would be faster then those damn Mr. Handies they run over at the track. Didn't the army use better parts and make them tougher, faster. \r\n\r\nNo wonder why the world ended up like it did. \r\n\r\nI shut him down and I think I'm just going to let this old war-bot rust away. I just can't take him loosing and ranting about Uncle Sam any more. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "D.C. Rumor"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "OK, When I was in D.C. I heard about a train that went out west to a place called New Vegas. I think I'm going to head out there and try my luck. Maybe I'll find a robot that can win."
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "New Vegas"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Man that place was awesome! It had everything a boy could ever want. Power, Food, Blackjack and Hookers! I never got the caps together to get into the Strip but what I could see of it from the Atomic Wrangler was impressive. \r\n\r\nI would have staid there but I lost all my caps at the Blackjack tables and it seems there  is some sort of war brewing between the NCR and a group of costume clad fools called Caesars Legion. \r\n\r\nThought it was best to get out of dodge before all that shit went down. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "New Vegas Robots"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 6,
+      "Submenu": "480659:BTInteriors_Project.esp"
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Lucky Day!"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "DisplayText",
+      "ItemId": 7,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I was on my way back from Diamond City and stumbled on an old military outpost. There wasn't much left but she was there under some boxes in the back of an APC. My lucky day a broken Assultron and the parts to fix her up to be my best racer yet. \r\n\r\nI'm calling her See-Bisket, once she's done she'll be my fastest bot yet. This one is surely going to win.\r\n\r\nOn a side note, I was up in the attic, working on the wires I also got lucky. the place is  empty but I did finde a few old skin mags tucked in the wall. My nights just got a lot less lonely! \r\n\r\nThis day just keeps getting better and better! "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "See-Bisket Upgrads"
+      },
+      "ResponseText": {
+        "TargetLanguage": "English",
+        "Value": "Accessing..........."
+      },
+      "Type": "SubmenuTerminal",
+      "ItemId": 8,
+      "Submenu": "48065A:BTInteriors_Project.esp"
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

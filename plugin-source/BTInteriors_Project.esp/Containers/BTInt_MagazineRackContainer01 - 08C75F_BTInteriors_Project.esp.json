@@ -1,0 +1,289 @@
+{
+  "FormKey": "08C75F:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_MagazineRackContainer01",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MagazineRackContainerScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BlockWorkshopInteractionKeyword",
+            "Object": "1BDBA6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "DisplayPerkMagStructArray",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_01"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_02"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_03"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_04"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_05"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_06"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_07"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_08"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_09"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_10"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_11"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_12"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_13"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_14"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_15"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_16"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_17"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_18"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_19"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptStringProperty",
+                    "Name": "PerkMagDisplayNode",
+                    "Data": "MagPlacement_20"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PerkMagKeyword",
+            "Object": "1D4A70:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MagazineRackContainerFullMessage",
+            "Object": "1D4A71:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "IsSwivelRack",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MagazineRackContainerNotMagazineMessage",
+            "Object": "1D4A73:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FeaturedItem",
+            "Object": "1B3FAC:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "defaultblockfolloweractivation"
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-16, -16, 0",
+    "Second": "16, 16, 105"
+  },
+  "PreviewTransform": "1D4CB2:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Decore Magazine Rack"
+  },
+  "Model": {
+    "File": "SetDressing\\MagazineRack\\MagRackWorkshop.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "05B542:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05BCE1:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05D3B2:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05D3B5:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05E2E9:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05E2EC:BTInteriors_Project.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "OpenSound": "249C3B:Fallout4.esm",
+  "CloseSound": "249C3C:Fallout4.esm"
+}

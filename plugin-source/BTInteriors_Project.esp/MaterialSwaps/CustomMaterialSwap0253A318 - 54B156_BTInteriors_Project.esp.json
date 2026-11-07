@@ -1,0 +1,18 @@
+{
+  "FormKey": "54B156:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8452,
+  "EditorID": "CustomMaterialSwap0253A318",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\Office\\OfficeBoxPaper01.BGSM",
+      "ReplacementMaterial": "BTInteriorsmaterials\\SetDressing\\Office\\officeboxpaper02.bgsm"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

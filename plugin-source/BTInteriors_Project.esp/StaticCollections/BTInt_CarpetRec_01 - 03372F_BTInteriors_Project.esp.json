@@ -1,0 +1,52 @@
+{
+  "FormKey": "03372F:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_CarpetRec_01",
+  "ObjectBounds": {
+    "First": "-146, -154, 0",
+    "Second": "146, 154, 1"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0003372F.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "15CC7F:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "49.026245, -41.13916, 0",
+          "Rotation": "0, -0, 2.2689443",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-49.026245, 41.13916, 0",
+          "Rotation": "0, -0, -0.87264925",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "15CC88:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -0.87264925",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "15CC83:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -0.87264884",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, 2.268944",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

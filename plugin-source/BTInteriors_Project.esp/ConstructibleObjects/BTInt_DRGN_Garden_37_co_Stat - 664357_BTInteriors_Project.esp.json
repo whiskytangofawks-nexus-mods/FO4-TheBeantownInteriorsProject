@@ -1,0 +1,28 @@
+{
+  "FormKey": "664357:BTInteriors_Project.esp",
+  "VersionControl": 8488,
+  "EditorID": "BTInt_DRGN_Garden_37_co_Stat",
+  "PickUpSound": "034921:Fallout4.esm",
+  "PutDownSound": "03C7B9:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "65FEEA:BTInteriors_Project.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "66434D:BTInteriors_Project.esp",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 900
+    }
+  ]
+}

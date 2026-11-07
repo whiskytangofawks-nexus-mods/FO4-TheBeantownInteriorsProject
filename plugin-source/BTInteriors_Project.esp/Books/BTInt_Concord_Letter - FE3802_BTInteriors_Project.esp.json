@@ -1,0 +1,31 @@
+{
+  "FormKey": "FE3802:BTInteriors_Project.esp",
+  "VersionControl": 9038,
+  "EditorID": "BTInt_Concord_Letter",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "2488FF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ray"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>\r\nNorton an I have been scavenging Concord and the surrounding area for some time now. We've made a good haul and are about ready to head down to Diamond City to unload our scrap. He wanted to go over to Covenant to sell to their merchants because the trip is safer and shorter but, I told him we would do better in Diamond City even though we won't! The people in Covenant just creep me out! They are so happy and friendly there must be something wrong with them!\r\n\r\n</p>[pagebreak]<p align=\"left\">\r\nInventory\r\n- Aluminum 25 Lb (Got to look for more!)\r\n- Steel, 572 Lb\r\n- Rubber 256 Lb\r\n- Screws 92 (We would have a lot more if someone knew how to use a screwdriver!) \r\n- Wood 425 Lb\r\n- Fertilizer 75Lb (Need to feed the Brahman more!) \r\n- Glass 110 Lb\r\n- Leather 63 Molerat pelts, 5 Radstag hides \r\n- Oil 57 gallons \r\n- Copper 167 Lb\r\n- Gears 47\r\n- Springs 10 \r\n- Circuitry ........\r\nShit! I think the raider are back! I won't let them get their hands on my nest egg! \r\n</font>\r\n"
+  },
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "1B5EF1:Fallout4.esm"
+}

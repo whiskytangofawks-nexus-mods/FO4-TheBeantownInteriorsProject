@@ -1,0 +1,16 @@
+{
+  "FormKey": "4B3127:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_BotModelEyebot_Static",
+  "ObjectBounds": {
+    "First": "-4, -5, 0",
+    "Second": "4, 4, 16"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\BotModelEyebot.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

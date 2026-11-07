@@ -1,0 +1,18 @@
+{
+  "FormKey": "94E1C1:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8532,
+  "EditorID": "CustomMaterialSwap0005A68B",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "setdressing\\signage\\advertsposters01.bgsm",
+      "ReplacementMaterial": "BTInteriorsmaterials\\DLC04\\SetDressing\\Games\\BTInt_DLC04_Nukacade_BacklitBoard02.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

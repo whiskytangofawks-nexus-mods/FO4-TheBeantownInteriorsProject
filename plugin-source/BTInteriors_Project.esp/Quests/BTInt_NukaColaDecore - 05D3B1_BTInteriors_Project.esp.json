@@ -1,0 +1,81 @@
+{
+  "FormKey": "05D3B1:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaColaDecore",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Decor"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "AllowRepeatedStages",
+      "StartsEnabled",
+      "RunOnce"
+    ]
+  },
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Index": 100,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 01 - Nuka Lights"
+        }
+      ]
+    },
+    {
+      "Index": 110,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 02 - Nuka Cherry Lights "
+        }
+      ]
+    },
+    {
+      "Index": 120,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 03 - Nuka Quantum Lights"
+        }
+      ]
+    },
+    {
+      "Index": 130,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 04 - Nuka Signs Small"
+        }
+      ]
+    },
+    {
+      "Index": 140,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 05 - Nuka Signs Large"
+        }
+      ]
+    },
+    {
+      "Index": 150,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Nuka-Cola Decore 05 - Nuka Clutter"
+        }
+      ]
+    }
+  ],
+  "Aliases": []
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "2520F8:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_ToyAirplane_01_Icon",
+  "ObjectBounds": {
+    "First": "-12, -15, 0",
+    "Second": "11, 15, 5"
+  },
+  "PreviewTransform": "2520F7:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyAirplane_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

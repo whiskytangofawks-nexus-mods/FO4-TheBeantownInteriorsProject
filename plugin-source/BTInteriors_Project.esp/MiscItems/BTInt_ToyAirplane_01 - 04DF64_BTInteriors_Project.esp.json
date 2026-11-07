@@ -1,0 +1,23 @@
+{
+  "FormKey": "04DF64:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyAirplane_01",
+  "ObjectBounds": {
+    "First": "-12, -15, 0",
+    "Second": "11, 15, 5"
+  },
+  "PreviewTransform": "04EE9A:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toy Airplane"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\ToyAirplane_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 12,
+  "Weight": 1.0
+}

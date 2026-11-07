@@ -1,0 +1,17 @@
+{
+  "FormKey": "05FA45:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTint_LS_Main_01",
+  "ObjectBounds": {
+    "First": "-92, -104, -64",
+    "Second": "100, 138, 102"
+  },
+  "PreviewTransform": "05FA46:BTInteriors_Project.esp",
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM000628EE.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

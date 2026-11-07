@@ -1,0 +1,34 @@
+{
+  "FormKey": "013CA9:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Kitchen_FL_Temp_1x2",
+  "ObjectBounds": {
+    "First": "-64, -192, -10",
+    "Second": "64, 64, 1"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00013CA9.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Filter": "BTInt_Kitchen_Fl_Temp_1x2",
+  "Parts": [
+    {
+      "Static": "07BEDD:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0, -128, 0",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0302DF:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, -3.141592",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "FormKey": "064F89:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_KidsLunchboxExplosionRare",
+  "ObjectBounds": {
+    "First": "-32768, -32768, -32768",
+    "Second": "32767, 32767, 32767"
+  },
+  "Model": {
+    "File": "SetDressing\\LunchBoxKids\\LunchboxKidsExplosionRare.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Sound1": "1CF633:Fallout4.esm",
+  "Sound2": "240A00:Fallout4.esm",
+  "PlacedObject": "064F8A:BTInteriors_Project.esp",
+  "Force": 5.0,
+  "InnerRadius": 1.0,
+  "OuterRadius": 20.0,
+  "VerticalOffsetMult": 0.1,
+  "Flags": [
+    "0x1",
+    "AlwaysUsesWorldOrientation",
+    "IgnoreImageSpaceSwap",
+    "PlacedObjectPersists",
+    "SkipUnderwaterTests"
+  ],
+  "SoundLevel": "Quiet"
+}

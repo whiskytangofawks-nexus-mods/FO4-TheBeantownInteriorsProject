@@ -1,0 +1,54 @@
+{
+  "FormKey": "000884:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_PlasmaClusterProjectile_02",
+  "ObjectBounds": {
+    "First": "-2, -5, -2",
+    "Second": "2, 5, 2"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Micro Fusion Cluster"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\GrenadeMFClusterProjectile.nif",
+    "Data": "0x040000000300000000000000010000000100000091018212646473003E078103486D8471646473003E07810356845191646473003E07810377D0695D6267736DEBDD5D73"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "000882:BTInteriors_Project.esp"
+      }
+    ]
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion",
+    "AltTrigger"
+  ],
+  "Type": "Lobber",
+  "Gravity": 3.5,
+  "Speed": 1200.0,
+  "Range": 15000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "ExplosionAltTriggerTimer": 0.1,
+  "Explosion": "000882:BTInteriors_Project.esp",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "DefaultWeaponSource": "10A342:Fallout4.esm",
+  "CollisionRadius": 5.0,
+  "Lifetime": 100.0,
+  "RelaunchInterval": 0.25,
+  "CollisionLayer": "088766:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

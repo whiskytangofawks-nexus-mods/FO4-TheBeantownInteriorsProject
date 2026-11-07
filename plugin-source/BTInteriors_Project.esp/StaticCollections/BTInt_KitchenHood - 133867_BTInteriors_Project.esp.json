@@ -1,0 +1,39 @@
+{
+  "FormKey": "133867:BTInteriors_Project.esp",
+  "VersionControl": 9068,
+  "EditorID": "BTInt_KitchenHood",
+  "ObjectBounds": {
+    "First": "-256, -711, 192",
+    "Second": "200, 199, 512"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00133867.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "1798F2:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-242.75513, -253.72534, 322.45673",
+          "Rotation": "-3.1415927, -2.413988E-06, 1.5707955",
+          "Scale": 2.36
+        }
+      ]
+    },
+    {
+      "Static": "01A106:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0.00012207031, -512, 0",
+          "Rotation": "0, -0, -1.5707954",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, -0, 3.141592",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

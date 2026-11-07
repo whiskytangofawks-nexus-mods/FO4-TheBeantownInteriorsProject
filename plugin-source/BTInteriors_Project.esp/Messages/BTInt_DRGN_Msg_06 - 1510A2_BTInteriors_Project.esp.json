@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510A2:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_06",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" Alcohol, Tabacco, Firearms! Who's bringing the chips? \"\r\n"
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

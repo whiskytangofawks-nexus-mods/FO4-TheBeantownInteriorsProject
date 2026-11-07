@@ -1,0 +1,11 @@
+{
+  "FormKey": "1510BB:BTInteriors_Project.esp",
+  "VersionControl": 8408,
+  "EditorID": "BTInt_DRGN_Msg_29",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "\" That's not a hangover it is the Booze Flue!!\"\r\n Take to shots and call me in the morning! \""
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}

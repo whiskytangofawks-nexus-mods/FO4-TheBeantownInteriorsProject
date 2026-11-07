@@ -1,0 +1,23 @@
+{
+  "FormKey": "0B21EB:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_ToyLibertyPrime_01",
+  "ObjectBounds": {
+    "First": "-10, -6, 0",
+    "Second": "10, 4, 38"
+  },
+  "PreviewTransform": "0B21ED:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Liberty Prime Toy"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Props\\ToyVehicles\\LibertyPrimeToy.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 30,
+  "Weight": 1.0
+}

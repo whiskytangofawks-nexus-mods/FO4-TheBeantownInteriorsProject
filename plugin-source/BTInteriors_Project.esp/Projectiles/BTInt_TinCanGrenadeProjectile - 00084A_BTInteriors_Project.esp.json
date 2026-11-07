@@ -1,0 +1,53 @@
+{
+  "FormKey": "00084A:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_TinCanGrenadeProjectile",
+  "ObjectBounds": {
+    "First": "-3, -5, -3",
+    "Second": "3, 4, 3"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tin Can Bottlecap Grenade"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\Grenade\\TinCanGrenadeProjectile.nif",
+    "Data": "0x0400000003000000000000000100000001000000AA04C0F46464730090C7AB897368C6976464730090C7AB896D8113776464730090C7AB89432AA7B06267736DDCBDE213"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "0E574F:Fallout4.esm"
+      }
+    ]
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion",
+    "AltTrigger"
+  ],
+  "Type": "Lobber",
+  "Gravity": 0.5,
+  "Speed": 1400.0,
+  "Range": 15000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "ExplosionAltTriggerTimer": 2.5,
+  "Explosion": "000853:BTInteriors_Project.esp",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "CollisionRadius": 5.0,
+  "Lifetime": 100.0,
+  "RelaunchInterval": 0.25,
+  "CollisionLayer": "088766:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

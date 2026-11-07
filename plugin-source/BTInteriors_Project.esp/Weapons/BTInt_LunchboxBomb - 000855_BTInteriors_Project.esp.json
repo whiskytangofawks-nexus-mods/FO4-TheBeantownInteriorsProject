@@ -1,0 +1,73 @@
+{
+  "FormKey": "000855:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_LunchboxBomb",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-10, -3, 0",
+    "Second": "7, 4, 17"
+  },
+  "PreviewTransform": "000860:BTInteriors_Project.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lunchbox bomb \"Lunch Time\""
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\Weapons\\IED\\LunchBoxBomb.nif",
+    "Data": "0x040000000500000001000000030000000100000074AC7E1164647300FEFD0268ADC0787264647300FEFD0268839C30DC6464730038973CEAB329AD9264647300FEFD02680F2C2A00646473001CDB88C5E5000000131325CD6267736D6CF7E8E6"
+  },
+  "EquipmentType": "046AAC:Fallout4.esm",
+  "BlockBashImpactDataSet": "0183FF:Fallout4.esm",
+  "Keywords": [
+    "04C922:Fallout4.esm",
+    "0E56C4:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "10C415:Fallout4.esm",
+    "1CC46A:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 1000.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 1.0,
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "Mine",
+  "SecondaryDamage": 3.0,
+  "Weight": 0.5,
+  "Value": 50,
+  "BaseDamage": 1,
+  "SoundLevel": "Silent",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.8333334,
+  "ActionPointCost": 20.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.7,
+    "RumbleLeftMotorStrength": 0.1,
+    "RumbleRightMotorStrength": 0.3,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 2.3333,
+    "SightedTransitionSeconds": 0.25,
+    "NumProjectiles": 1,
+    "ProjectileOverride": "000857:BTInteriors_Project.esp"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "0E41E6:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

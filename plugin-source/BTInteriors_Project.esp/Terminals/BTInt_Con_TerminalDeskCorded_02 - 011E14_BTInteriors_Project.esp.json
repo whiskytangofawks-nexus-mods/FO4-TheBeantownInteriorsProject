@@ -1,0 +1,142 @@
+{
+  "FormKey": "011E14:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Con_TerminalDeskCorded_02",
+  "Fallout4MajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-20, -24, 0",
+    "Second": "20, 38, 111"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "Furniture\\Terminals\\TerminalOnCorded.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "0A56D7:Fallout4.esm",
+    "06D5BB:Fallout4.esm",
+    "0286E6:Fallout4.esm",
+    "0FCB12:Fallout4.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "Holotapes": [],
+  "Flags": [
+    "HasModel"
+  ],
+  "WorkbenchData": "0x00",
+  "MarkerModel": "Markers\\MarkerDeskTerminal01.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -61, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Raiders????"
+      },
+      "Type": "DisplayText",
+      "ItemId": 1,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "I think there are raiders down in Concord! I'm not sure, I haven't seen them but I can see there fires and I'm hearing more gunshots than normal. \r\n\r\nI'm going to talk to Norton about fortifying this place so we can be ready for whatever may show up on our doorstep. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "That idiot!"
+      },
+      "Type": "DisplayText",
+      "ItemId": 2,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Norton is such a stupid fuck! He thinks that they can just pay the raiders off and they will go away. I told him that if it works once they will just own us and be back for more. They will keep bleeding us until we have nothing left to give and then they will kill us all. \r\n\r\nI told him we have two choices! Fight or DIE! "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "It's True!"
+      },
+      "Type": "DisplayText",
+      "ItemId": 3,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "It's true there are raiders down in Concord! I don't know what their up to they seem to be interested in the Museum for some reason. I think there are some poor souls hold up inside trying to fight them off, if so they can't last long. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Trixie is as dumb as Norton,"
+      },
+      "Type": "DisplayText",
+      "ItemId": 4,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Alice went over to try to talk some sense into Trixie but she is going to do what ever Ed says. They both think we can just pay these bastards off. It's not going to work for long we will end up paying in Blood. "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Their Here! "
+      },
+      "Type": "DisplayText",
+      "ItemId": 5,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Some guys showed up the other night around sunset! Norton went out and talked to them, he gave them all the caps and food he had but like I told him they said they would be back in a few days. \r\n\r\nHim and trixie still think they will just go away when they loose interest in whatever is inside the museum. They won't get ready to fight and now that they know we're up here it's to late to run. \r\n\r\nAlice and I are grabbing everything that isn't nailed down and boarding up our house. If they want a fight they will get one! With some luck we may just be a little too much trouble for them to bother with. \r\n"
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "Their Back!"
+      },
+      "Type": "DisplayText",
+      "ItemId": 6,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Their back and Nortons dead, I have no clue where Trixie is. When they were done next door they tried to get in here!\r\n\r\nAlice! You got to love that woman! Give her a rifle and she's almost unstoppable! She popped that fuckers melon with one shop between the eyes and the rest of them scurried off like the Radroaches they are!! Maybe just maybe they won't come back! "
+      }
+    },
+    {
+      "ItemText": {
+        "TargetLanguage": "English",
+        "Value": "No such Luck!"
+      },
+      "Type": "DisplayText",
+      "ItemId": 7,
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "This is it………………………"
+      }
+    }
+  ],
+  "MajorFlags": [
+    "0x2000"
+  ]
+}

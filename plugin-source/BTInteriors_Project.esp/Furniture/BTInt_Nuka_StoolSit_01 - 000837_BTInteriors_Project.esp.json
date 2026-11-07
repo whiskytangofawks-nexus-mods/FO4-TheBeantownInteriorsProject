@@ -1,0 +1,60 @@
+{
+  "FormKey": "000837:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Nuka_StoolSit_01",
+  "ObjectBounds": {
+    "First": "-15, -15, 0",
+    "Second": "15, 15, 54"
+  },
+  "PreviewTransform": "0F9022:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Stool"
+  },
+  "Model": {
+    "File": "BTInteriorsMeshes\\SetDressing\\NukaStool\\NukaStool_01.nif",
+    "Data": "0x0400000003000000000000000100000001000000B4A91EBA64647300C6D74BED6DC518D964647300C6D74BED732CCD3964647300C6D74BEDCB91048E6267736DAA58E94E"
+  },
+  "Keywords": [
+    "074EC7:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "144A65:Fallout4.esm",
+    "18F692:Fallout4.esm"
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerEntryPoints": [
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Behind",
+        "Right",
+        "Left"
+      ]
+    }
+  ],
+  "MarkerModel": "Markers\\MarkerBarHeight.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ]
+}

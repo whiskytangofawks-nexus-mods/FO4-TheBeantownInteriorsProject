@@ -1,0 +1,49 @@
+{
+  "FormKey": "49DEFB:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_Bld02CornerBrickACom02_2nd_Fl",
+  "ObjectBounds": {
+    "First": "-164, -496, 0",
+    "Second": "608, 95, 260"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0049DEFB.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "0948FD:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.5707964",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0949F3:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "224, -208, 256",
+          "Rotation": "0, -0, -1.5707955",
+          "Scale": 1.0
+        },
+        {
+          "Position": "224, -400, 256",
+          "Rotation": "0, -0, -1.5707955",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092AB5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "224, -16, 256",
+          "Rotation": "0, -0, 1.5707967",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

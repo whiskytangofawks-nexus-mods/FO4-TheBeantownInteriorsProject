@@ -1,0 +1,41 @@
+{
+  "FormKey": "891201:BTInteriors_Project.esp",
+  "VersionControl": 8520,
+  "EditorID": "BTInt_BarDeco",
+  "ObjectBounds": {
+    "First": "-200, -48, 79",
+    "Second": "193, 10, 217"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM00891201.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "0AAC86:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-180.03186, 5.6777344, -3.5549011",
+          "Scale": 0.65
+        },
+        {
+          "Position": "-6.8062744, 5.6777344, -3.5549011",
+          "Scale": 0.65
+        },
+        {
+          "Position": "173.00317, 5.6777344, -3.5549011",
+          "Scale": 0.65
+        }
+      ]
+    },
+    {
+      "Static": "0346A6:Fallout4.esm",
+      "Placements": [
+        {
+          "Rotation": "0, -0, 1.5795233E-06",
+          "Scale": 0.68
+        }
+      ]
+    }
+  ]
+}

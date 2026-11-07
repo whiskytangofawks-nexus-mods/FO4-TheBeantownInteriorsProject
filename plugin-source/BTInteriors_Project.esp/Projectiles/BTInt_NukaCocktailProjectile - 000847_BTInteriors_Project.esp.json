@@ -1,0 +1,52 @@
+{
+  "FormKey": "000847:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_NukaCocktailProjectile",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 36"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Cocktail"
+  },
+  "Model": {
+    "File": "BtInteriorsMeshes\\Weapons\\Grenade\\NukaCocktailprojectile.nif",
+    "Data": "0x040000000F0000000300000009000000020000009DE9680664647300037A31DACB49F12664647300037A31DABF79ECA764647300BE643C4C509709CB64647300037A31DA748C06956464730038973CEAC06C9AF764647300517E3F603450ABB06464730038973CEAA9025CF66464730038973CEA29F70F0064647300582C553351EDC5736464730038973CEA843E09596464730038973CEADE854F1764647300517E3F609712DA4864647300037A31DA5A6CBB8564647300037A31DA71D5D693646473001CDB88C56D00000010000000A6000000829333596267736D1D0476FA67DDDF7B6267736D75666179"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 5,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Disable",
+          "Destroy"
+        ],
+        "Explosion": "0E574F:Fallout4.esm"
+      }
+    ]
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion"
+  ],
+  "Type": "Lobber",
+  "Gravity": 0.5,
+  "Speed": 1400.0,
+  "Range": 15000.0,
+  "MuzzleFlash": "004B29:Fallout4.esm",
+  "ExplosionAltTriggerTimer": 2.5,
+  "Explosion": "000850:BTInteriors_Project.esp",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "CollisionRadius": 5.0,
+  "Lifetime": 100.0,
+  "RelaunchInterval": 0.25,
+  "CollisionLayer": "088766:Fallout4.esm",
+  "MuzzleFlashModel": "Effects\\MuzMachineGun01.nif",
+  "TextureFilesHashes": "0x040000000100000003000000010000000000000051EDC5736464730038973CEA000000000100000011000000",
+  "SoundLevel": 1
+}

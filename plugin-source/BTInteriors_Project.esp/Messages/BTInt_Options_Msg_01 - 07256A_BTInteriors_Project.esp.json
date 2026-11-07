@@ -1,0 +1,17 @@
+{
+  "FormKey": "07256A:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Options_Msg_01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Beantown Interiors has added a settings holotape to your inventory. This holotape will allow you to enable or disable feature in this mod on the fly."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Beantown Interiors Options"
+  },
+  "Flags": [
+    "MessageBox"
+  ],
+  "Swf": "Components\\Vaultboys\\perks\\perkclip_4c923.swf"
+}

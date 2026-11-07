@@ -1,0 +1,84 @@
+{
+  "FormKey": "01E033:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_Kitchen_Fl_Temp_3x4",
+  "ObjectBounds": {
+    "First": "-182, -268, -10",
+    "Second": "452, 363, 1"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM0001E033.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "07BEDD:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-91.82422, 89.17969, 0",
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-2.671875, 181, 0",
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        },
+        {
+          "Position": "89.17969, 91.82031, 0",
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        },
+        {
+          "Position": "270.1797, 94.46875, 0",
+          "Rotation": "-0, -0, -0.8000148",
+          "Scale": 1.0
+        },
+        {
+          "Position": "272.8203, -86.53125, 0",
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        },
+        {
+          "Position": "183.64062, -178.35156, 0",
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "-0, -0, 2.3415787",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0302DF:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "86.53125, 272.82812, 0",
+          "Rotation": "-0, -0, -0.8000148",
+          "Scale": 1.0
+        },
+        {
+          "Position": "178.35547, 183.64844, 0",
+          "Rotation": "-0, -0, -0.8000148",
+          "Scale": 1.0
+        },
+        {
+          "Position": "181, 2.6484375, 0",
+          "Rotation": "-0, -0, 2.3415792",
+          "Scale": 1.0
+        },
+        {
+          "Position": "362, 5.2890625, 0",
+          "Rotation": "-0, -0, 2.341579",
+          "Scale": 1.0
+        },
+        {
+          "Position": "91.82031, -89.171875, 0",
+          "Rotation": "-0, -0, 2.3415792",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "872CFF:BTInteriors_Project.esp",
+  "VersionControl": 8519,
+  "EditorID": "BTInt_MagazineBurnt01_Titter",
+  "ObjectBounds": {
+    "First": "-11, -9, 0",
+    "Second": "13, 10, 1"
+  },
+  "PreviewTransform": "1CF024:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Titter Magazine"
+  },
+  "Model": {
+    "File": "Props\\MagazineBurnt01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 1
+}

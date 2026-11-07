@@ -1,0 +1,24 @@
+{
+  "FormKey": "358A69:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 16,
+  "VersionControl": 8437,
+  "EditorID": "BTInt_NukaCola_Quant_Static",
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "ObjectBounds": {
+    "First": "-4, -4, 1",
+    "Second": "4, 4, 22"
+  },
+  "Model": {
+    "File": "Props\\NukaColaBottleQuantum.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka Cola"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

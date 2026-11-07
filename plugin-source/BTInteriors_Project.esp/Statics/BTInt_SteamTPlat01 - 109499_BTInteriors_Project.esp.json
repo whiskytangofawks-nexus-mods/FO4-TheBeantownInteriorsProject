@@ -1,0 +1,22 @@
+{
+  "FormKey": "109499:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_SteamTPlat01",
+  "ObjectBounds": {
+    "First": "-137, -142, -5",
+    "Second": "141, 142, 38"
+  },
+  "Model": {
+    "File": "Interiors\\SteamT\\Plats\\SteamTPlat01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033D:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

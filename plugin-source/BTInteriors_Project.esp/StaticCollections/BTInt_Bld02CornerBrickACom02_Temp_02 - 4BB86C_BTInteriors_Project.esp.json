@@ -1,0 +1,575 @@
+{
+  "FormKey": "4BB86C:BTInteriors_Project.esp",
+  "VersionControl": 8449,
+  "EditorID": "BTInt_Bld02CornerBrickACom02_Temp_02",
+  "ObjectBounds": {
+    "First": "-70, -221, -540",
+    "Second": "850, 291, 234"
+  },
+  "Model": {
+    "File": "SCOL\\BTInteriors_Project.esp\\CM004BB86C.NIF",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Static": "1405BA:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "260.86108, 220.11328, -142.0614",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0232E1:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "394.9563, 79.07373, -288.3629",
+          "Scale": 1.0
+        },
+        {
+          "Position": "578.04614, 79.07373, -288.3629",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0E6F28:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "185.125, 200.58936, -177.781",
+          "Scale": 0.68
+        }
+      ]
+    },
+    {
+      "Static": "01F79D:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "28.873047, -45.848633, -267.839",
+          "Rotation": "1.570796, -3.5762775E-07, 4.7123895",
+          "Scale": 0.37
+        }
+      ]
+    },
+    {
+      "Static": "0F9247:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "14.600098, -100.77515, -104.158325",
+          "Scale": 0.45999998
+        },
+        {
+          "Position": "275.60303, -100.77515, -104.158325",
+          "Scale": 0.45999998
+        }
+      ]
+    },
+    {
+      "Static": "0B819B:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "334.76392, -134.00928, -288.4629",
+          "Rotation": "0, -0, 3.1415937",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0B0F49:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "143.02588, 169.39258, -61.52295",
+          "Scale": 1.0
+        },
+        {
+          "Position": "24.364258, 169.39258, -61.52295",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "04CE3D:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "310.42603, -139.6753, -60.496216",
+          "Rotation": "0, -0, 3.1415935",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405C9:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "260.26025, 219.47949, -201.29248",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405A1:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-21.179688, -19.674316, -61.52295",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "117D36:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "130.73926, -59.51831, -293.5337",
+          "Rotation": "0.32175875, 1.570308, 1.8925551",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092AAB:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "100.12988, 201.81128, -288.463",
+          "Rotation": "-0, -0, 1.5707964",
+          "Scale": 0.88
+        }
+      ]
+    },
+    {
+      "Static": "0949F3:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "298.62378, 32.141846, -61.52295",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 0.88
+        },
+        {
+          "Position": "298.62378, -81.21362, -61.422974",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 0.88
+        }
+      ]
+    },
+    {
+      "Static": "1405E1:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "300.1902, 213.71802, -125.91223",
+          "Rotation": "2.4434628, 5.057623E-07, 3.1415932",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092AB5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "298.85864, 201.03296, -61.52295",
+          "Rotation": "0, -0, 1.5707964",
+          "Scale": 0.88
+        }
+      ]
+    },
+    {
+      "Static": "1405AE:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "304.4209, 235.4773, -288.3629",
+          "Scale": 1.0
+        },
+        {
+          "Position": "264.4209, 235.4773, -288.3629",
+          "Scale": 1.0
+        },
+        {
+          "Position": "172.69849, 37.027832, -62.217285",
+          "Rotation": "0, -0, 1.5707971",
+          "Scale": 1.0
+        },
+        {
+          "Position": "172.69849, -3.0673828, -62.217285",
+          "Rotation": "0, -0, 1.5707971",
+          "Scale": 1.0
+        },
+        {
+          "Position": "204.21313, 44.792725, -62.217285",
+          "Rotation": "0, -0, 4.712387",
+          "Scale": 1.0
+        },
+        {
+          "Position": "204.21362, 4.69751, -62.217285",
+          "Rotation": "0, -0, 4.712387",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0AEF58:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "193.06958, -13.3479, -61.52295",
+          "Rotation": "0, -0, 0.1",
+          "Scale": 0.81
+        }
+      ]
+    },
+    {
+      "Static": "1405E0:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "261.26514, 213.71802, -125.91223",
+          "Rotation": "2.4434628, 5.057623E-07, 3.1415932",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "04D208:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "187.98486, -50.038086, -59.805542",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "4B3127:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "37.48535, -116.86841, -252.57703",
+          "Rotation": "0, -0, 3.0415936",
+          "Scale": 5.23
+        }
+      ]
+    },
+    {
+      "Static": "1405BD:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "0, 40.114502, 0",
+          "Rotation": "0, 0.6963864, 4.7123904",
+          "Scale": 1.0
+        },
+        {
+          "Rotation": "0, 0.6963864, 4.7123904",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405A5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "304.2798, 235.38037, -64.68213",
+          "Rotation": "-3.1415908, 0, 3.1415935",
+          "Scale": 1.0
+        },
+        {
+          "Position": "264.45215, 235.38037, -64.68213",
+          "Rotation": "-3.1415908, 0, 3.1415935",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0EF2D1:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "319.6582, 152.37769, -113.3363",
+          "Rotation": "0, -0, 1.5707968",
+          "Scale": 0.75
+        }
+      ]
+    },
+    {
+      "Static": "0B819C:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "302.30103, -134.23682, -288.3629",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405A7:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "304.4209, 235.4773, -288.3629",
+          "Scale": 1.0
+        },
+        {
+          "Position": "264.50488, 235.4773, -288.3629",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405E8:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "260.85547, 200.82373, -99.64514",
+          "Rotation": "-3.1415908, 0, 3.1415935",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405A2:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-21.179688, 20.325684, -61.52295",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "0AEF5B:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "40.23291, 44.464355, -61.52295",
+          "Rotation": "0, -0, 3.2037494E-07",
+          "Scale": 0.76
+        },
+        {
+          "Position": "42.85498, -14.56665, -61.52295",
+          "Rotation": "0, -0, 6.183186",
+          "Scale": 0.76
+        }
+      ]
+    },
+    {
+      "Static": "1405AF:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-21.179688, 20.325684, -61.52295",
+          "Rotation": "0, -0, 4.7123904",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405CC:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "299.89136, 220.11328, -142.0614",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1793E9:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "271.2849, -142.5857, -61.422974",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "4B3128:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "22.259277, -86.78613, -255.57312",
+          "Rotation": "0.0015504654, -0.0015002579, 3.354429",
+          "Scale": 6.7
+        }
+      ]
+    },
+    {
+      "Static": "343870:BTInteriors_Project.esp",
+      "Placements": [
+        {
+          "Position": "143.76904, 289.87817, -300.8341",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "092ABB:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "155.34131, -111.110596, -288.3629",
+          "Rotation": "-0, -0, 1.5707967",
+          "Scale": 0.58
+        }
+      ]
+    },
+    {
+      "Static": "0F7C41:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "143.43652, -44.864502, -81.83447",
+          "Rotation": "1.1920929E-07, 4.172325E-07, 6.283185",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "01CE98:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "214.71924, 81.33594, -68.56299",
+          "Scale": 0.93
+        }
+      ]
+    },
+    {
+      "Static": "1405B4:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "172.19653, -3.0725098, -61.52295",
+          "Rotation": "0, -0, 1.5707968",
+          "Scale": 1.0
+        },
+        {
+          "Position": "172.19653, 36.92749, -61.52295",
+          "Rotation": "0, -0, 1.5707968",
+          "Scale": 1.0
+        },
+        {
+          "Position": "204.19653, 44.927246, -61.52295",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 1.0
+        },
+        {
+          "Position": "204.19653, 4.92749, -61.52295",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405CA:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "150.62988, 41.156982, -0.5456543",
+          "Rotation": "-2.4139906E-06, 5.5885444, 1.5707997",
+          "Scale": 1.0
+        },
+        {
+          "Position": "150.62988, 2.2739258, -0.5456543",
+          "Rotation": "-2.4139906E-06, 5.5885444, 1.5707997",
+          "Scale": 1.0
+        },
+        {
+          "Position": "225.76245, 1.5202637, -0.5456543",
+          "Rotation": "3.8790787E-07, 0.694641, 4.712389",
+          "Scale": 1.0
+        },
+        {
+          "Position": "225.76196, 40.403076, -0.5456543",
+          "Rotation": "3.8790787E-07, 0.694641, 4.712389",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "07BA7D:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "346.95898, 240.10938, -287.50867",
+          "Rotation": "3.8737832E-07, -1.8474111E-13, 1.5707967",
+          "Scale": 0.88
+        },
+        {
+          "Position": "319.6582, 177.19385, -287.50867",
+          "Rotation": "3.8737832E-07, -1.8474111E-13, 3.1415935",
+          "Scale": 0.88
+        },
+        {
+          "Position": "319.7583, -47.60327, -287.50867",
+          "Rotation": "3.8737832E-07, -1.8474111E-13, 3.1415935",
+          "Scale": 0.88
+        }
+      ]
+    },
+    {
+      "Static": "1405B6:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "300.71045, 219.4773, -211.28955",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405E9:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "300.2776, 200.82373, -75.94116",
+          "Rotation": "1.907348E-06, 6.854534E-07, 6.2831845",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "1405A6:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "-21.179688, 60.325684, -61.52295",
+          "Rotation": "0, -0, 4.7123895",
+          "Scale": 1.0
+        }
+      ]
+    },
+    {
+      "Static": "082DA4:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "259.18994, 136.06006, -288.3629",
+          "Scale": 0.77
+        },
+        {
+          "Position": "259.18994, -61.059814, -288.3629",
+          "Scale": 0.77
+        },
+        {
+          "Position": "62.069824, -61.059814, -288.3629",
+          "Scale": 0.77
+        },
+        {
+          "Position": "62.069824, 136.06006, -288.3629",
+          "Scale": 0.77
+        }
+      ]
+    },
+    {
+      "Static": "18A955:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "188.4065, 21.414795, -36.99109",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 0.78999996
+        }
+      ]
+    },
+    {
+      "Static": "1405D5:Fallout4.esm",
+      "Placements": [
+        {
+          "Position": "300.65283, 214.23291, -227.0177",
+          "Rotation": "0.71305424, 4.172325E-07, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "260.7732, 214.23291, -227.0177",
+          "Rotation": "0.71305424, 4.172325E-07, 0",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-4.921875, -0.25146484, 26.939941",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 1.0
+        },
+        {
+          "Position": "-4.921875, 40.38037, 26.939941",
+          "Rotation": "0, -0, 4.71239",
+          "Scale": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "FormKey": "256EC7:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 8418,
+  "EditorID": "CustomMaterialSwap0204C0F1",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Vehicles\\APC\\APC02.BGSM",
+      "ReplacementMaterial": "Vehicles\\APC\\APC02.BGSM"
+    },
+    {
+      "OriginalMaterial": "Vehicles\\APC\\APC01.BGSM",
+      "ReplacementMaterial": "Vehicles\\APC\\APC01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

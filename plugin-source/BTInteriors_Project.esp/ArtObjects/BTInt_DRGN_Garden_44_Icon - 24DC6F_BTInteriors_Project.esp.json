@@ -1,0 +1,15 @@
+{
+  "FormKey": "24DC6F:BTInteriors_Project.esp",
+  "VersionControl": 9113,
+  "EditorID": "BTInt_DRGN_Garden_44_Icon",
+  "ObjectBounds": {
+    "First": "-11, -10, 0",
+    "Second": "13, 11, 45"
+  },
+  "PreviewTransform": "2497E9:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_Cappy_05.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

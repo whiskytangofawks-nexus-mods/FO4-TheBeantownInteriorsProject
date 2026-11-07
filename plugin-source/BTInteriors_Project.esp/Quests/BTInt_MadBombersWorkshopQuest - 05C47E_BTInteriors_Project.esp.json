@@ -1,0 +1,81 @@
+{
+  "FormKey": "05C47E:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_MadBombersWorkshopQuest",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "The Mad Bombers Workshop"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "AllowRepeatedStages",
+      "StartsEnabled",
+      "RunOnce"
+    ]
+  },
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Index": 100,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 00 - Mad Bombers Workshop"
+        }
+      ]
+    },
+    {
+      "Index": 110,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 01 - Fire Bombs"
+        }
+      ]
+    },
+    {
+      "Index": 120,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 02 - Home Made"
+        }
+      ]
+    },
+    {
+      "Index": 130,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 03 - IED"
+        }
+      ]
+    },
+    {
+      "Index": 140,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 04 - Home Made Grenades"
+        }
+      ]
+    },
+    {
+      "Index": 150,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Suicide Bombers Guide to Survival 05 - Cluster Bombs"
+        }
+      ]
+    }
+  ],
+  "Aliases": []
+}

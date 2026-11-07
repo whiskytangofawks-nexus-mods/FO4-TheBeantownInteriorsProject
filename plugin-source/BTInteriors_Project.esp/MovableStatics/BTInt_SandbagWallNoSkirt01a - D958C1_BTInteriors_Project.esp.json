@@ -1,0 +1,48 @@
+{
+  "FormKey": "D958C1:BTInteriors_Project.esp",
+  "MajorRecordFlagsRaw": 100663296,
+  "VersionControl": 8589,
+  "EditorID": "BTInt_SandbagWallNoSkirt01a",
+  "Fallout4MajorRecordFlags": [
+    "0x2000000",
+    "0x4000000"
+  ],
+  "ObjectBounds": {
+    "First": "-76, -27, -2",
+    "Second": "68, 27, 65"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sandbag Wall"
+  },
+  "Model": {
+    "File": "SetDressing\\SandbagWalls\\SandbagWallNS01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 1000,
+      "DESTCount": 2
+    },
+    "Stages": [
+      {
+        "HealthPercent": 55,
+        "SelfDamagePerSecond": 85,
+        "Explosion": "05BA6C:Fallout4.esm"
+      },
+      {
+        "HealthPercent": 50,
+        "Index": 1,
+        "Model": {
+          "File": "SetDressing\\SandbagWalls\\SandbagWallNS01D.nif",
+          "Data": "0x0400000000000000000000000000000000000000"
+        }
+      }
+    ]
+  },
+  "OnLocalMap": true,
+  "MajorFlags": [
+    "Obstacle",
+    "NavMeshGenerationFilter"
+  ]
+}

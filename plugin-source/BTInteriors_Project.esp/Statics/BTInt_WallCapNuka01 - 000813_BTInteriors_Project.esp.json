@@ -1,0 +1,21 @@
+{
+  "FormKey": "000813:BTInteriors_Project.esp",
+  "VersionControl": 8396,
+  "EditorID": "BTInt_WallCapNuka01",
+  "ObjectBounds": {
+    "First": "-22, -7, -19",
+    "Second": "22, -1, 19"
+  },
+  "PreviewTransform": "0B102B:Fallout4.esm",
+  "Model": {
+    "File": "BTInteriorsMeshes\\Static\\BTInt_NukaWallCap.nif",
+    "Data": "0x0400000004000000000000000200000001000000BAF3BA5764647300B7D70CE1639FBC3464647300B7D70CE17D7669D464647300B7D70CE10F2C2A00646473001CDB88C579FA1A4B6267736DAEEF2E19"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Nuka-Cola Sign"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

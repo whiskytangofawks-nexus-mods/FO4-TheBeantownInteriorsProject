@@ -1,0 +1,27 @@
+{
+  "FormKey": "155447:BTInteriors_Project.esp",
+  "VersionControl": 8407,
+  "EditorID": "BTInt_DRGN_Garden_01_Static",
+  "ObjectBounds": {
+    "First": "-11, -12, -2",
+    "Second": "11, 14, 49"
+  },
+  "PreviewTransform": "137B79:BTInteriors_Project.esp",
+  "Model": {
+    "File": "BTInteriorsMeshes\\DLC03\\setdressing\\GardenGnomes\\GardenGnome_ArmyHelmet_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "(DRGN) Corporal Punishment"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

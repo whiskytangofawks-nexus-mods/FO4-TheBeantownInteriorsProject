@@ -1,0 +1,11 @@
+{
+  "FormKey": "671060:BTInteriors_Project.esp",
+  "VersionControl": 8489,
+  "EditorID": "DRGN_SpecialEditionMessage",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Read the Publick Occurences Special Edition."
+  },
+  "DisplayTime": 2,
+  "Swf": "Components\\VaultBoys\\Perks\\PerkClip_4d887.swf"
+}
