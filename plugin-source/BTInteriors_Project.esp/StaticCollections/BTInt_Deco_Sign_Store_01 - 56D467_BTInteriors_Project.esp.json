@@ -16,7 +16,7 @@
       "Placements": [
         {
           "Position": "-17.467316, 0.100097656, 2.352295",
-          "Rotation": "0, -0, 8.9406984E-07",
+          "Rotation": "0, 0, 8.9406984E-07",
           "Scale": 1.0
         }
       ]
@@ -26,7 +26,7 @@
       "Placements": [
         {
           "Position": "-71.75513, -0.5600586, 2.352295",
-          "Rotation": "0, -0, 8.9406984E-07",
+          "Rotation": "0, 0, 8.9406984E-07",
           "Scale": 1.0
         }
       ]
@@ -35,7 +35,7 @@
       "Static": "55C598:BTInteriors_Project.esp",
       "Placements": [
         {
-          "Rotation": "0, -0, 3.2484554E-06",
+          "Rotation": "0, 0, 3.2484554E-06",
           "Scale": 1.0
         }
       ]
@@ -45,7 +45,7 @@
       "Placements": [
         {
           "Position": "-52.399506, 0.20019531, 2.352295",
-          "Rotation": "0, -0, 8.9406984E-07",
+          "Rotation": "0, 0, 8.9406984E-07",
           "Scale": 1.0
         }
       ]
@@ -55,7 +55,7 @@
       "Placements": [
         {
           "Position": "-36.34253, 0.20019531, 0",
-          "Rotation": "0, -0, 3.2484554E-06",
+          "Rotation": "0, 0, 3.2484554E-06",
           "Scale": 1.0
         }
       ]

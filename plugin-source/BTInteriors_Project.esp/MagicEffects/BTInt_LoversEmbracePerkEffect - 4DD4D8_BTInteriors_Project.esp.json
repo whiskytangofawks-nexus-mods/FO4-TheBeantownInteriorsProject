@@ -13,14 +13,14 @@
             "Object": "24920C:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "myMessage",
-            "Object": "4E9F63:BTInteriors_Project.esp"
-          },
-          {
             "MutagenObjectType": "ScriptStringProperty",
             "Name": "WellRestedSWFname",
             "Data": "Components/Magazine perks/MP_Live_Love.swf"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "myMessage",
+            "Object": "4E9F63:BTInteriors_Project.esp"
           }
         ]
       }

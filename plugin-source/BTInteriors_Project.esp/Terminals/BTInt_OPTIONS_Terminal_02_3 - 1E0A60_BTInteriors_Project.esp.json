@@ -14,11 +14,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_02_3_E",
-            "Object": "1E0A5F:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BTInt_DRGN_Ref",
             "Object": "155467:BTInteriors_Project.esp"
           },
@@ -26,6 +21,11 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BTInt_Options_Term_Msg_02_3_D",
             "Object": "1E0A5E:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_02_3_E",
+            "Object": "1E0A5F:BTInteriors_Project.esp"
           }
         ]
       },
@@ -115,7 +115,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -148,7 +147,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

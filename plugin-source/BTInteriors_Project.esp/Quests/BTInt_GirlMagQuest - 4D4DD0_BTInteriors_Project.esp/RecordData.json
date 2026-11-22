@@ -1,0 +1,686 @@
+{
+  "FormKey": "4D4DD0:BTInteriors_Project.esp",
+  "VersionControl": 8487,
+  "EditorID": "BTInt_GirlMagQuest",
+  "VirtualMachineAdapter": {
+    "Script": {
+      "Name": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "BTInt_LoversEmbracePerk",
+          "Object": "4E185C:BTInteriors_Project.esp"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "FadetoBlackAndBackImod",
+          "Object": "18787D:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "LoversEmbracePerk",
+          "Object": "4D9154:BTInteriors_Project.esp"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Stage": 101,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0101_Item_00"
+      },
+      {
+        "Stage": 102,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0102_Item_00"
+      },
+      {
+        "Stage": 103,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0103_Item_00"
+      },
+      {
+        "Stage": 104,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0104_Item_00"
+      },
+      {
+        "Stage": 105,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0105_Item_00"
+      },
+      {
+        "Stage": 106,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0106_Item_00"
+      },
+      {
+        "Stage": 107,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0107_Item_00"
+      },
+      {
+        "Stage": 108,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0108_Item_00"
+      },
+      {
+        "Stage": 109,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0109_Item_00"
+      },
+      {
+        "Stage": 110,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0110_Item_00"
+      },
+      {
+        "Stage": 111,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0111_Item_00"
+      },
+      {
+        "Stage": 112,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0112_Item_00"
+      },
+      {
+        "Stage": 113,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0113_Item_00"
+      },
+      {
+        "Stage": 114,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0114_Item_00"
+      },
+      {
+        "Stage": 115,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0115_Item_00"
+      },
+      {
+        "Stage": 116,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0116_Item_00"
+      },
+      {
+        "Stage": 117,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0117_Item_00"
+      },
+      {
+        "Stage": 118,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0118_Item_00"
+      },
+      {
+        "Stage": 119,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0119_Item_00"
+      },
+      {
+        "Stage": 120,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0120_Item_00"
+      },
+      {
+        "Stage": 201,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0201_Item_00"
+      },
+      {
+        "Stage": 202,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0202_Item_00"
+      },
+      {
+        "Stage": 203,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0203_Item_00"
+      },
+      {
+        "Stage": 204,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0204_Item_00"
+      },
+      {
+        "Stage": 205,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0205_Item_00"
+      },
+      {
+        "Stage": 206,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0206_Item_00"
+      },
+      {
+        "Stage": 207,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0207_Item_00"
+      },
+      {
+        "Stage": 208,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0208_Item_00"
+      },
+      {
+        "Stage": 209,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0209_Item_00"
+      },
+      {
+        "Stage": 210,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0210_Item_00"
+      },
+      {
+        "Stage": 211,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0211_Item_00"
+      },
+      {
+        "Stage": 212,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0212_Item_00"
+      },
+      {
+        "Stage": 213,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0213_Item_00"
+      },
+      {
+        "Stage": 214,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0214_Item_00"
+      },
+      {
+        "Stage": 215,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0215_Item_00"
+      },
+      {
+        "Stage": 216,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0216_Item_00"
+      },
+      {
+        "Stage": 217,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0217_Item_00"
+      },
+      {
+        "Stage": 218,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0218_Item_00"
+      },
+      {
+        "Stage": 219,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0219_Item_00"
+      },
+      {
+        "Stage": 220,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_BTInt_GirlMagQuest_024D4DD0",
+        "FragmentName": "Fragment_Stage_0220_Item_00"
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Self Love"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "AllowRepeatedStages",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 40
+  },
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Index": 101,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 01"
+        }
+      ]
+    },
+    {
+      "Index": 102,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 02"
+        }
+      ]
+    },
+    {
+      "Index": 103,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 03"
+        }
+      ]
+    },
+    {
+      "Index": 104,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 04"
+        }
+      ]
+    },
+    {
+      "Index": 105,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 05"
+        }
+      ]
+    },
+    {
+      "Index": 106,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 06"
+        }
+      ]
+    },
+    {
+      "Index": 107,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 07"
+        }
+      ]
+    },
+    {
+      "Index": 108,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 08"
+        }
+      ]
+    },
+    {
+      "Index": 109,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 09"
+        }
+      ]
+    },
+    {
+      "Index": 110,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 10"
+        }
+      ]
+    },
+    {
+      "Index": 111,
+      "Unknown": 117,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 11"
+        }
+      ]
+    },
+    {
+      "Index": 112,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 12"
+        }
+      ]
+    },
+    {
+      "Index": 113,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 13"
+        }
+      ]
+    },
+    {
+      "Index": 114,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 14"
+        }
+      ]
+    },
+    {
+      "Index": 115,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 15"
+        }
+      ]
+    },
+    {
+      "Index": 116,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 16"
+        }
+      ]
+    },
+    {
+      "Index": 117,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 17"
+        }
+      ]
+    },
+    {
+      "Index": 118,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 18"
+        }
+      ]
+    },
+    {
+      "Index": 119,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 19"
+        }
+      ]
+    },
+    {
+      "Index": 120,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Eyeful 20"
+        }
+      ]
+    },
+    {
+      "Index": 201,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 01"
+        }
+      ]
+    },
+    {
+      "Index": 202,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 02"
+        }
+      ]
+    },
+    {
+      "Index": 203,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 03"
+        }
+      ]
+    },
+    {
+      "Index": 204,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 04"
+        }
+      ]
+    },
+    {
+      "Index": 205,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 05"
+        }
+      ]
+    },
+    {
+      "Index": 206,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 06"
+        }
+      ]
+    },
+    {
+      "Index": 207,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 07"
+        }
+      ]
+    },
+    {
+      "Index": 208,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 08"
+        }
+      ]
+    },
+    {
+      "Index": 209,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 09"
+        }
+      ]
+    },
+    {
+      "Index": 210,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 10"
+        }
+      ]
+    },
+    {
+      "Index": 211,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 11"
+        }
+      ]
+    },
+    {
+      "Index": 212,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 12"
+        }
+      ]
+    },
+    {
+      "Index": 213,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 13"
+        }
+      ]
+    },
+    {
+      "Index": 214,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 14"
+        }
+      ]
+    },
+    {
+      "Index": 215,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 15"
+        }
+      ]
+    },
+    {
+      "Index": 216,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 16"
+        }
+      ]
+    },
+    {
+      "Index": 217,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 17"
+        }
+      ]
+    },
+    {
+      "Index": 218,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 18"
+        }
+      ]
+    },
+    {
+      "Index": 219,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 19"
+        }
+      ]
+    },
+    {
+      "Index": 220,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Titter 20"
+        }
+      ]
+    }
+  ],
+  "Aliases": []
+}

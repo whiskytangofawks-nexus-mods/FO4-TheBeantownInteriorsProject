@@ -9,16 +9,6 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
-        "Name": "FXDeleteSelfAfterGameTimer",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "fSecondsUntilDelete",
-            "Data": 0.3
-          }
-        ]
-      },
-      {
         "Name": "BoSVertibirdSmokeGrenadeScript",
         "Properties": [
           {
@@ -28,8 +18,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "VFTNoLandingMessage",
-            "Object": "23CBF4:Fallout4.esm"
+            "Name": "BoSVertibirdGrenadeKW",
+            "Object": "05691B:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -48,8 +38,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BoSVertibirdGrenadeKW",
-            "Object": "05691B:Fallout4.esm"
+            "Name": "VFTNoLandingMessage",
+            "Object": "23CBF4:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "FXDeleteSelfAfterGameTimer",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "fSecondsUntilDelete",
+            "Data": 0.3
           }
         ]
       }

@@ -9,13 +9,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTint_Gnome",
-            "Object": "12F45F:BTInteriors_Project.esp"
+            "Name": "BTInt_Gnome_A",
+            "Object": "17F7DF:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Gnome_A",
-            "Object": "17F7DF:BTInteriors_Project.esp"
+            "Name": "BTint_Gnome",
+            "Object": "12F45F:BTInteriors_Project.esp"
           }
         ]
       }

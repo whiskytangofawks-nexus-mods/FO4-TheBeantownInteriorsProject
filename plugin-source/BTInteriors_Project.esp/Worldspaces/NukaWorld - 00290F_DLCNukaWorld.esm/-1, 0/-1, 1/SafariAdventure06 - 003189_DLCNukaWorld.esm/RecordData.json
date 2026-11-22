@@ -1,0 +1,2075 @@
+{
+  "FormKey": "003189:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8464,
+  "EditorID": "SafariAdventure06",
+  "Version2": 15,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8501,
+  "InPreVisFileOf": "003148:DLCNukaWorld.esm",
+  "PreCombinedFilesTimestamp": 8501,
+  "Grid": {
+    "Point": "-1, 9"
+  },
+  "WaterHeight": 950.0,
+  "Regions": [
+    "04704B:DLCNukaWorld.esm",
+    "00B907:DLCNukaWorld.esm",
+    "0378B7:DLCNukaWorld.esm",
+    "028A28:DLCNukaWorld.esm",
+    "028A27:DLCNukaWorld.esm"
+  ],
+  "Location": "01FC7F:DLCNukaWorld.esm",
+  "PhysicsReferences": [
+    "0254CB:DLCNukaWorld.esm",
+    "025402:DLCNukaWorld.esm",
+    "01BF7F:DLCNukaWorld.esm",
+    "023221:DLCNukaWorld.esm",
+    "01DA5A:DLCNukaWorld.esm",
+    "0569F3:DLCNukaWorld.esm",
+    "01C83A:DLCNukaWorld.esm",
+    "0569F5:DLCNukaWorld.esm",
+    "01C87D:DLCNukaWorld.esm",
+    "0569C4:DLCNukaWorld.esm",
+    "007E15:DLCNukaWorld.esm",
+    "0569CD:DLCNukaWorld.esm",
+    "01C87F:DLCNukaWorld.esm",
+    "04461A:DLCNukaWorld.esm",
+    "04F229:DLCNukaWorld.esm",
+    "023222:DLCNukaWorld.esm",
+    "025401:DLCNukaWorld.esm",
+    "01DA5B:DLCNukaWorld.esm",
+    "0569E4:DLCNukaWorld.esm",
+    "0569F2:DLCNukaWorld.esm",
+    "0569A8:DLCNukaWorld.esm",
+    "044575:DLCNukaWorld.esm",
+    "01C880:DLCNukaWorld.esm",
+    "01C87C:DLCNukaWorld.esm",
+    "0569CE:DLCNukaWorld.esm",
+    "007E16:DLCNukaWorld.esm",
+    "044573:DLCNukaWorld.esm",
+    "0569D5:DLCNukaWorld.esm",
+    "0569A3:DLCNukaWorld.esm",
+    "01C87E:DLCNukaWorld.esm",
+    "0569A5:DLCNukaWorld.esm",
+    "0569D2:DLCNukaWorld.esm",
+    "0569D3:DLCNukaWorld.esm",
+    "007E14:DLCNukaWorld.esm",
+    "0569E3:DLCNukaWorld.esm"
+  ],
+  "CombinedMeshes": [
+    25370047,
+    176306026,
+    210030716,
+    225671039,
+    271879443,
+    316928405,
+    324769019,
+    425316049,
+    524771173,
+    568854872,
+    652825371,
+    661278372,
+    662107564,
+    736777074,
+    850632099,
+    883756055,
+    942779081,
+    965332903,
+    973764369,
+    1001525887,
+    1043282813,
+    1099111871,
+    1250047850,
+    1499057873,
+    1598512997,
+    1726567195,
+    1735020196,
+    1735849388,
+    1924373923,
+    2016520905,
+    2064574375,
+    2117024637,
+    2172853695,
+    2323789674,
+    2373154687,
+    2419363091,
+    2572799697,
+    2638740076,
+    2672254821,
+    2711125582,
+    2800309019,
+    2808762020,
+    2884260722,
+    2998115747,
+    3090262729,
+    3246595519,
+    3874050843,
+    3882503844
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "007DF2:DLCNukaWorld.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "0168FF:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "01C855:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "05699A:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "01693A:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01C87B:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0168D1:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00EC26:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0569B4:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016948:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168E6:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016923:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "0444F9:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "022FE4:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "02A9EA:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0569AD:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01C809:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "016926:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01BFAA:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0168E3:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "056DA5:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01D9D1:DLCNukaWorld.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "05699F:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "01693F:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168FA:DLCNukaWorld.esm",
+      "CombinedMesh": 2638740076
+    },
+    {
+      "Reference": "02A9D8:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "016911:DLCNukaWorld.esm",
+      "CombinedMesh": 25370047
+    },
+    {
+      "Reference": "04707D:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "049632:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "014349:DLCNukaWorld.esm",
+      "CombinedMesh": 210030716
+    },
+    {
+      "Reference": "01692C:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01BFA0:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "016947:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01BFCB:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "01BF8E:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01C806:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "016935:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0168F0:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01C85A:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "014350:DLCNukaWorld.esm",
+      "CombinedMesh": 2373154687
+    },
+    {
+      "Reference": "00EC29:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0569BB:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01D9C2:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "0168F5:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "016930:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "046CAB:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01C81A:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569BE:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "01434C:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "016942:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168EC:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016929:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01BFA5:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "02A308:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01D9B5:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "01C803:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01DA54:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A7D:DLCNukaWorld.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "01BF9A:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "016916:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "0168D3:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01C879:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "016938:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "047054:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01C857:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0168FD:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "01C80B:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569AF:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "022FE6:DLCNukaWorld.esm",
+      "CombinedMesh": 271879443
+    },
+    {
+      "Reference": "04704D:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "016921:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01BFC6:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "01690A:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "01BFA8:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "016924:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "04963A:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "04707F:DLCNukaWorld.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "01C817:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00F093:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "007DF5:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0337B6:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168F8:DLCNukaWorld.esm",
+      "CombinedMesh": 225671039
+    },
+    {
+      "Reference": "05699D:DLCNukaWorld.esm",
+      "CombinedMesh": 1735020196
+    },
+    {
+      "Reference": "01C804:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01BF8C:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "055D53:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01DA53:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01BFC9:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016945:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01692E:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "03AC80:DLCNukaWorld.esm",
+      "CombinedMesh": 1726567195
+    },
+    {
+      "Reference": "0569B9:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "00EC2B:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C858:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0168F2:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "016937:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0569BC:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01C818:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01C836:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0168F7:DLCNukaWorld.esm",
+      "CombinedMesh": 2373154687
+    },
+    {
+      "Reference": "01DA61:DLCNukaWorld.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "01C801:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01BF89:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01D9DC:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A7F:DLCNukaWorld.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "01434E:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "01BFA7:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "007E02:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01BFCC:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "016940:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC6D:DLCNukaWorld.esm",
+      "CombinedMesh": 652825371
+    },
+    {
+      "Reference": "00F034:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "02B424:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248CD:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01C7FB:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01FC74:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "0248D4:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "00F02D:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01FC71:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "01C882:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "047081:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0248BA:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0248D1:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "00F028:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01FC34:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "00F01F:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A8E:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00F031:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0479BF:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01C7FE:DLCNukaWorld.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "04460A:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00F022:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC3E:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "0248DB:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01FC62:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "044A84:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01C891:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "044C83:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC4C:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044AAA:DLCNukaWorld.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "044A81:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC67:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "044AAF:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "01FC49:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC3B:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "0479C2:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00F027:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0248DE:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0253EB:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02B426:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "025416:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "044AA7:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0248CF:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "04460D:DLCNukaWorld.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "024924:DLCNukaWorld.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "01FC6F:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "0253E3:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248D6:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "00F02F:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01FC33:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "01FC76:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "01C885:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248D3:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "031B06:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC36:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "00F02A:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "01FC73:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "044AA2:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00F033:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044608:DLCNukaWorld.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "0253FF:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01C7FC:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01FC6A:DLCNukaWorld.esm",
+      "CombinedMesh": 25370047
+    },
+    {
+      "Reference": "01FC3C:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "044AB1:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00F020:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02B430:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00ECF9:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0253EC:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "044AA8:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01DA81:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "025419:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01FC60:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0253F0:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044607:DLCNukaWorld.esm",
+      "CombinedMesh": 2672254821
+    },
+    {
+      "Reference": "01FC4B:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044AAD:DLCNukaWorld.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "01FC65:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044A83:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC52:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC39:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "0253E9:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248DC:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "025440:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A80:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC66:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "044AAE:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01FC48:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0253EA:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC3A:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "01FC51:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0479C3:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01C889:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0253EF:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "0248DA:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "01FC54:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC3F:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "01FC63:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044A85:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01FC4D:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044AAB:DLCNukaWorld.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "01DA82:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "044C82:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "056794:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01C883:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "047080:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01FC70:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "00F029:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "02B439:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01FC35:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "0253E5:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "0248D0:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02543E:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "044A8F:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01C7FF:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "04460B:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00F030:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044AA1:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01FC6C:DLCNukaWorld.esm",
+      "CombinedMesh": 652825371
+    },
+    {
+      "Reference": "0248CC:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044AA4:DLCNukaWorld.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "02B425:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00F035:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "047085:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC75:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "00F02C:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "0248D5:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC4A:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044AAC:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044C85:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "044606:DLCNukaWorld.esm",
+      "CombinedMesh": 2672254821
+    },
+    {
+      "Reference": "01C897:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC64:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "044A82:DLCNukaWorld.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0253E8:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248DD:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00F024:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC38:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "025441:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0248D8:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0253ED:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "02491D:DLCNukaWorld.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "044AB0:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "01FC3D:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "0479C4:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00F021:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC78:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "044AA9:DLCNukaWorld.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "025418:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01C7F7:DLCNukaWorld.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "01C892:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01FC61:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC37:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "01FC5C:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "0248D2:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0253E7:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "031B07:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C881:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC72:DLCNukaWorld.esm",
+      "CombinedMesh": 652825371
+    },
+    {
+      "Reference": "044609:DLCNukaWorld.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "01C7FD:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0253FE:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044AA3:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00F032:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A8D:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01FC6B:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "01C7F8:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "04460C:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0248CE:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "025417:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0479D2:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "044AA6:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC6E:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "00ECC0:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "00F02E:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "00F045:DLCNukaWorld.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "0253E2:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0248D7:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01FC77:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "01C835:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0569D4:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "0569BF:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "00EC2D:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "007E01:DLCNukaWorld.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "01434D:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "044A7C:DLCNukaWorld.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "01C802:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01BF8A:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01BFA1:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01692D:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168E8:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "016946:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "049633:DLCNukaWorld.esm",
+      "CombinedMesh": 2064574375
+    },
+    {
+      "Reference": "01C807:DLCNukaWorld.esm",
+      "CombinedMesh": 1250047850
+    },
+    {
+      "Reference": "01BFE4:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "014351:DLCNukaWorld.esm",
+      "CombinedMesh": 2373154687
+    },
+    {
+      "Reference": "016934:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0168F1:DLCNukaWorld.esm",
+      "CombinedMesh": 2117024637
+    },
+    {
+      "Reference": "0569BA:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "00EC28:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01D9C3:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "0444EE:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01BFAB:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "007E0E:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "056DA4:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01D9D0:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01693E:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "05699E:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "0337B5:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0168FB:DLCNukaWorld.esm",
+      "CombinedMesh": 2638740076
+    },
+    {
+      "Reference": "007DF6:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "04707C:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01C814:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569B0:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01C854:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "0168FE:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "01693B:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "05699B:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "0337B4:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01FC5D:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "016919:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016931:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016932:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01BFCA:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C834:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C83E:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "025415:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C87A:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0569B5:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016915:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01D9D4:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "01FC4F:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "02A307:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "047056:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0168E7:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016949:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "056DA3:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016922:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01FC45:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "022FE5:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "01C808:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0569AC:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0444F8:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "052792:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "016928:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016927:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01C819:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569BD:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "00ECFA:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01C856:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "01FC42:DLCNukaWorld.esm",
+      "CombinedMesh": 661278372
+    },
+    {
+      "Reference": "007E04:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01BF8B:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01D9CF:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01DA60:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0253E4:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01BF9B:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00EC25:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "016908:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "01C837:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "0168F6:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "02540E:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02540F:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "044A7E:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "025410:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01BF88:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01D9B6:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01C800:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01FC69:DLCNukaWorld.esm",
+      "CombinedMesh": 2638740076
+    },
+    {
+      "Reference": "01C84C:DLCNukaWorld.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "007E03:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01BFA6:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "016941:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0168EF:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "00ECF7:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01FC68:DLCNukaWorld.esm",
+      "CombinedMesh": 2638740076
+    },
+    {
+      "Reference": "047050:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01434F:DLCNukaWorld.esm",
+      "CombinedMesh": 2373154687
+    },
+    {
+      "Reference": "01692A:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01D9B3:DLCNukaWorld.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "01DA52:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "055D52:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0569CA:DLCNukaWorld.esm",
+      "CombinedMesh": 1735020196
+    },
+    {
+      "Reference": "04707E:DLCNukaWorld.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "01BF8D:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "01C805:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "016912:DLCNukaWorld.esm",
+      "CombinedMesh": 25370047
+    },
+    {
+      "Reference": "01BFC8:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01692F:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "016933:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01FC5B:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "0569A4:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "0569A7:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "0569D1:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "01FC57:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "016918:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "00EC2A:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0569B8:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "04F22A:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0569E5:DLCNukaWorld.esm",
+      "CombinedMesh": 1726567195
+    },
+    {
+      "Reference": "0168EE:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "016914:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01FC50:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016917:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01C80C:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01C810:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0168F3:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01C859:DLCNukaWorld.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "01C811:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "016936:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "01C812:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01FC43:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0569AB:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01C80F:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "016904:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "01D9D5:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "047051:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "047052:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "047053:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00F01D:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "04963B:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "02543D:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02543F:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02B431:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "016925:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01BFA9:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01FC58:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "01FC59:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "01FC5A:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "00F092:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "02540A:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "016903:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "01C816:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569B2:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "044A7B:DLCNukaWorld.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "016905:DLCNukaWorld.esm",
+      "CombinedMesh": 2419363091
+    },
+    {
+      "Reference": "05699C:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "01693C:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "016906:DLCNukaWorld.esm",
+      "CombinedMesh": 2800309019
+    },
+    {
+      "Reference": "01BFC5:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "016907:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "007DF4:DLCNukaWorld.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "01FC40:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "01FC41:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "0337B1:DLCNukaWorld.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "0569A2:DLCNukaWorld.esm",
+      "CombinedMesh": 1099111871
+    },
+    {
+      "Reference": "01C813:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0569B7:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0168EB:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0168D2:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "047055:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "016939:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0168FC:DLCNukaWorld.esm",
+      "CombinedMesh": 2808762020
+    },
+    {
+      "Reference": "0337B2:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "01FC44:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "007DF1:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01FC46:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC4E:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0569AE:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01C80A:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "01FC55:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC53:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "025412:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0569B1:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0569B3:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "0569B6:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC56:DLCNukaWorld.esm",
+      "CombinedMesh": 2172853695
+    },
+    {
+      "Reference": "01FC47:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC32:DLCNukaWorld.esm",
+      "CombinedMesh": 3874050843
+    },
+    {
+      "Reference": "01FC5E:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "016920:DLCNukaWorld.esm",
+      "CombinedMesh": 3246595519
+    },
+    {
+      "Reference": "01FC5F:DLCNukaWorld.esm",
+      "CombinedMesh": 3882503844
+    },
+    {
+      "Reference": "01C815:DLCNukaWorld.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "01BFC7:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "6F5649:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 1073741824,
+      "VersionControl": 8496,
+      "Fallout4MajorRecordFlags": [
+        "0x40000000"
+      ],
+      "Base": "65BA8C:BTInteriors_Project.esp",
+      "EnableParent": {
+        "Reference": "155467:BTInteriors_Project.esp",
+        "Unknown": "0x000000"
+      },
+      "Position": "-252.02681, 37461.902, 1087.1023",
+      "Rotation": "-0.060257874, 0.12288959, 0.79696786"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

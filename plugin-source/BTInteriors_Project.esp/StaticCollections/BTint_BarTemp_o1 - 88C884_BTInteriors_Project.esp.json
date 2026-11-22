@@ -15,17 +15,17 @@
       "Static": "076A50:Fallout4.esm",
       "Placements": [
         {
-          "Rotation": "0, -0, 1.5707964",
+          "Rotation": "0, 0, 1.5707964",
           "Scale": 1.0
         },
         {
           "Position": "-128, 0, 0",
-          "Rotation": "0, -0, 1.5707964",
+          "Rotation": "0, 0, 1.5707964",
           "Scale": 1.0
         },
         {
           "Position": "-256, 0, 0",
-          "Rotation": "0, -0, 1.5707964",
+          "Rotation": "0, 0, 1.5707964",
           "Scale": 1.0
         }
       ]

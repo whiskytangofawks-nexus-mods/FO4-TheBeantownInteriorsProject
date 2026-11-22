@@ -16,7 +16,7 @@
       "Placements": [
         {
           "Position": "0, -40, 0",
-          "Rotation": "0, -0, 1.5707966",
+          "Rotation": "0, 0, 1.5707966",
           "Scale": 1.0
         }
       ]
@@ -26,7 +26,7 @@
       "Placements": [
         {
           "Position": "111.99902, -120, 0",
-          "Rotation": "0, -0, 8.940698E-08",
+          "Rotation": "0, 0, 8.940698E-08",
           "Scale": 1.0
         }
       ]
@@ -36,7 +36,7 @@
       "Placements": [
         {
           "Position": "0, -120, 0",
-          "Rotation": "0, -0, 8.940698E-08",
+          "Rotation": "0, 0, 8.940698E-08",
           "Scale": 1.0
         }
       ]
@@ -45,12 +45,12 @@
       "Static": "1A722D:Fallout4.esm",
       "Placements": [
         {
-          "Rotation": "0, -0, 1.5707965",
+          "Rotation": "0, 0, 1.5707965",
           "Scale": 1.0
         },
         {
           "Position": "184, -120, 0",
-          "Rotation": "0, -0, 8.940698E-08",
+          "Rotation": "0, 0, 8.940698E-08",
           "Scale": 1.0
         }
       ]

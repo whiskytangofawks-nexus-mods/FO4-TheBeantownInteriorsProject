@@ -14,38 +14,18 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagMadBomber_03",
-            "Object": "003F97:BTInteriors_Project.esp"
+            "Name": "BTInt_MadBomber_Book_Ref",
+            "Object": "06A42D:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_03",
-            "Object": "05D3B2:BTInteriors_Project.esp"
+            "Name": "BTInt_MadBombersWorkshopQuest",
+            "Object": "05C47E:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagMadBomber_01",
-            "Object": "003F95:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_05",
-            "Object": "05E2E9:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagMadBomber_04",
-            "Object": "003F98:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_01",
-            "Object": "05B542:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_00_TD",
-            "Object": "08ED64:BTInteriors_Project.esp"
+            "Name": "BTInt_NukaColaDecore",
+            "Object": "05D3B1:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -59,23 +39,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_04",
-            "Object": "05D3B5:BTInteriors_Project.esp"
+            "Name": "BTInt_Options_Term_Msg_00_E",
+            "Object": "08ED62:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_06",
-            "Object": "05E2EC:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagNukaDecore_02",
-            "Object": "05BCE1:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_PerkMagMadBomber_05",
-            "Object": "003F99:BTInteriors_Project.esp"
+            "Name": "BTInt_Options_Term_Msg_00_TD",
+            "Object": "08ED64:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -84,28 +54,58 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_00_E",
-            "Object": "08ED62:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_MadBomber_Book_Ref",
-            "Object": "06A42D:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_NukaColaDecore",
-            "Object": "05D3B1:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_MadBombersWorkshopQuest",
-            "Object": "05C47E:BTInteriors_Project.esp"
+            "Name": "BTInt_PerkMagMadBomber_01",
+            "Object": "003F95:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BTInt_PerkMagMadBomber_02",
             "Object": "003F96:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_03",
+            "Object": "003F97:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_04",
+            "Object": "003F98:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagMadBomber_05",
+            "Object": "003F99:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_01",
+            "Object": "05B542:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_02",
+            "Object": "05BCE1:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_03",
+            "Object": "05D3B2:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_04",
+            "Object": "05D3B5:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_05",
+            "Object": "05E2E9:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_PerkMagNukaDecore_06",
+            "Object": "05E2EC:BTInteriors_Project.esp"
           }
         ]
       },
@@ -208,7 +208,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -222,7 +221,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -268,7 +266,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -283,7 +280,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -316,7 +312,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -331,7 +326,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

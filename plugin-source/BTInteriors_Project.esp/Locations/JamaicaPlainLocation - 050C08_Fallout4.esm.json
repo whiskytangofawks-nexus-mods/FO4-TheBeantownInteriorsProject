@@ -12,16 +12,10 @@
   ],
   "LocationRefTypeReferencesAdded": [
     {
-      "LocationRefType": "07828B:Fallout4.esm",
-      "Ref": "111830:Fallout4.esm",
-      "Location": "02E579:Fallout4.esm",
-      "Grid": "32767, 32767"
-    },
-    {
-      "LocationRefType": "07828B:Fallout4.esm",
-      "Ref": "111834:Fallout4.esm",
-      "Location": "02E579:Fallout4.esm",
-      "Grid": "32767, 32767"
+      "LocationRefType": "038C13:Fallout4.esm",
+      "Ref": "1AE2EF:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "1, -17"
     },
     {
       "LocationRefType": "1E819A:Fallout4.esm",
@@ -42,10 +36,16 @@
       "Grid": "32767, 32767"
     },
     {
-      "LocationRefType": "038C13:Fallout4.esm",
-      "Ref": "1AE2EF:Fallout4.esm",
-      "Location": "00003C:Fallout4.esm",
-      "Grid": "1, -17"
+      "LocationRefType": "07828B:Fallout4.esm",
+      "Ref": "111830:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
+    },
+    {
+      "LocationRefType": "07828B:Fallout4.esm",
+      "Ref": "111834:Fallout4.esm",
+      "Location": "02E579:Fallout4.esm",
+      "Grid": "32767, 32767"
     }
   ],
   "InitiallyDisabledReferencesAdded": [

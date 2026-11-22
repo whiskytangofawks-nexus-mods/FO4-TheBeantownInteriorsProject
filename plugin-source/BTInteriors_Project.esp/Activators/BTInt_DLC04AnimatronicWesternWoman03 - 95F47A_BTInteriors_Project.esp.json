@@ -8,12 +8,6 @@
         "Name": "DLC04:DLC04_AnimatronicControlOutfitScript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DLC04_AnimatronicNamesRemoved",
-            "Object": "00A520:DLCNukaWorld.esm",
-            "Alias": 14
-          },
-          {
             "MutagenObjectType": "ScriptObjectListProperty",
             "Name": "AnimatronicOutfitComponents",
             "Objects": [
@@ -31,6 +25,12 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "DLC04_AnimatronicActivateTextBlank",
             "Object": "0448A5:DLCNukaWorld.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC04_AnimatronicNamesRemoved",
+            "Object": "00A520:DLCNukaWorld.esm",
+            "Alias": 14
           }
         ]
       }

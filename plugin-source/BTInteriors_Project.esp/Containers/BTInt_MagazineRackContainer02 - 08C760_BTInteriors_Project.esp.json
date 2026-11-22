@@ -200,13 +200,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PerkMagKeyword",
-            "Object": "1D4A70:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MagazineRackContainerFullMessage",
-            "Object": "1D4A71:Fallout4.esm"
+            "Name": "FeaturedItem",
+            "Object": "1B3FAC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -215,13 +210,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MagazineRackContainerFullMessage",
+            "Object": "1D4A71:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "MagazineRackContainerNotMagazineMessage",
             "Object": "1D4A73:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "FeaturedItem",
-            "Object": "1B3FAC:Fallout4.esm"
+            "Name": "PerkMagKeyword",
+            "Object": "1D4A70:Fallout4.esm"
           }
         ]
       },

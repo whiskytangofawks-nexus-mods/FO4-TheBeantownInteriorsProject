@@ -5,6 +5,16 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "CA_SkillMagazineScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_Event_ReadSkillBook",
+            "Object": "0A1B47:Fallout4.esm"
+          }
+        ]
+      },
+      {
         "Name": "MagStageScript",
         "Properties": [
           {
@@ -16,16 +26,6 @@
             "MutagenObjectType": "ScriptIntProperty",
             "Name": "StageToSet",
             "Data": 215
-          }
-        ]
-      },
-      {
-        "Name": "CA_SkillMagazineScript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "CA_Event_ReadSkillBook",
-            "Object": "0A1B47:Fallout4.esm"
           }
         ]
       }

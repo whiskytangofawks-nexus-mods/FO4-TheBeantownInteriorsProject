@@ -8,8 +8,9 @@
         "Name": "dlc04:dlc04arcadewhackamoletarget",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "scoresOnEnter"
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ScoredSound",
+            "Object": "04F63C:DLCNukaWorld.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -17,9 +18,8 @@
             "Data": true
           },
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ScoredSound",
-            "Object": "04F63C:DLCNukaWorld.esm"
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "scoresOnEnter"
           }
         ]
       }

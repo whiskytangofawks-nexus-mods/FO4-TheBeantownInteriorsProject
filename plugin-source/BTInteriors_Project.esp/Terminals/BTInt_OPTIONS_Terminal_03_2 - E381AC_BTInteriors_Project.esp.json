@@ -14,18 +14,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_06_Halloween_D",
-            "Object": "FDF3B1:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_06_Xmas_E",
-            "Object": "E381AE:BTInteriors_Project.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BTInt_Halloween_LS_Ref",
             "Object": "FDAF5F:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_Options_Term_Msg_06_Halloween_D",
+            "Object": "FDF3B1:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -34,13 +29,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_XMas_LS_Ref",
-            "Object": "E26F08:BTInteriors_Project.esp"
+            "Name": "BTInt_Options_Term_Msg_06_Xmas_D",
+            "Object": "E381AD:BTInteriors_Project.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BTInt_Options_Term_Msg_06_Xmas_D",
-            "Object": "E381AD:BTInteriors_Project.esp"
+            "Name": "BTInt_Options_Term_Msg_06_Xmas_E",
+            "Object": "E381AE:BTInteriors_Project.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BTInt_XMas_LS_Ref",
+            "Object": "E26F08:BTInteriors_Project.esp"
           }
         ]
       },
@@ -142,7 +142,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -172,7 +171,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThan",
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -201,7 +199,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -231,7 +228,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThan",
-          "Unknown1": "0x6F2441",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

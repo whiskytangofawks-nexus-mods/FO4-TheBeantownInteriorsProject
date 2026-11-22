@@ -25,7 +25,7 @@
       "Static": "0302DF:Fallout4.esm",
       "Placements": [
         {
-          "Rotation": "0, -0, -3.141592",
+          "Rotation": "0, 0, -3.141592",
           "Scale": 1.0
         }
       ]

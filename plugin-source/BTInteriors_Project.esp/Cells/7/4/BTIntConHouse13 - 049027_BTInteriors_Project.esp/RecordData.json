@@ -1,0 +1,1881 @@
+{
+  "FormKey": "049027:BTInteriors_Project.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8396,
+  "EditorID": "BTIntConHouse13",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lamp Light Day Care"
+  },
+  "Flags": [
+    "IsInteriorCell",
+    "ShowSky"
+  ],
+  "Lighting": {
+    "AmbientColor": "#00151515",
+    "DirectionalColor": "#00000000",
+    "FogNearColor": "#003D4746",
+    "FogNear": 2000.0,
+    "FogFar": 9000.0,
+    "DirectionalRotationZ": 270,
+    "DirectionalFade": 1.0,
+    "FogPower": 0.7,
+    "AmbientColors": {
+      "DirectionalXPlus": "#00111313",
+      "DirectionalXMinus": "#00111313",
+      "DirectionalYPlus": "#00121212",
+      "DirectionalYMinus": "#00111313",
+      "DirectionalZPlus": "#000B0F0F",
+      "DirectionalZMinus": "#00121414",
+      "Specular": "#00000000"
+    },
+    "FogFarColor": "#004E6061",
+    "FogMax": 0.7,
+    "LightFadeBegin": 2.868E-42,
+    "Inherits": [
+      "FogColor",
+      "DirectionalRotation",
+      "DirectionalFade",
+      "ClipDistance",
+      "FogPower",
+      "FogMax",
+      "LightFadeDistances"
+    ],
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#003D4746",
+    "ForColorHighFar": "#004E6061",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0
+  },
+  "LightingTemplate": "143439:Fallout4.esm",
+  "WaterHeight": 0.0,
+  "Location": "017E00:Fallout4.esm",
+  "SkyAndWeatherFromRegion": "1A65EF:Fallout4.esm",
+  "AcousticSpace": "08BBBA:Fallout4.esm",
+  "EncounterZone": "01AC0A:Fallout4.esm",
+  "Music": "02D4C2:Fallout4.esm",
+  "ImageSpace": "17161E:Fallout4.esm",
+  "Persistent": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D0:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "1BED81:Fallout4.esm",
+      "TeleportDestination": {
+        "Door": "04888D:BTInteriors_Project.esp",
+        "Position": "-63632, 75360, 6192",
+        "Rotation": "0, 0, -2.0160518"
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "0, 144, 0",
+      "Rotation": "0, 0, 1.7583377E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492F2:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "1BED81:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-255.99998, -656, 0",
+      "Rotation": "0, 0, 3.141594"
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492CE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "0, 16, 0",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492CF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA47:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "0, 144, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D1:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 32768,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "VisibleWhenDistant"
+      ],
+      "Base": "019D92:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-96, -32, -544",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA4A:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "256, 16, 0",
+      "Rotation": "0, 0, 1.5707977"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0CBAB4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "256, 144, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0CBAB4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-256, 144, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D8:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA4A:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-256, 16, 0",
+      "Rotation": "0, 0, 1.5707977"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492D9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0CBAB4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-512, 144, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492DA:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA4A:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-512, 16, 0",
+      "Rotation": "0, 0, 1.5707977"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492DF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "272, 0, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492E0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "272, -256, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492E1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "272, -512, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492E2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-544, 0, 0",
+      "Rotation": "0, 0, 2.0563607E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492E3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-543.99963, -256.00003, 0",
+      "Rotation": "0, 0, 2.0563607E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492E4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-544, -512, 0",
+      "Rotation": "0, 0, 2.0563607E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492ED:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-512, -528, 0",
+      "Rotation": "0, 0, 4.7123904"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492EE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "3.0517578E-05, -528.0001, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492EF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "256, -528, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492F0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-256.00012, -528, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492F1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA47:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-255.99998, -656, 0",
+      "Rotation": "0, 0, 1.570796"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492FE:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 256,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x100"
+      ],
+      "Base": "05C416:Fallout4.esm",
+      "Radius": 200.0,
+      "Lighting": {
+        "Fade1PlusMinus": -0.92,
+        "ShadowDepthBias": 1.0
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "144, -280, 112"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0492FF:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 256,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x100"
+      ],
+      "Base": "05C416:Fallout4.esm",
+      "Radius": 200.0,
+      "Lighting": {
+        "Fade1PlusMinus": -0.92,
+        "ShadowDepthBias": 1.0
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-552, -384, 112"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AA4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "256, -512, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AA5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "256, -256, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AA6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "256, 0, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AA7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "0, 0, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AA8:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "0, -256, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAA:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-512, 0, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAB:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-512, -256, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-512, -512, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAD:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "0, -512, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-256, 0, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AAF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-256, -512, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB0:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 256,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x100"
+      ],
+      "Base": "05C416:Fallout4.esm",
+      "Radius": 200.0,
+      "Lighting": {
+        "Fade1PlusMinus": -0.92,
+        "ShadowDepthBias": 1.0
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "144, -280, 377.11957"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB1:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 256,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x100"
+      ],
+      "Base": "05C416:Fallout4.esm",
+      "Radius": 200.0,
+      "Lighting": {
+        "Fade1PlusMinus": -0.92,
+        "ShadowDepthBias": 1.0
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-320, -280, 320"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-528, 0, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-528, -256, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "-528, -512, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "272.0005, -0.00010681152, 256",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "272.00024, -256.00006, 256",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "049AB7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082CD0:Fallout4.esm",
+      "Layer": "04A9EC:BTInteriors_Project.esp",
+      "Position": "272, -512, 256",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9EF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "256, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-256, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BF5:Fallout4.esm",
+      "Position": "-512, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-256, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "0, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "256, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-256, -512, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F8:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "0, -512, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9F9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "256, -512, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9FC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A85E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-255.99997, -255.99979, 0",
+      "Rotation": "0, 0, 1.5707976"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9FD:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272, 0, 0",
+      "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9FE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272, -256, 0",
+      "Rotation": "0, 0, 1.570797"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04A9FF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272, -512, 0",
+      "Rotation": "0, 0, 1.570797"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA00:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272, -256, 0",
+      "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA04:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "-256, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA05:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "-512, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA06:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA07:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "256, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA08:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "0, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA09:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "256, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA0B:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "-512, -256, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA0C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "0, -504, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA0D:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "256, -504, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA0E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "-256, -504, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA0F:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA0D:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196CF8:Fallout4.esm",
+      "Position": "-512, -504, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA10:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A824:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA11:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-528, -256, 0",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA14:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA3E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-144, -384, 0",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA15:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA3E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-144, -384, 0",
+      "Rotation": "0, 0, 1.5707967"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA16:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA3E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-144, -128, 0",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA17:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA3E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-144, -128, 0",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA19:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A850:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-272.42148, -256, 255.9"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA1A:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A850:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Scale": 1.01,
+      "Position": "-257, -273.3944, 256",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA1C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01A850:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Scale": 1.01,
+      "Position": "-256.8, -238.37177, 256",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA1D:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-528, -512, 0",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA1E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272, -512, 0",
+      "Rotation": "0, 0, 4.1723263E-07"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA1F:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA47:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-400, -512, 0",
+      "Rotation": "0, 0, 3.1415932"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA20:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-272.00003, -0.00015258789, 0",
+      "Rotation": "0, 0, 1.8775465E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA21:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA47:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-400, 0, 0",
+      "Rotation": "0, 0, 1.0728837E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA22:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01CA49:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-528, 0.00015258789, 0",
+      "Rotation": "0, 0, 3.1415944"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "04AA23:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 256,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "0x100"
+      ],
+      "Base": "05C416:Fallout4.esm",
+      "Radius": 200.0,
+      "Lighting": {
+        "Fade1PlusMinus": -0.92,
+        "ShadowDepthBias": 1.0
+      },
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "-480, 24, 112"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01EE95:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "104, -16, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01EE8F:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "240, -152, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01EE90:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "104, -152, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01EE90:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "104, 120, 0",
+      "Rotation": "0, 0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01EE90:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Position": "376, -152, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FC9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "03615C:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "Action": "13",
+      "OpenByDefault": true,
+      "Position": "240, -150, 0",
+      "Rotation": "0, 0, 1.570797"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FCB:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD52E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "360.0001, 103.999954, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FCC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD531:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "464, -56, 0",
+      "Rotation": "0, 0, 1.90735E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FCE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD53C:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "176.00006, 3.0517578E-05, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FCF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "098160:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "176.00009, 80.00003, 0.8540039",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "063FD0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1793E9:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "312, 104, 0",
+      "Rotation": "0, 0, 0.78539866"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06476C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0E6F28:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.65999997,
+      "Position": "384, -72, 112",
+      "Rotation": "0, 0, 1.570797"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06476E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0AEF57:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "206.30525, -501.09448, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064771:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-528, 0, 0",
+      "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064772:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-528, -256, 0",
+      "Rotation": "0, 0, 1.570797"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064773:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "11EB5B:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-256, -96, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064774:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "11807C:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-176, 16, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064775:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F74E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "144, -104, 0",
+      "Rotation": "0, 0, 0.78539836"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064776:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "03615C:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "239BE9:Fallout4.esm",
+      "Position": "-400, 0, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064777:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "034A3D:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-472, -112, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064779:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1BE2B0:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 1.9799999,
+      "Position": "-688, 0, -48",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06477A:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "034A3F:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-624, -56, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06477C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0305A8:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-656, 32, -8",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06477D:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0305A8:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-656, 96, -16",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06477E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "09192B:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.78999996,
+      "Position": "-621.86926, -112, 56",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06477F:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "14BF76:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 1.42,
+      "Position": "-472, -112, 120",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064781:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "018FB6:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 1.42,
+      "Position": "-385, 0.2038, 187.70111",
+      "Rotation": "0, 0, 4.71239"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064782:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "05DC8D:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-576, -176, 0",
+      "Rotation": "0, 0, 1.4901165E-07"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064783:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0AB720:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-444.27188, -368, 12.357374",
+      "Rotation": "0, 0, 1.570798"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064784:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0AB71F:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-444.27188, -368, 12.357374",
+      "Rotation": "0, 0, 1.570798"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064786:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "037BC2:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-416, -163, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06478C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BF5:Fallout4.esm",
+      "Position": "-768, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06478D:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "05DC76:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-446.74704, -235.69165, 12.03368",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06478E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "017E84:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-209.72139, -438.71664, 0.26623535",
+      "Rotation": "0, 0, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06478F:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0302DC:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-304.00003, -432.00003, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064790:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "03615C:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "239BE9:Fallout4.esm",
+      "Action": "13",
+      "OpenByDefault": true,
+      "Position": "-400.00006, -512, 0",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064791:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BDB:Fallout4.esm",
+      "Position": "-512, -255.99997, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064792:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BDB:Fallout4.esm",
+      "Position": "-768, -255.99997, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064793:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BDB:Fallout4.esm",
+      "Position": "-512.00006, -511.99997, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064794:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "082DA4:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196BDB:Fallout4.esm",
+      "Position": "-768.00006, -511.99997, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064795:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "05DC6E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-416.00003, -368.00003, 176",
+      "Rotation": "0, 0, 1.5707976"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064796:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "037BC2:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-443.32938, -368.41544, 0.71598047",
+      "Rotation": "0, 0, 4.71239"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "064797:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1ABE3A:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-631.13, -321.6226, 0",
+      "Rotation": "0, 0, 4.71239"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479A:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-768.00006, -528, 0",
+      "Rotation": "0, 0, 4.7123904"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479B:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01BA2E:Fallout4.esm",
+      "Layer": "0492C9:BTInteriors_Project.esp",
+      "MaterialSwap": "196E5C:Fallout4.esm",
+      "Position": "-768, 16.00003, 0",
+      "Rotation": "0, 0, 1.5707988"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479C:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "06F9D9:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-592.00006, -512, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479D:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "06F9DC:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-605.4229, -452.673, -6.1035156E-05",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479E:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "06F9DC:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-535.63385, -518.4529, 0",
+      "Rotation": "0, 0, 4.71239"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "06479F:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "06F9DC:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "-608.00006, -576, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647A0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "366.48593, -588.7856, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647A1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "366.48593, -489.33496, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647A2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "366.48593, -389.50418, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647A5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0625D9:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 1.38,
+      "Position": "191.29022, -639.99994, 97.687195",
+      "Rotation": "0, 0, 3.1415942"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647AC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0647AD:BTInteriors_Project.esp",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.59999996,
+      "Position": "66.71147, -439.1472, 0",
+      "Rotation": "0, 0, 5.497789"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0647AD:BTInteriors_Project.esp",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.59999996,
+      "Position": "296.11133, -515.37213, 0",
+      "Rotation": "0, 0, 0.7853998"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "84.96513, -337.91806, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "184.79591, -337.9181, 0",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "184.7959, -304.22647, 0",
+      "Rotation": "0, 0, 1.5707968"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Position": "84.96518, -304.2264, 0",
+      "Rotation": "0, 0, 1.5707968"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0647AD:BTInteriors_Project.esp",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.59999996,
+      "Position": "143.74611, -453.56808, 0",
+      "Rotation": "0, 0, 1.5795232E-06"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0647AD:BTInteriors_Project.esp",
+      "Layer": "06476B:BTInteriors_Project.esp",
+      "Scale": 0.59999996,
+      "Position": "268.47726, -443.8154, 0",
+      "Rotation": "0, 0, 0.800002"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B7:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 32768,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "VisibleWhenDistant"
+      ],
+      "Base": "0DD85E:Fallout4.esm",
+      "Layer": "0647BC:BTInteriors_Project.esp",
+      "Scale": 2.03,
+      "Position": "-391.90967, 197.43988, 158.79066",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B8:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 32768,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "VisibleWhenDistant"
+      ],
+      "Base": "0DD85E:Fallout4.esm",
+      "Layer": "0647BB:BTInteriors_Project.esp",
+      "Scale": 2.03,
+      "Position": "-392, -712, 152"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647B9:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 32768,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "VisibleWhenDistant"
+      ],
+      "Base": "0DD85E:Fallout4.esm",
+      "Layer": "0647BC:BTInteriors_Project.esp",
+      "Scale": 2.03,
+      "Position": "126.00619, 197.43988, 158.79066",
+      "Rotation": "0, 0, 3.1415937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647BA:BTInteriors_Project.esp",
+      "MajorRecordFlagsRaw": 32768,
+      "VersionControl": 8396,
+      "Fallout4MajorRecordFlags": [
+        "VisibleWhenDistant"
+      ],
+      "Base": "0DD85E:Fallout4.esm",
+      "Layer": "0647BB:BTInteriors_Project.esp",
+      "Scale": 2.03,
+      "Position": "125.91586, -712, 152"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647BE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0913F9:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "351.84286, -45.663815, 256.00003",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647BF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "05E252:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "246.4599, 30.988388, 256.20505"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0913F9:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "82.82928, -57.805004, 256.00003",
+      "Rotation": "0, 0, 1.5707973"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "048A9F:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-14.205765, 16.157898, 256.20505"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1231A2:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-256.5615, -256, 256",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1231B0:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-256.5615, -272, 0",
+      "Rotation": "0, 0, 1.5707979"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1231AF:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-256.5615, -240, 0",
+      "Rotation": "0, 0, 1.5707979"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01C8CF:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-512.56146, -240, 256",
+      "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647C9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01C8CF:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-512.56146, -496, 256",
+      "Rotation": "0, 0, 3.1415946"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647CA:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01C8CF:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-512.56146, -272, 256",
+      "Rotation": "0, 0, 3.1415946"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647CB:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01C8CF:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-512.56146, -16, 256",
+      "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647CC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD53C:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-605.1894, -24.911724, 256.00003",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647CD:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD531:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-551.6578, 90.54688, 256.50003"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647CE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0BD531:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-511.2383, 89.1438, 256.50003"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "13FE06:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-266.7939, -510.3127, 255.99994",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "13FE06:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "-521.2777, -510.3127, 255.99994",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "366.48593, -285.45526, 250.3146"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "366.48593, -385.28604, 250.3146"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "366.48593, -484.73666, 250.3146"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "299.83383, -549.9483, 250.31473",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D6:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "200.00316, -549.94824, 250.3146",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D7:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "100.55266, -549.9482, 250.3145",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D8:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "299.83383, -585.2292, 250.31473",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647D9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "200.00316, -585.2291, 250.3146",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DA:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "100.55266, -585.22906, 250.3145",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DB:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "366.48593, -584.72705, 250.3146"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DC:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "100.55263, -615.2975, 250.31473",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DD:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "200.3833, -615.2976, 250.3146",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "299.8338, -615.29767, 250.3145",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647DF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "160.87085, -257.16122, 250.3146",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E0:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "61.42034, -257.16116, 250.3145",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E1:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "61.42031, -289.78262, 250.31473",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E2:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "161.25098, -289.78275, 250.3146",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E3:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "0.40824127, -549.9482, 250.3145",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E4:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "0.40824127, -585.22906, 250.3145",
+      "Rotation": "0, 9.834766E-07, 1.5707966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E5:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "01F43E:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "0.40821075, -615.2975, 250.31473",
+      "Rotation": "-1.7053026E-13, -9.834764E-07, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E8:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0AEF59:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Scale": 0.79999995,
+      "Position": "238.60425, -418.81714, 256.2058",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647E9:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0AEF58:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Scale": 0.79999995,
+      "Position": "28.243729, -416.0541, 257.2058",
+      "Rotation": "0, 0, 3.1415935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647EA:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "027EB9:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Scale": 0.75,
+      "Position": "261.9685, 2.3170915, 256",
+      "Rotation": "0, 0, 4.7123895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647EB:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "027EB9:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Scale": 0.75,
+      "Position": "-41.165955, -7.426086, 256",
+      "Rotation": "0, 0, 1.5707979"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647ED:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "0B0566:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "197.50655, -324.18326, 64.54247",
+      "Rotation": "0, 0, 1.5707976"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647EE:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "1793E9:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Position": "318.6885, -612.87897, 0",
+      "Rotation": "0, 0, 5.4977884"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0647EF:BTInteriors_Project.esp",
+      "VersionControl": 8396,
+      "Base": "075F3A:Fallout4.esm",
+      "Layer": "0647BD:BTInteriors_Project.esp",
+      "Scale": 0.51,
+      "Position": "319.74805, -612.8215, 55.96875",
+      "Rotation": "0, 0, 2.3561954"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

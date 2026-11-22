@@ -17,12 +17,12 @@
       "Placements": [
         {
           "Position": "112.44531, -61.15625, 0",
-          "Rotation": "-0, -0, -1.072665",
+          "Rotation": "0, 0, -1.072665",
           "Scale": 1.0
         },
         {
           "Position": "173.60156, 51.289062, 0",
-          "Rotation": "-0, -0, -1.072665",
+          "Rotation": "0, 0, -1.072665",
           "Scale": 1.0
         }
       ]
@@ -31,12 +31,12 @@
       "Static": "0302DF:Fallout4.esm",
       "Placements": [
         {
-          "Rotation": "-0, -0, 2.0689285",
+          "Rotation": "0, 0, 2.0689285",
           "Scale": 1.0
         },
         {
           "Position": "61.15625, 112.44531, 0",
-          "Rotation": "-0, -0, 2.0689285",
+          "Rotation": "0, 0, 2.0689285",
           "Scale": 1.0
         }
       ]

@@ -1,0 +1,1194 @@
+{
+  "FormKey": "85D297:BTInteriors_Project.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8519,
+  "EditorID": "BTIntWarehouseBuildings01",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Warehouse Buildings 01"
+  },
+  "Flags": [
+    "IsInteriorCell",
+    "CantTravelFromHere"
+  ],
+  "Lighting": {
+    "AmbientColor": "#00282417",
+    "DirectionalColor": "#003F4749",
+    "FogNearColor": "#004B6361",
+    "FogFar": 3000.0,
+    "FogPower": 0.7,
+    "AmbientColors": {
+      "DirectionalXPlus": "#002C2418",
+      "DirectionalXMinus": "#00232415",
+      "DirectionalYPlus": "#00282517",
+      "DirectionalYMinus": "#00282217",
+      "DirectionalZPlus": "#0013110A",
+      "DirectionalZMinus": "#003C3623",
+      "Specular": "#00000000"
+    },
+    "FogFarColor": "#00635F4B",
+    "FogMax": 0.7,
+    "LightFadeBegin": 2.868E-42,
+    "Inherits": [
+      "DirectionalRotation",
+      "DirectionalFade",
+      "ClipDistance",
+      "LightFadeDistances"
+    ],
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#004B6361",
+    "ForColorHighFar": "#00635F4B",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0
+  },
+  "LightingTemplate": "0300E2:Fallout4.esm",
+  "WaterHeight": 0.0,
+  "ImageSpace": "0016C4:Fallout4.esm",
+  "NavigationMeshes": [
+    {
+      "FormKey": "85D298:BTInteriors_Project.esp",
+      "IsCompressed": true,
+      "MajorRecordFlagsRaw": 262144,
+      "VersionControl": 9115,
+      "Fallout4MajorRecordFlags": [
+        "Compressed"
+      ],
+      "NavmeshGeometry": {
+        "Parent": {
+          "MutagenObjectType": "CellNavmeshParent",
+          "Parent": "85D297:BTInteriors_Project.esp"
+        },
+        "Vertices": [
+          "-631.5114, 2470.6943, 267.5539",
+          "-240.01172, 2168.1943, 267.5539",
+          "-57.01172, 2041.1943, 267.5539",
+          "-565.5117, 2430.6943, 267.5539",
+          "23.759335, 1776.5758, 267.5539",
+          "390.48828, 2371.2444, 267.5539",
+          "41.664753, 2306.0474, 267.5539",
+          "22.898514, 1734.6943, 267.5539",
+          "730.4883, 2190.6943, 267.5539",
+          "541.4883, 1734.6943, 267.5539",
+          "-182.51172, 1734.6943, 267.5539",
+          "117.00629, 1739.2863, 267.5539",
+          "-762.64886, 2471.591, 256",
+          "-363.51172, 1734.6943, 267.5539",
+          "-597.5117, 2438.6943, 267.5539",
+          "-750.8673, 2701.022, 256",
+          "117.05911, 1776.6858, 267.5539",
+          "722.4883, 1998.6943, 267.5539",
+          "714.4883, 1862.6943, 267.5539",
+          "370.48828, 1862.6943, 267.5539",
+          "362.48828, 1998.6943, 267.5539",
+          "259.90005, 2521.5178, 267.5539",
+          "261.56522, 2526.0789, 267.5539",
+          "288, 2544, 267.5539",
+          "119.57919, 2614.6943, 267.5539",
+          "-213.51172, 2686.6943, 267.5539",
+          "144.88828, 2686.6943, 267.5539",
+          "157.6883, 2629.0942, 267.5539",
+          "370.48828, 2614.6943, 267.5539",
+          "370.48828, 2549.8943, 267.5539",
+          "722.4883, 1734.6943, 267.5539",
+          "330.48828, 1822.6943, 267.5539",
+          "722.4883, 1822.6943, 267.5539",
+          "-229.51172, 2614.6943, 267.5539",
+          "322.48828, 2038.6943, 267.5539",
+          "-573.5117, 2046.6943, 267.5539",
+          "-725.5117, 1734.6943, 267.5539",
+          "-733.5117, 2030.6943, 267.5539",
+          "528, 2592, 267.5539",
+          "556.774, 2683.2659, 267.5539",
+          "730.4883, 2406.6943, 267.5539",
+          "650.4883, 2398.6943, 267.5539",
+          "730.4883, 2678.6943, 267.5539",
+          "-413.51172, 2614.6943, 267.5539",
+          "-581.5117, 2686.6943, 267.5539",
+          "-429.51172, 2686.6943, 267.5539",
+          "642.4883, 2214.6943, 267.5539",
+          "730.4883, 2054.6943, 267.5539",
+          "658.4883, 2198.6943, 267.5539",
+          "679.1636, 2680.045, 267.5539",
+          "-82.09839, 2686.6943, 267.5539",
+          "204.42436, 2558.355, 267.5539"
+        ],
+        "Triangles": [
+          {
+            "Vertices": "23, 21, 5",
+            "EdgeLink_0_1": 14,
+            "EdgeLink_1_2": 20,
+            "EdgeLink_2_0": 1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "5, 29, 23",
+            "EdgeLink_0_1": 17,
+            "EdgeLink_1_2": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "43, 3, 1",
+            "EdgeLink_0_1": 26,
+            "EdgeLink_1_2": 34,
+            "EdgeLink_2_0": 3,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "1, 33, 43",
+            "EdgeLink_0_1": 16,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 2,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "4, 16, 2",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 48,
+            "EdgeLink_2_0": 5,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "2, 10, 4",
+            "EdgeLink_0_1": 9,
+            "EdgeLink_1_2": 37,
+            "EdgeLink_2_0": 4,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "24, 33, 6",
+            "EdgeLink_0_1": 25,
+            "EdgeLink_1_2": 16,
+            "EdgeLink_2_0": 39,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "0, 14, 3",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 26,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "1, 13, 10",
+            "EdgeLink_0_1": 29,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 9,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "10, 2, 1",
+            "EdgeLink_0_1": 5,
+            "EdgeLink_1_2": 15,
+            "EdgeLink_2_0": 8,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "41, 40, 42",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 11,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "42, 38, 41",
+            "EdgeLink_0_1": 27,
+            "EdgeLink_1_2": 18,
+            "EdgeLink_2_0": 10,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "48, 46, 34",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 30,
+            "EdgeLink_2_0": 13,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "34, 47, 48",
+            "EdgeLink_0_1": 49,
+            "EdgeLink_1_2": 45,
+            "EdgeLink_2_0": 12,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "23, 22, 21",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "1, 2, 6",
+            "EdgeLink_0_1": 9,
+            "EdgeLink_1_2": 35,
+            "EdgeLink_2_0": 16,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "6, 33, 1",
+            "EdgeLink_0_1": 6,
+            "EdgeLink_1_2": 3,
+            "EdgeLink_2_0": 15,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "38, 29, 5",
+            "EdgeLink_0_1": 32,
+            "EdgeLink_1_2": 1,
+            "EdgeLink_2_0": 18,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "38, 5, 41",
+            "EdgeLink_0_1": 17,
+            "EdgeLink_1_2": 21,
+            "EdgeLink_2_0": 11,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "34, 5, 6",
+            "EdgeLink_0_1": 30,
+            "EdgeLink_1_2": 20,
+            "EdgeLink_2_0": 35,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "21, 6, 5",
+            "EdgeLink_0_1": 39,
+            "EdgeLink_1_2": 19,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "5, 46, 41",
+            "EdgeLink_0_1": 30,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 18,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "20, 19, 18",
+            "EdgeLink_0_1": 51,
+            "EdgeLink_1_2": 53,
+            "EdgeLink_2_0": 24,
+            "Height": 216.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "35, 37, 36",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 28,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "20, 18, 17",
+            "EdgeLink_0_1": 22,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 50,
+            "Height": 216.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "25, 33, 24",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 6,
+            "EdgeLink_2_0": 41,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "3, 43, 0",
+            "EdgeLink_0_1": 2,
+            "EdgeLink_1_2": 31,
+            "EdgeLink_2_0": 7,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "38, 42, 39",
+            "EdgeLink_0_1": 11,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 6
+          },
+          {
+            "Vertices": "36, 13, 35",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 29,
+            "EdgeLink_2_0": 23,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "13, 1, 35",
+            "EdgeLink_0_1": 8,
+            "EdgeLink_1_2": 34,
+            "EdgeLink_2_0": 28,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "34, 46, 5",
+            "EdgeLink_0_1": 12,
+            "EdgeLink_1_2": 21,
+            "EdgeLink_2_0": 19,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "43, 44, 0",
+            "EdgeLink_0_1": 46,
+            "EdgeLink_1_2": 42,
+            "EdgeLink_2_0": 26,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "28, 29, 38",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 17,
+            "EdgeLink_2_0": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "16, 11, 34",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 47,
+            "EdgeLink_2_0": 48,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "3, 35, 1",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 29,
+            "EdgeLink_2_0": 2,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 1
+          },
+          {
+            "Vertices": "34, 6, 2",
+            "EdgeLink_0_1": 19,
+            "EdgeLink_1_2": 15,
+            "EdgeLink_2_0": 48,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "15, 12, 0",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 42,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "4, 10, 7",
+            "EdgeLink_0_1": 5,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": -1,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 6
+          },
+          {
+            "Vertices": "31, 11, 9",
+            "EdgeLink_0_1": 47,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 44,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "24, 6, 21",
+            "EdgeLink_0_1": 6,
+            "EdgeLink_1_2": 20,
+            "EdgeLink_2_0": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 4
+          },
+          {
+            "Vertices": "27, 26, 24",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 41,
+            "EdgeLink_2_0": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 5
+          },
+          {
+            "Vertices": "24, 26, 25",
+            "EdgeLink_0_1": 40,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 25,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "0, 44, 15",
+            "EdgeLink_0_1": 31,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 36,
+            "Height": 448.38513,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "9, 30, 32",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 44,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "31, 9, 32",
+            "EdgeLink_0_1": 38,
+            "EdgeLink_1_2": 43,
+            "EdgeLink_2_0": 52,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "47, 8, 48",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 13,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 3
+          },
+          {
+            "Vertices": "45, 44, 43",
+            "EdgeLink_0_1": -1,
+            "EdgeLink_1_2": 31,
+            "EdgeLink_2_0": -1,
+            "Height": 472.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 5
+          },
+          {
+            "Vertices": "11, 31, 34",
+            "EdgeLink_0_1": 38,
+            "EdgeLink_1_2": 54,
+            "EdgeLink_2_0": 33,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "34, 2, 16",
+            "EdgeLink_0_1": 35,
+            "EdgeLink_1_2": 4,
+            "EdgeLink_2_0": 33,
+            "Height": 468.4461,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "47, 34, 20",
+            "EdgeLink_0_1": 13,
+            "EdgeLink_1_2": 54,
+            "EdgeLink_2_0": 50,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "20, 17, 47",
+            "EdgeLink_0_1": 24,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 49,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "19, 20, 31",
+            "EdgeLink_0_1": 22,
+            "EdgeLink_1_2": 54,
+            "EdgeLink_2_0": 52,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "31, 32, 19",
+            "EdgeLink_0_1": 44,
+            "EdgeLink_1_2": 53,
+            "EdgeLink_2_0": 51,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ]
+          },
+          {
+            "Vertices": "19, 32, 18",
+            "EdgeLink_0_1": 52,
+            "EdgeLink_1_2": -1,
+            "EdgeLink_2_0": 22,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ],
+            "CoverFlags": 2
+          },
+          {
+            "Vertices": "20, 34, 31",
+            "EdgeLink_0_1": 49,
+            "EdgeLink_1_2": 47,
+            "EdgeLink_2_0": 51,
+            "Height": 170.0,
+            "Flags": [
+              "Found"
+            ]
+          }
+        ],
+        "Cover": [
+          {
+            "Vertex1": 29,
+            "Vertex2": 28,
+            "Data": 2147483664
+          },
+          {
+            "Vertex1": 38,
+            "Vertex2": 39,
+            "Data": 2147483664
+          },
+          {
+            "Vertex1": 49,
+            "Vertex2": 42,
+            "Data": 2147485712
+          },
+          {
+            "Vertex1": 42,
+            "Vertex2": 40,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 40,
+            "Vertex2": 41,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 41,
+            "Vertex2": 46,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 46,
+            "Vertex2": 48,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 48,
+            "Vertex2": 8,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 8,
+            "Vertex2": 18,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 18,
+            "Vertex2": 30,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 30,
+            "Vertex2": 11,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 11,
+            "Vertex2": 16,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 16,
+            "Vertex2": 4,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 4,
+            "Vertex2": 7,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 7,
+            "Vertex2": 36,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 36,
+            "Vertex2": 37,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 37,
+            "Vertex2": 35,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 35,
+            "Vertex2": 3,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 3,
+            "Data": 2320
+          },
+          {
+            "Vertex2": 12,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 12,
+            "Vertex2": 15,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 15,
+            "Vertex2": 44,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 44,
+            "Vertex2": 45,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 45,
+            "Vertex2": 43,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 43,
+            "Vertex2": 33,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 33,
+            "Vertex2": 25,
+            "Data": 2320
+          },
+          {
+            "Vertex1": 25,
+            "Vertex2": 50,
+            "Data": 272
+          },
+          {
+            "Vertex1": 26,
+            "Vertex2": 27,
+            "Data": 2147485712
+          },
+          {
+            "Vertex1": 27,
+            "Vertex2": 24,
+            "Data": 272
+          },
+          {
+            "Vertex1": 51,
+            "Vertex2": 21,
+            "Data": 2147485712
+          },
+          {
+            "Vertex1": 21,
+            "Vertex2": 23,
+            "Data": 272
+          }
+        ],
+        "CoverTriangleMappings": [
+          {
+            "Cover": 145,
+            "Triangle": 19
+          },
+          {
+            "Cover": 29,
+            "Triangle": 18
+          },
+          {
+            "Cover": 160,
+            "Triangle": 27
+          },
+          {
+            "Cover": 201,
+            "Triangle": 8
+          },
+          {
+            "Cover": 180,
+            "Triangle": 8
+          },
+          {
+            "Cover": 162,
+            "Triangle": 28
+          },
+          {
+            "Cover": 169,
+            "Triangle": 21
+          },
+          {
+            "Cover": 85,
+            "Triangle": 5
+          },
+          {
+            "Cover": 40,
+            "Triangle": 4
+          },
+          {
+            "Cover": 136,
+            "Triangle": 17
+          },
+          {
+            "Cover": 149,
+            "Triangle": 14
+          },
+          {
+            "Cover": 158,
+            "Triangle": 29
+          },
+          {
+            "Cover": 173,
+            "Triangle": 9
+          },
+          {
+            "Cover": 92,
+            "Triangle": 16
+          },
+          {
+            "Cover": 33,
+            "Triangle": 14
+          },
+          {
+            "Cover": 112,
+            "Triangle": 14
+          },
+          {
+            "Cover": 13,
+            "Triangle": 24
+          },
+          {
+            "Cover": 109,
+            "Triangle": 2
+          },
+          {
+            "Cover": 16,
+            "Triangle": 12
+          },
+          {
+            "Cover": 48,
+            "Triangle": 6
+          },
+          {
+            "Cover": 144,
+            "Triangle": 20
+          },
+          {
+            "Cover": 97,
+            "Triangle": 8
+          },
+          {
+            "Cover": 28,
+            "Triangle": 18
+          },
+          {
+            "Cover": 181,
+            "Triangle": 7
+          },
+          {
+            "Cover": 213,
+            "Triangle": 9
+          },
+          {
+            "Cover": 132,
+            "Triangle": 11
+          },
+          {
+            "Cover": 153,
+            "Triangle": 10
+          },
+          {
+            "Cover": 110,
+            "Triangle": 1
+          },
+          {
+            "Cover": 41,
+            "Triangle": 3
+          },
+          {
+            "Cover": 184,
+            "Triangle": 22
+          },
+          {
+            "Cover": 165,
+            "Triangle": 26
+          },
+          {
+            "Cover": 150,
+            "Triangle": 13
+          },
+          {
+            "Cover": 56,
+            "Triangle": 30
+          },
+          {
+            "Cover": 57,
+            "Triangle": 30
+          },
+          {
+            "Cover": 128
+          },
+          {
+            "Cover": 100,
+            "Triangle": 25
+          },
+          {
+            "Cover": 172,
+            "Triangle": 10
+          },
+          {
+            "Cover": 186,
+            "Triangle": 23
+          },
+          {
+            "Cover": 93,
+            "Triangle": 15
+          }
+        ],
+        "GridSize": 3,
+        "GridMaxDistance": "497.7124, 322.10922",
+        "GridMin": "-762.64886, 1734.6943, 256",
+        "GridMax": "730.4883, 2701.022, 739.5539",
+        "GridArrays": {
+          "GridCell": [
+            5,
+            0,
+            8,
+            23,
+            28,
+            29,
+            34,
+            11,
+            0,
+            4,
+            5,
+            8,
+            9,
+            15,
+            33,
+            35,
+            37,
+            38,
+            47,
+            48,
+            20,
+            0,
+            12,
+            13,
+            19,
+            22,
+            24,
+            30,
+            33,
+            35,
+            38,
+            43,
+            44,
+            45,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            5,
+            0,
+            2,
+            3,
+            8,
+            29,
+            34,
+            13,
+            0,
+            2,
+            3,
+            6,
+            8,
+            9,
+            15,
+            16,
+            19,
+            20,
+            29,
+            34,
+            35,
+            39,
+            12,
+            0,
+            0,
+            1,
+            12,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            30,
+            35,
+            45,
+            9,
+            0,
+            2,
+            3,
+            7,
+            26,
+            31,
+            34,
+            36,
+            42,
+            46,
+            8,
+            0,
+            3,
+            6,
+            16,
+            20,
+            25,
+            39,
+            40,
+            41,
+            12,
+            0,
+            0,
+            1,
+            10,
+            11,
+            14,
+            17,
+            18,
+            20,
+            21,
+            27,
+            32,
+            39
+          ]
+        }
+      },
+      "PreCutMapEntries": [],
+      "MajorFlags": [
+        "0x40000"
+      ]
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "13399B:BTInteriors_Project.esp",
+      "VersionControl": 9068,
+      "Base": "13399A:BTInteriors_Project.esp",
+      "Layer": "88C87F:BTInteriors_Project.esp",
+      "Position": "13.544977, 3781.2546, 483.74872"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "85D2E6:BTInteriors_Project.esp",
+      "VersionControl": 9045,
+      "Base": "000032:Fallout4.esm",
+      "Layer": "5826DF:BTInteriors_Project.esp",
+      "Position": "46.51319, 2999.4573, 266.65125",
+      "Rotation": "0, 0, 0.012394293"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "85D310:BTInteriors_Project.esp",
+      "VersionControl": 8520,
+      "Base": "067C95:Fallout4.esm",
+      "Layer": "5826DF:BTInteriors_Project.esp",
+      "Position": "1198.4563, 3011.1318, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "85D312:BTInteriors_Project.esp",
+      "VersionControl": 8520,
+      "Base": "067C95:Fallout4.esm",
+      "Layer": "88C87F:BTInteriors_Project.esp",
+      "Position": "1455.6202, 3011.047, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "85D316:BTInteriors_Project.esp",
+      "VersionControl": 8519,
+      "Base": "067C95:Fallout4.esm",
+      "Layer": "586AB7:BTInteriors_Project.esp",
+      "Position": "1199.6202, 3267.047, 256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "85D318:BTInteriors_Project.esp",
+      "VersionControl": 8520,
+      "Base": "067C95:Fallout4.esm",
+      "Layer": "5826DF:BTInteriors_Project.esp",
+      "Position": "1455.6202, 3267.047, 256"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}
